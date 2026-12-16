@@ -245,6 +245,30 @@
         "trajectory",
         "transfer"
       ]
+    },
+    {
+      "id": "experience-to-work-elimination",
+      "path": "studies/experience-to-work-elimination/README.md",
+      "record": "studies/experience-to-work-elimination/record.json",
+      "status": "hypothesis",
+      "tags": [
+        "experience",
+        "automation",
+        "human-effort"
+      ]
+    },
+    {
+      "id": "methodology-composition-and-attention",
+      "path": "studies/methodology-composition-and-attention/README.md",
+      "record": "studies/methodology-composition-and-attention/record.json",
+      "status": "qualitative_observations_and_unvalidated_design",
+      "tags": [
+        "hidden-algorithms",
+        "transition-operators",
+        "attention",
+        "methodology-composition",
+        "index-coverage"
+      ]
     }
   ]
 }
