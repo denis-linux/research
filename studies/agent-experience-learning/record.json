@@ -1,0 +1,492 @@
+{
+  "id": "agent-experience-learning",
+  "title": "Persistent agent experience and learner-selected representations",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "partial_evidence_design_only",
+  "tags": [
+    "agent-memory",
+    "in-context-learning",
+    "representation-selection",
+    "publication-verification"
+  ],
+  "related_ids": [
+    "ALG-0024",
+    "ALG-0025",
+    "ALG-0038",
+    "ALG-0054",
+    "ALG-0070",
+    "ALG-0077",
+    "SDLF",
+    "OEL",
+    "EDAE"
+  ],
+  "objective": "Preserve growing role-specific experience outside finite context, let learner propose how to receive data, and deliver verified persistent research artifacts with minimal human effort.",
+  "success_criteria": [
+    "Versioned technical record with traceable sources and limitations",
+    "No duplicate canonical methods",
+    "Readback of files and index",
+    "For future learning experiment, higher held-out quality or equal quality at lower total cost without regressions"
+  ],
+  "initial_state": "A long-dialogue qualitative observation; prior distributed-context and human-workflow documents; no controlled training benchmark.",
+  "constraints": [
+    "No personal or confidential content; no raw private transcript; no unverified scientific claims; finite context and budget; no weight updates assumed."
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "type": "sanitized_dialogue",
+      "version": "current conversation through audit request",
+      "access": "technical paraphrase only",
+      "provenance": "User observed iterative textual corrections and requested persistent context, learner-selected data format, publication and recheck."
+    },
+    {
+      "id": "S2",
+      "url": "https://github.com/denis-linux/AGI/commit/53f76bcc4666e68d3f1048ff189466bef439f7b3",
+      "version": "53f76bcc4666e68d3f1048ff189466bef439f7b3",
+      "access": "public",
+      "provenance": "EDAE creation; readback blob 32d2031a9168692a7439c2183db0d640761c24c8"
+    },
+    {
+      "id": "S3",
+      "url": "https://github.com/denis-linux/methodology/commit/2801aa1cdec78f0d0a53617f921405fdd6a8d03c",
+      "version": "2801aa1cdec78f0d0a53617f921405fdd6a8d03c",
+      "access": "public",
+      "provenance": "SDLF creation; readback blob 23435700ba74548e08796ffc43426d060609bd91"
+    },
+    {
+      "id": "S4",
+      "url": "https://github.com/denis-linux/AGI/commit/aa11240e25219b82be3edb80fa02a4a7de9ae0ad",
+      "access": "public",
+      "provenance": "README update; previous readback confirmed link"
+    },
+    {
+      "id": "S5",
+      "url": "https://github.com/denis-linux/methodology/commit/4248a5e2f4f02a4ebc1cff3324289ece8662add8",
+      "access": "public",
+      "provenance": "README update; current readback confirmed link"
+    },
+    {
+      "id": "S6",
+      "url": "https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0077.json",
+      "version": "7deaa3474fbadba62f4e8cad827e963dcb5521d2",
+      "access": "public",
+      "provenance": "existing autonomy protocol"
+    }
+  ],
+  "actions": [
+    {
+      "order": 1,
+      "tool": "dialogue",
+      "output": "User reports progressively better task alignment during long dialogues with corrections; no controlled measurement supplied.",
+      "evidence_refs": [
+        "S1"
+      ]
+    },
+    {
+      "order": 2,
+      "tool": "literature discussion",
+      "output": "Initial answer identified ICL, textual reinforcement, memory and out-of-core processing; proposed EDAE and comparison with baseline, but did not show a GitHub write.",
+      "evidence_refs": [
+        "S1"
+      ]
+    },
+    {
+      "order": 3,
+      "tool": "GitHub tree",
+      "output": "User then requested publication verification and learner-selected training representation; repository audit found distributed context and workflow learning but no separate EDAE record.",
+      "evidence_refs": [
+        "S1"
+      ]
+    },
+    {
+      "order": 4,
+      "tool": "GitHub create/update/readback",
+      "output": "Two files and two README updates were committed; subsequent readback checked both file contents and README links.",
+      "evidence_refs": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "order": 5,
+      "tool": "GitHub fetch_file",
+      "output": "User requested a further independent readback; both file blobs and links were checked again.",
+      "evidence_refs": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "order": 6,
+      "tool": "GitHub fetch_file/tree",
+      "output": "Current audit inspected research README and tree (only README), algorithm index (78 IDs, 0000–0077), relevant rules and canonical SDLF/OEL; no prior research study at that time. Other conversations and memory summaries excluded.",
+      "evidence_refs": [
+        "S1"
+      ]
+    }
+  ],
+  "environment": {
+    "model": null,
+    "hardware": null,
+    "software": "GitHub connector, main branches; no local LLM run",
+    "seed": null,
+    "configuration": "8192-token window proposed only"
+  },
+  "observations": [
+    "User reports progressively better task alignment during long dialogues with corrections; no controlled measurement supplied.",
+    "Initial answer identified ICL, textual reinforcement, memory and out-of-core processing; proposed EDAE and comparison with baseline, but did not show a GitHub write.",
+    "User then requested publication verification and learner-selected training representation; repository audit found distributed context and workflow learning but no separate EDAE record.",
+    "Two files and two README updates were committed; subsequent readback checked both file contents and README links.",
+    "User requested a further independent readback; both file blobs and links were checked again.",
+    "Current audit inspected research README and tree (only README), algorithm index (78 IDs, 0000–0077), relevant rules and canonical SDLF/OEL; no prior research study at that time. Other conversations and memory summaries excluded."
+  ],
+  "results": [
+    {
+      "result": "Publication and subsequent readback of EDAE and SDLF",
+      "status": "observed",
+      "evidence_refs": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "result": "No training, memory recall or transfer benchmark executed",
+      "status": "not_run"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "prior successful writes",
+      "value": 4,
+      "unit": "commits",
+      "baseline": null,
+      "sample_size": 4,
+      "uncertainty": "direct connector responses in dialogue",
+      "raw_data_refs": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "name": "explicit follow-up requests about persistence",
+      "value": 2,
+      "unit": "user turns",
+      "baseline": null,
+      "sample_size": 1,
+      "uncertainty": "includes request combined with new methodology, and later recheck; not causal estimate",
+      "raw_data_refs": [
+        "S1"
+      ]
+    },
+    {
+      "name": "learning quality",
+      "value": null,
+      "unit": null,
+      "baseline": null,
+      "sample_size": 0,
+      "uncertainty": "not measured",
+      "raw_data_refs": []
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Files and index links persisted after previous writes",
+      "status": "observed",
+      "evidence_refs": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "limitations": "Readback verifies documents, not implementation."
+    },
+    {
+      "statement": "Learner-proposed format improves held-out performance or total cost",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S1",
+        "S3"
+      ],
+      "limitations": "Self-report can be wrong; matched baseline and independent tests required."
+    },
+    {
+      "statement": "Role memory can transfer across base models",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S2"
+      ],
+      "limitations": "Revalidate tools, semantics and skills."
+    },
+    {
+      "statement": "Unbounded archive is equivalent to unlimited active attention",
+      "status": "refuted",
+      "evidence_refs": [
+        "S2"
+      ],
+      "limitations": "Finite active window by design; no empirical recall claim."
+    }
+  ],
+  "breakthroughs": [
+    "Treat representation choice as an experimental variable, distinct from data acquisition and model weights.",
+    "Separate archive retention, evidence retrieval, skill promotion and task competence; each needs its own acceptance gate.",
+    "Use feedback about the learning interface as experience: repeated save/recheck requests expose orchestration friction."
+  ],
+  "heuristics": [
+    "Use virtual-memory analogy for storage hierarchy, not perfect recall.",
+    "Keep original evidence and reversible role-specific views.",
+    "Ask for smallest missing discriminating datum only after retrieval.",
+    "Prefer direct authorized write and readback with receipt to a human relay."
+  ],
+  "extracted_algorithms": [
+    {
+      "id": "ALG-0024+0025+0054",
+      "inputs": [
+        "goal",
+        "role",
+        "source manifest",
+        "candidate formats",
+        "fixed tests"
+      ],
+      "preconditions": [
+        "authorized data",
+        "frozen evaluator",
+        "finite budget"
+      ],
+      "steps": [
+        "Diagnose gap",
+        "retrieve source",
+        "propose alternative views",
+        "include fixed and no-experience controls",
+        "evaluate under matched total budget",
+        "promote or revert and retain provenance"
+      ],
+      "outputs": [
+        "versioned chosen representation",
+        "test report",
+        "next data request"
+      ],
+      "failure_modes": [
+        "leakage",
+        "loss of exceptions",
+        "format self-report mistaken for skill",
+        "cross-role contamination"
+      ]
+    },
+    {
+      "id": "ALG-0070+0077",
+      "inputs": [
+        "deliverable manifest",
+        "authorized targets"
+      ],
+      "preconditions": [
+        "connector and expected scope"
+      ],
+      "steps": [
+        "Check existing records",
+        "write missing delta",
+        "read back payload and links",
+        "classify unchanged, verified or blocked",
+        "record receipt and checkpoint"
+      ],
+      "outputs": [
+        "verified publication receipt"
+      ],
+      "failure_modes": [
+        "premature done",
+        "wrong content at correct path",
+        "stale index",
+        "duplicate side effects"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "Separate publication request after conceptual answer",
+      "reproduction": "Initial design answer followed by request to check GitHub",
+      "expected": "If publication is part of authorized task, complete it before final",
+      "actual": "No initial write evidence; later write required",
+      "cause": "Possible omitted persistence gate or differing initial scope",
+      "cause_confidence": "low; first request did not explicitly require publishing",
+      "attempted_fixes": [
+        "Create EDAE and SDLF, update indexes"
+      ],
+      "verified_fix": "Files read back; not proof future prompts eliminated",
+      "prevention": "Task ledger distinguishes requested versus inferred persistence; final receipt",
+      "regression_test": "T4"
+    },
+    {
+      "symptom": "Repeated recheck despite successful write",
+      "reproduction": "User requests verify again",
+      "expected": "Evidence-grounded closure without duplicate writes",
+      "actual": "Readback repeated; no duplicate mutation",
+      "cause": "Potential insufficient visible confidence or user verification preference; not established",
+      "cause_confidence": "low",
+      "attempted_fixes": [
+        "Read exact content and links"
+      ],
+      "verified_fix": "Existence and content observed",
+      "prevention": "Provide explicit readback receipt with blob and commit IDs; no-change replay",
+      "regression_test": "T4"
+    },
+    {
+      "symptom": "No empirical training result",
+      "reproduction": "Review all dialogue and published specifications",
+      "expected": "Distinguish design from measurement",
+      "actual": "Only proposed experiments; no measurements",
+      "cause": "No execution supplied",
+      "cause_confidence": "high",
+      "attempted_fixes": [],
+      "verified_fix": null,
+      "prevention": "Independent benchmark before claiming improvement",
+      "regression_test": "T2"
+    }
+  ],
+  "alternatives": [
+    "raw history",
+    "summarized procedural cards",
+    "error/correction pairs",
+    "executable tools and tests",
+    "RAG",
+    "hierarchical memory",
+    "recursive external context",
+    "fine-tuning as separate experiment"
+  ],
+  "decisions": [
+    "Extend existing algorithms rather than create duplicate IDs",
+    "Store sanitized technical paraphrase and public evidence, not private conversation"
+  ],
+  "tradeoffs": [
+    "compression vs exception recall",
+    "search/recursive processing vs latency",
+    "role isolation vs shared transfer",
+    "human effort vs verification cost"
+  ],
+  "counterexamples": [
+    "A longer transcript may contain obsolete rules or distractors",
+    "A compressed card can drop a rare exception",
+    "A convincing self-assessment can fail an unseen task",
+    "A correct URL may point to incorrect content",
+    "A new base model may interpret a prior procedure differently"
+  ],
+  "transfer_candidates": [
+    {
+      "domain": "software maintenance",
+      "change": "replace dialogue with incident traces; held-out incidents"
+    },
+    {
+      "domain": "research literature",
+      "change": "source spans, competing interpretations, citation fidelity"
+    },
+    {
+      "domain": "document workflows",
+      "change": "before/after artifacts and invariant tests"
+    },
+    {
+      "domain": "agent deployment",
+      "change": "desired state and readback receipts"
+    }
+  ],
+  "approximation_candidates": [
+    {
+      "variables": [
+        "archive tokens N",
+        "active budget W",
+        "chunk size C",
+        "overlap O"
+      ],
+      "domain": "finite tokenized corpus",
+      "assumptions": "fixed token chunking, 0<=O<C; N>0",
+      "formula": "chunks=max(1,1+ceil((N-C)/(C-O)))",
+      "validation": "compare tokenizer manifest; does not predict quality or runtime",
+      "uncertainty": "variable semantic chunks and recursive fanout invalidate simple count"
+    }
+  ],
+  "improvement_candidates": [
+    "Add matched fixed-format control, exception retention and end-to-end format cost to SDLF/ALG-0025.",
+    "Add explicit source coverage and receipt gates to research protocol and ALG-0070.",
+    "Keep ALG-0077 existing human-minimization semantics; no duplicate algorithm."
+  ],
+  "human_interventions": [
+    "Initial goal and qualitative observation",
+    "Combined request to publish/check and invent SDLF",
+    "Repeated verification request",
+    "Explicit audit authorization"
+  ],
+  "automation_candidates": [
+    "Automatic repository manifest reconciliation and exact readback",
+    "Budgeted retrieval before requesting human data",
+    "Automatic evaluation and checkpoint after each format trial"
+  ],
+  "open_questions": [
+    "Does learner choice outperform fixed formats?",
+    "What retrieval preserves corrections and rare exceptions?",
+    "What is cost of recursive retrieval?",
+    "Which prior-art implementations actually interoperate?"
+  ],
+  "next_actions": [
+    {
+      "id": "T1",
+      "priority": 1,
+      "action": "Build synthetic versioned correction corpus with two conflicting versions, a rare exception and held-out tasks; freeze gold labels and test split.",
+      "dependencies": [],
+      "acceptance": "No leakage; manifest with source offsets and deterministic tests.",
+      "budget": "one bounded session",
+      "owner": "next authorized agent"
+    },
+    {
+      "id": "T2",
+      "priority": 2,
+      "action": "Run same fixed model and 8192-token budget on no-memory, raw retrieved dialogue, fixed procedural representation and learner-proposed representation; paired seeds, fresh sessions; separately compare Letta/RLM if compatible.",
+      "dependencies": [
+        "T1"
+      ],
+      "acceptance": "Report accuracy, exception recall, repeated errors, total tokens including conversion, latency, RAM, human actions and uncertainty; retain baseline if no gain.",
+      "budget": "pilot 20 held-out cases, 3 seeds; proposal not run",
+      "owner": "next authorized runner"
+    },
+    {
+      "id": "T3",
+      "priority": 3,
+      "action": "Validate source links and original publications for MemGPT, RLM, Reflexion, ExpeL, StreamingLLM, Infini-attention, Mem0 and EM-LLM; record revisions, limits and compatibility.",
+      "dependencies": [],
+      "acceptance": "Primary source evidence per claim; mark unresolved links.",
+      "budget": "bounded literature pass",
+      "owner": "next agent"
+    },
+    {
+      "id": "T4",
+      "priority": 4,
+      "action": "Replay publication audit on synthetic missing-file, wrong-content, missing-index and unchanged-state fixtures, compare receipt gate vs simple existence check.",
+      "dependencies": [],
+      "acceptance": "Detect all seeded errors, no duplicate write on unchanged replay; report human actions and false positives.",
+      "budget": "one bounded session",
+      "owner": "next agent"
+    }
+  ],
+  "checkpoint": {
+    "phase": "design_and_evidence_capture",
+    "next": "T1",
+    "completed": [
+      "dialogue retrospective",
+      "existing-library lookup",
+      "prior publication evidence"
+    ],
+    "pending": [
+      "empirical model trials",
+      "primary-source revalidation",
+      "independent process replay"
+    ],
+    "budget": "bounded per next action",
+    "scope": "current visible conversation only"
+  },
+  "verification_status": "Historical public files read back; current publication to be verified after writing."
+}
