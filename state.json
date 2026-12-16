@@ -7,14 +7,17 @@
     "existing-library lookup",
     "prior publication evidence",
     "deep mechanism extraction",
-    "journey reconstruction"
+    "journey reconstruction",
+    "joint-property synthetic counterexamples and canonical refinements"
   ],
   "pending": [
     "empirical model trials",
     "primary-source revalidation",
     "independent process replay",
     "T5 discriminating-query evaluation",
-    "T6 recursive audit replay"
+    "T6 recursive audit replay",
+    "AEL-T7 bundle selection transfer",
+    "AEL-T8 independent joint-invariant tests"
   ],
   "budget": "bounded per next action",
   "scope": "current visible conversation only",
