@@ -125,3 +125,7 @@ Candidate protocol refinement (not empirically validated): maintain a source cov
 ## Studies
 
 - [Instruction-first neuroprocessors and recovery](studies/instruction-first-neuroprocessors-and-recovery/README.md) — procedural memory, dual-representation repair, backup limitations and verification; partial evidence.
+
+
+## Evidence coverage gate / Дополнение протокола (2026-12-17)
+Candidate refinement: track each source by revision and inspected ranges; distinguish a located file from a fully read file. On truncated retrieval, split requests or explicitly record missing ranges. Classify numerical evidence as reported claim, analytic calculation, simulation, or physical measurement; a negative experiment requires an actual run and criterion, not merely absent evidence. Preserve assumptions and counterexamples. Before reporting completion, compare read-back content with intended content and reconcile the requested deliverable ledger. Evaluate the gate on oversized-source and mixed-evidence fixtures against the previous protocol; independent evaluation pending. Motivation: [CPU-native intelligence study](studies/cpu-native-intelligence/README.md).
