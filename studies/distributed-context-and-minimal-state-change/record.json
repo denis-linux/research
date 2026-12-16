@@ -501,5 +501,15 @@
     "next": "DCM-T1",
     "budget": "one bounded pilot per task"
   },
-  "verification_status": "Design and qualitative evidence only; empirical validation pending"
+  "verification_status": "Design and qualitative evidence only; empirical validation pending",
+  "additional_analysis": {
+    "path": "privacy-aware-query-fixtures.json",
+    "candidate_ids": [
+      "C12",
+      "C13",
+      "C14"
+    ],
+    "status": "synthetic_boolean_counterexample_only",
+    "independent_empirical_runs": 0
+  }
 }
