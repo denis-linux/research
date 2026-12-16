@@ -1089,7 +1089,7 @@
     ],
     "scope": "available history only"
   },
-  "verification_status": "canonical prior record reopened; new handoff content checks pending until target-branch readback",
+  "verification_status": "Four mandatory artifacts and shared index, queue, checkpoint and README links read back from main; episode and task coverage checks passed. Partial source coverage and independent empirical validation remain open.",
   "journey": [
     {
       "sequence": 1,
@@ -1830,5 +1830,59 @@
     ],
     "prior_record_blob": "af5a0a966589d80206da6a364059dab0ea06a839",
     "personal_data_policy": "sanitized technical experience only; no original private messages"
+  },
+  "handoff_verification": {
+    "checks": {
+      "all_episodes": true,
+      "all_tasks": true,
+      "index": true,
+      "links": true,
+      "unique_tasks": true,
+      "other_studies": 13,
+      "legacy_queue_count": 9,
+      "legacy_state": "agent-experience-learning",
+      "defects": 5,
+      "journey": 16
+    },
+    "verified_paths": [
+      {
+        "path": "README.md",
+        "blob_sha": "ceaef0eb6a657646df1507daa0cc32b8b16fa6f6"
+      },
+      {
+        "path": "index.json",
+        "blob_sha": "accdf4cd015e524f7edaeab7864c626c74bfde35"
+      },
+      {
+        "path": "queue.json",
+        "blob_sha": "373febe66fdda0d2be86f434843df512f6c8d1af"
+      },
+      {
+        "path": "state.json",
+        "blob_sha": "f97897e33c7738d21573e57a9edc1e3d5715a713"
+      },
+      {
+        "path": "studies/agi-methodology-evolution-2026-12-17/README.md",
+        "blob_sha": "ea99d3d30df52406437ea756aa3a49551f5ba8a7"
+      },
+      {
+        "path": "studies/agi-methodology-evolution-2026-12-17/conclusions.md",
+        "blob_sha": "f34f5ecf1dcb49a8507f371bb68fd255e750d1fe"
+      },
+      {
+        "path": "studies/agi-methodology-evolution-2026-12-17/journey.md",
+        "blob_sha": "9bf3428670759650a76ad11dac65327d7cda9a44"
+      },
+      {
+        "path": "studies/agi-methodology-evolution-2026-12-17/roadmap.md",
+        "blob_sha": "a79646e0fe0328e786282ee5447f55ce1e8f9869"
+      },
+      {
+        "path": "studies/agi-methodology-evolution-2026-12-17/pilot-fixture.json",
+        "blob_sha": "9215dba90728b2d1b07cfb9276573a8331b19413"
+      }
+    ],
+    "record_readback": "final record verified separately after update",
+    "scope": "publication and structural consistency only"
   }
 }
