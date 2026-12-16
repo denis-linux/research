@@ -1,0 +1,8 @@
+{
+  "id": "control-bottleneck-migration",
+  "status": "qualitative_observations_unvalidated_candidates",
+  "report": "studies/control-bottleneck-migration/README.md",
+  "canonical_algorithm": "ALG-0077",
+  "decision": "verified semantic no-change; existing mechanisms cover candidates",
+  "empirical_validation": false
+}
