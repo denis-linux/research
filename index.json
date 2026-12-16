@@ -352,6 +352,17 @@
       "conclusions": "studies/chat-experience-to-capability-2026-12-17/conclusions.md",
       "journey": "studies/chat-experience-to-capability-2026-12-17/journey.md",
       "roadmap": "studies/chat-experience-to-capability-2026-12-17/roadmap.md"
+    },
+    {
+      "id": "agi-second-pass-mechanism-audit",
+      "path": "studies/agi-second-pass-mechanism-audit/README.md",
+      "record": "studies/agi-second-pass-mechanism-audit/record.json",
+      "status": "qualitative_observations_unvalidated_candidates",
+      "tags": [
+        "residual-extraction",
+        "privacy",
+        "evidence"
+      ]
     }
   ]
 }
