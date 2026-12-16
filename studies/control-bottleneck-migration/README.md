@@ -1,0 +1,24 @@
+# Control bottleneck migration / Миграция узкого места управления
+
+Status: qualitative observations and unvalidated hypotheses. Sanitized synthesis; no raw dialogue, private data or measured gains. Scope: available interaction sequence only.
+
+## Candidates
+| Observation | Mechanism and principle | Procedure | Transfer | Limits and counterexample | Test |
+|---|---|---|---|---|---|
+| A callable tool can exist without an autonomous consumer | Capability is distinct from activation; control bottleneck migrates | Inventory tool; define trigger, contract, permission, outcome; attach to controller; verify next step; measure interventions | Monitoring, reports, education administration | One-off tasks may be cheaper directly; approval remains mandatory | Matched tasks with manual invocation versus controller |
+| Prompt optimization itself requires instructions | Compile intent into executable contracts; optimize the interface rather than requiring users to master it | Capture goal and constraints; select known prompt strategy; generate candidate; evaluate on held-out tasks; retain best | Teaching instructions, workflow forms, API adapters | Ambiguous preferences require clarification; optimizer may overfit | Compare ordinary goals with expert prompts at matched cost and correctness |
+| Repeated corrections expose gaps in automation | Human intervention is a diagnostic signal, not automatically a defect | Classify intervention by sensing, actuation, evaluation, control or authority; isolate cause; replace only avoidable action; replay | Operations, accessibility, learning | Human practice may itself be the goal; consent cannot be optimized away | Count avoidable interventions and total lifecycle effort |
+| A specification may be saved before canonical reconciliation | Publication can create coordination debt | Resolve canonical ID first; compare semantic delta; merge minimal change; read back; preserve source links | Documentation, configuration, policy | Distinct contracts deserve separate records | Measure duplicate records and lost invariants on replay |
+| Audit can trigger more audit | Endogenous workload can obscure true savings | Separate primary workload from audit/recovery; freeze evaluation set; measure marginal net benefit; stop on no-change | Quality assurance, management, research | Mandatory audits remain; rare risks may justify cost | Compare fixed workload with and without audit policy |
+| Concurrent updates can advance the baseline | Revision-aware semantic reconciliation | Read current revision; compare intent; skip if satisfied; otherwise merge with current SHA; verify | Shared code, configuration, collaborative writing | Conflicting intent needs authorized resolution | Inject concurrent edits and assert no lost updates |
+
+## Synthesis and abstraction
+Combine activation contracts, intent compilation, intervention classification and revision-aware reconciliation into a bounded goal-to-verified-result loop. At operation level optimize calls; at workflow level optimize dependencies; at control level optimize next-action selection; at meta level optimize the optimizer against fixed independent tests. Counterfactual: a faster executor with unchanged manual initiation may leave human time unchanged. Conversely, an autonomous controller may cost more than a direct command. These are hypotheses, not established causal effects.
+
+The ten inquiry dimensions map to: (1) control bottleneck migration, (2) implicit feedback and canonical reconciliation, (3) activation contract and intent compilation, (4) remove initiation overhead, (5) preserve human goals and learning, (6) intervention-driven profiling, (7) composed goal loop, (8) cross-domain transfers above, (9) operation/workflow/control/meta levels, (10) audit-induced workload and concurrency.
+
+## Existing mechanisms and decision
+ALG-0077 already covers all six candidates, including tool handoff, automatic prompt optimization, intervention classification, audit cost, canonical merging and concurrent SHA checks. Existing methodology: maximum-automation-methodology.md, recursive-instruction-improvement.md, bottleneck-driven-optimization.md, goal-control-execution-separation.md, experience-extraction-and-automation.md. Existing implementation donors: DSPy and LangGraph. No duplicate algorithm or methodology is justified by this qualitative audit. Preserve the current canonical record.
+
+## Proposed experiment
+Use synthetic tasks with fixed acceptance criteria and matched budgets. Compare direct execution, manual tool orchestration, and goal-driven orchestration with automatic prompt selection. Independently score correctness, human minutes, avoidable interventions, cost, recovery, permissions and regression. Inject stale writes and ambiguous goals. Separate audit-generated workload. No empirical experiment performed.
