@@ -263,6 +263,123 @@
           "owner": "next authorized agent or runner"
         }
       ]
+    },
+    "agi-methodology-evolution-2026-12-17": {
+      "tasks": [
+        {
+          "id": "AME-T1",
+          "study": "agi-methodology-evolution-2026-12-17",
+          "priority": 1,
+          "action": "Reproduce historical pilot and save stdout, pinned code, fixture",
+          "dependencies": [],
+          "resources": "Python",
+          "acceptance": "Reconcile 2/4→4/4, 5/5 or discrepancy",
+          "budget": "one bounded session; no unattended loop",
+          "owner": "next authorized agent",
+          "status": "pending"
+        },
+        {
+          "id": "AME-T2",
+          "study": "agi-methodology-evolution-2026-12-17",
+          "priority": 1,
+          "action": "Audit original scientific citations including 2026 arXiv leads",
+          "dependencies": [],
+          "resources": "Original papers",
+          "acceptance": "Exact title, date, method, results, limitations",
+          "budget": "one bounded session; no unattended loop",
+          "owner": "next authorized agent",
+          "status": "pending"
+        },
+        {
+          "id": "AME-T3",
+          "study": "agi-methodology-evolution-2026-12-17",
+          "priority": 2,
+          "action": "Independent evaluator and full SDIA transitions",
+          "dependencies": [
+            "AME-T1"
+          ],
+          "resources": "Synthetic fixtures",
+          "acceptance": "Reject failed candidates, resume, enforce global budget",
+          "budget": "one bounded session; no unattended loop",
+          "owner": "next authorized agent",
+          "status": "pending"
+        },
+        {
+          "id": "AME-T4",
+          "study": "agi-methodology-evolution-2026-12-17",
+          "priority": 2,
+          "action": "Adaptive skill representation benchmark",
+          "dependencies": [
+            "AME-T2",
+            "AME-T3"
+          ],
+          "resources": "Authorized local LLM",
+          "acceptance": "Held-out transfer, negative transfer, tokens, latency, RAM, total cost",
+          "budget": "one bounded session; no unattended loop",
+          "owner": "next authorized agent",
+          "status": "pending"
+        },
+        {
+          "id": "AME-T5",
+          "study": "agi-methodology-evolution-2026-12-17",
+          "priority": 2,
+          "action": "HWLA DOCX vertical slice",
+          "dependencies": [],
+          "resources": "Synthetic documents",
+          "acceptance": "Discriminate competing rules; preserve format and invariants",
+          "budget": "one bounded session; no unattended loop",
+          "owner": "next authorized agent",
+          "status": "pending"
+        },
+        {
+          "id": "AME-T6",
+          "study": "agi-methodology-evolution-2026-12-17",
+          "priority": 3,
+          "action": "Vision/role benchmark",
+          "dependencies": [],
+          "resources": "Authorized hardware",
+          "acceptance": "Compare DOM/OCR/VLM/hybrid matched tasks; privacy",
+          "budget": "one bounded session; no unattended loop",
+          "owner": "next authorized agent",
+          "status": "pending"
+        },
+        {
+          "id": "AME-T7",
+          "study": "agi-methodology-evolution-2026-12-17",
+          "priority": 3,
+          "action": "Frontier discovery evaluation",
+          "dependencies": [],
+          "resources": "Citation index",
+          "acceptance": "Recall later solutions, false gap rate, cost",
+          "budget": "one bounded session; no unattended loop",
+          "owner": "next authorized agent",
+          "status": "pending"
+        },
+        {
+          "id": "AME-T8",
+          "study": "agi-methodology-evolution-2026-12-17",
+          "priority": 3,
+          "action": "Audit workflow regression",
+          "dependencies": [],
+          "resources": "Sanitized independent fixtures",
+          "acceptance": "Compare omitted claims, false validation and human interventions",
+          "budget": "one bounded session; no unattended loop",
+          "owner": "next authorized agent",
+          "status": "pending"
+        },
+        {
+          "id": "AME-T9",
+          "study": "agi-methodology-evolution-2026-12-17",
+          "priority": 2,
+          "action": "Evaluate four-artifact handoff and concurrent multi-study queue preservation against prior summary-only protocol",
+          "dependencies": [],
+          "resources": "sanitized synthetic complete/truncated histories",
+          "acceptance": "Every seeded omission detected or marked unknown, no lost other-study tasks, no duplicate record, compare human interventions and accuracy",
+          "budget": "one bounded session",
+          "owner": "next authorized agent",
+          "status": "pending"
+        }
+      ]
     }
   }
 }
