@@ -452,6 +452,12 @@
       "priority": 4,
       "task": "Test extraction safeguards on independent archive and mismatched diagram",
       "dependency": "independent fixtures"
+    },
+    {
+      "priority": 5,
+      "task": "Validate phase-aware selection and residual-capacity routing against fixed/tuned baseline on independent matched workloads; freeze crossover prediction before measurement",
+      "dependency": "matched CPU benchmark, quality gate, authorized execution",
+      "acceptance": "reproducible net benefit after resource contention and routing costs; otherwise reject threshold"
     }
   ],
   "checkpoint": {
@@ -464,5 +470,12 @@
     "resume": "start next_actions[0]; do not rerun CPU single-worker benchmark unless protocol correction requires it",
     "blocked": "No authorized server execution channel established in this session; no new hardware runs."
   },
-  "verification_status": "primary numerical recomputation completed; not independent hardware replication; repo readback separate operation"
+  "verification_status": "primary numerical recomputation completed; not independent hardware replication; repo readback separate operation",
+  "deep_analysis": {
+    "artifact": "deep-mechanisms.json",
+    "candidate_count": 12,
+    "composition_count": 3,
+    "status": "hypotheses and analytical reconstruction; no independent validation",
+    "scope": "visible conversation; prior sanitized measurement derivative; original archive not reopened in this pass"
+  }
 }
