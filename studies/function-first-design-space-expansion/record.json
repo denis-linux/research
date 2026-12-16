@@ -1,0 +1,313 @@
+{
+  "id": "function-first-design-space-expansion",
+  "title": "Function-first design space expansion",
+  "created_at": "2026-12-16",
+  "updated_at": "2026-12-16",
+  "status": "qualitative_observations_unvalidated_candidates",
+  "tags": [
+    "functional-decomposition",
+    "design-space",
+    "resource-inventory"
+  ],
+  "related_ids": [
+    "algorithm-library-evolution"
+  ],
+  "objective": "Extract portable design heuristics",
+  "success_criteria": [
+    "independent comparative tests"
+  ],
+  "initial_state": "Abstract engineering defect",
+  "constraints": [
+    "sanitized public abstraction",
+    "finite budget"
+  ],
+  "sources": [],
+  "actions": [],
+  "environment": null,
+  "observations": [
+    "A local failure motivated a return to the final operation.",
+    "Command completion differed from observed effect.",
+    "A narrow improvement search expanded to alternatives.",
+    "Complex learning was considered before simpler control.",
+    "A bulky resource need not reside at its point of use.",
+    "Repeated resources suggested a shared service.",
+    "Biological analogies opened alternative mechanisms.",
+    "A visual analogy suggested a different technology family.",
+    "Design was deferred in favor of a technology inventory.",
+    "The search moved from local implementation toward system architecture."
+  ],
+  "results": [],
+  "metrics": [],
+  "claims": [
+    {
+      "statement": "Trace backward from the acceptance condition to the first unsupported dependency; isolate and test.",
+      "status": "hypothesis",
+      "limitations": "Last operation may be correct; upstream input may be wrong."
+    },
+    {
+      "statement": "Separate command acknowledgement from independent postcondition; bound correction and stop on ambiguity.",
+      "status": "hypothesis",
+      "limitations": "Irreversible actions cannot be blindly repeated."
+    },
+    {
+      "statement": "Freeze functional contract; enumerate alternative mechanisms; filter compatibility; compare baselines.",
+      "status": "hypothesis",
+      "limitations": "A substitute can violate latency or cost constraints."
+    },
+    {
+      "statement": "Start with deterministic baseline; introduce learned models only for measured residual uncertainty.",
+      "status": "hypothesis",
+      "limitations": "Rules may become harder to maintain than a model."
+    },
+    {
+      "statement": "Separate generation, transport and application; model interface losses and total cost.",
+      "status": "hypothesis",
+      "limitations": "Transport losses may exceed gains."
+    },
+    {
+      "statement": "Estimate demand, queue and setup cost; compare pooled and dedicated resources.",
+      "status": "hypothesis",
+      "limitations": "Concurrent deadlines may require dedicated resources."
+    },
+    {
+      "statement": "Abstract function, map biological mechanism to compatible engineering primitives, test against ordinary design.",
+      "status": "hypothesis",
+      "limitations": "Natural form may be inefficient for engineered constraints."
+    },
+    {
+      "statement": "Extract observable capabilities, remove fictional assumptions, derive search terms, locate evidence and test feasibility.",
+      "status": "hypothesis",
+      "limitations": "Fiction may violate physical laws."
+    },
+    {
+      "statement": "Search complete solutions first; if inadequate, catalog mechanisms by typed function and interface; filter and compose under budget.",
+      "status": "hypothesis",
+      "limitations": "Unbounded collection delays delivery."
+    },
+    {
+      "statement": "Measure bottleneck; test local correction; escalate only if evidence shows a constraint; preserve rollback.",
+      "status": "hypothesis",
+      "limitations": "Architecture replacement may be excessive."
+    }
+  ],
+  "breakthroughs": [
+    "bounded capability catalog before design commitment"
+  ],
+  "heuristics": [
+    "Reverse endpoint diagnosis",
+    "Outcome verification",
+    "Mechanism substitution",
+    "Minimum sufficient intelligence",
+    "Spatial decoupling",
+    "Shared mobile resource",
+    "Functional biomimicry",
+    "Fiction-to-requirements",
+    "Capability catalog before commitment",
+    "Level escalation"
+  ],
+  "extracted_algorithms": [
+    {
+      "name": "Reverse endpoint diagnosis",
+      "inputs": [
+        "functional goal",
+        "constraints"
+      ],
+      "preconditions": [
+        "authorized task",
+        "finite budget"
+      ],
+      "steps": "Trace backward from the acceptance condition to the first unsupported dependency; isolate and test.",
+      "outputs": "candidate or diagnosis",
+      "failure_modes": "Last operation may be correct; upstream input may be wrong.",
+      "test": "Compare diagnosis time and correct root causes."
+    },
+    {
+      "name": "Outcome verification",
+      "inputs": [
+        "functional goal",
+        "constraints"
+      ],
+      "preconditions": [
+        "authorized task",
+        "finite budget"
+      ],
+      "steps": "Separate command acknowledgement from independent postcondition; bound correction and stop on ambiguity.",
+      "outputs": "candidate or diagnosis",
+      "failure_modes": "Irreversible actions cannot be blindly repeated.",
+      "test": "Inject failures in a synthetic pipeline; count false success."
+    },
+    {
+      "name": "Mechanism substitution",
+      "inputs": [
+        "functional goal",
+        "constraints"
+      ],
+      "preconditions": [
+        "authorized task",
+        "finite budget"
+      ],
+      "steps": "Freeze functional contract; enumerate alternative mechanisms; filter compatibility; compare baselines.",
+      "outputs": "candidate or diagnosis",
+      "failure_modes": "A substitute can violate latency or cost constraints.",
+      "test": "Equal-contract comparative benchmark."
+    },
+    {
+      "name": "Minimum sufficient intelligence",
+      "inputs": [
+        "functional goal",
+        "constraints"
+      ],
+      "preconditions": [
+        "authorized task",
+        "finite budget"
+      ],
+      "steps": "Start with deterministic baseline; introduce learned models only for measured residual uncertainty.",
+      "outputs": "candidate or diagnosis",
+      "failure_modes": "Rules may become harder to maintain than a model.",
+      "test": "Compare accuracy, maintenance and total cost."
+    },
+    {
+      "name": "Spatial decoupling",
+      "inputs": [
+        "functional goal",
+        "constraints"
+      ],
+      "preconditions": [
+        "authorized task",
+        "finite budget"
+      ],
+      "steps": "Separate generation, transport and application; model interface losses and total cost.",
+      "outputs": "candidate or diagnosis",
+      "failure_modes": "Transport losses may exceed gains.",
+      "test": "Compare local and remote alternatives under matched demand."
+    },
+    {
+      "name": "Shared mobile resource",
+      "inputs": [
+        "functional goal",
+        "constraints"
+      ],
+      "preconditions": [
+        "authorized task",
+        "finite budget"
+      ],
+      "steps": "Estimate demand, queue and setup cost; compare pooled and dedicated resources.",
+      "outputs": "candidate or diagnosis",
+      "failure_modes": "Concurrent deadlines may require dedicated resources.",
+      "test": "Simulate demand bursts and measure tail latency."
+    },
+    {
+      "name": "Functional biomimicry",
+      "inputs": [
+        "functional goal",
+        "constraints"
+      ],
+      "preconditions": [
+        "authorized task",
+        "finite budget"
+      ],
+      "steps": "Abstract function, map biological mechanism to compatible engineering primitives, test against ordinary design.",
+      "outputs": "candidate or diagnosis",
+      "failure_modes": "Natural form may be inefficient for engineered constraints.",
+      "test": "Compare matched performance with conventional design."
+    },
+    {
+      "name": "Fiction-to-requirements",
+      "inputs": [
+        "functional goal",
+        "constraints"
+      ],
+      "preconditions": [
+        "authorized task",
+        "finite budget"
+      ],
+      "steps": "Extract observable capabilities, remove fictional assumptions, derive search terms, locate evidence and test feasibility.",
+      "outputs": "candidate or diagnosis",
+      "failure_modes": "Fiction may violate physical laws.",
+      "test": "Blindly score feasibility and useful retrieved candidates."
+    },
+    {
+      "name": "Capability catalog before commitment",
+      "inputs": [
+        "functional goal",
+        "constraints"
+      ],
+      "preconditions": [
+        "authorized task",
+        "finite budget"
+      ],
+      "steps": "Search complete solutions first; if inadequate, catalog mechanisms by typed function and interface; filter and compose under budget.",
+      "outputs": "candidate or diagnosis",
+      "failure_modes": "Unbounded collection delays delivery.",
+      "test": "Compare architecture quality and total effort against early commitment."
+    },
+    {
+      "name": "Level escalation",
+      "inputs": [
+        "functional goal",
+        "constraints"
+      ],
+      "preconditions": [
+        "authorized task",
+        "finite budget"
+      ],
+      "steps": "Measure bottleneck; test local correction; escalate only if evidence shows a constraint; preserve rollback.",
+      "outputs": "candidate or diagnosis",
+      "failure_modes": "Architecture replacement may be excessive.",
+      "test": "Compare local-only and bounded multi-level search."
+    }
+  ],
+  "failures": [],
+  "alternatives": [],
+  "decisions": [
+    "extend existing records rather than duplicate"
+  ],
+  "tradeoffs": [
+    "search cost versus design quality"
+  ],
+  "counterexamples": [
+    "Last operation may be correct; upstream input may be wrong.",
+    "Irreversible actions cannot be blindly repeated.",
+    "A substitute can violate latency or cost constraints.",
+    "Rules may become harder to maintain than a model.",
+    "Transport losses may exceed gains.",
+    "Concurrent deadlines may require dedicated resources.",
+    "Natural form may be inefficient for engineered constraints.",
+    "Fiction may violate physical laws.",
+    "Unbounded collection delays delivery.",
+    "Architecture replacement may be excessive."
+  ],
+  "transfer_candidates": [
+    "Repair or software debugging",
+    "Data processing pipeline",
+    "Data storage or energy conversion",
+    "Document classification",
+    "Remote computing or centralized utilities",
+    "Shared laboratory instrument",
+    "Cooling or material transport",
+    "Interface design",
+    "Modular environmental monitoring",
+    "Software performance"
+  ],
+  "approximation_candidates": [],
+  "improvement_candidates": [
+    "typed capability catalog"
+  ],
+  "human_interventions": [],
+  "automation_candidates": [],
+  "open_questions": [
+    "comparative benefit unmeasured"
+  ],
+  "next_actions": [
+    "synthetic comparative benchmark"
+  ],
+  "checkpoint": "design only",
+  "verification_status": "no empirical validation",
+  "journey": [
+    "local defect",
+    "feedback proposal",
+    "mechanism alternatives",
+    "analogy",
+    "inventory"
+  ]
+}
