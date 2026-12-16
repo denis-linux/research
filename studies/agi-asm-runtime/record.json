@@ -1,0 +1,468 @@
+{
+  "id": "agi-asm-runtime",
+  "title": "Runtime selection by measured workload and evidence integrity",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "exploratory_measured_cpu_followups_pending",
+  "tags": [
+    "AGI",
+    "CPU",
+    "ASM",
+    "benchmark",
+    "provenance",
+    "architecture"
+  ],
+  "related_ids": [
+    "agi-autonomous-scaling",
+    "ALG-0008",
+    "ALG-0070",
+    "ALG-0077"
+  ],
+  "objective": "Evaluate llm.asm as a candidate backend; assign role after measurement, not from language or theoretical speed.",
+  "success_criteria": [
+    "same source weights, comparable workload, all repetitions retained",
+    "quality parity before deployment",
+    "verified repository persistence"
+  ],
+  "initial_state": "Existing llama.cpp backend, public upstream project, unassigned ASM role.",
+  "constraints": [
+    "CPU-only first experiment",
+    "no driver/kernel changes",
+    "public research: omit personal paths and raw private logs"
+  ],
+  "sources": [
+    {
+      "id": "E1",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "version": "db1c05124aa4dfb250560f8518cd8adb46e703fe",
+      "provenance": "upstream; prior chat description not independently audited in full",
+      "access": "public"
+    },
+    {
+      "id": "E2",
+      "url": "https://github.com/denis-linux/AGI/blob/022060646a054cfd65b1c2b6c562274432e01b2b/experiments/asm-runtime/bench-cpu.sh",
+      "provenance": "published benchmark runner"
+    },
+    {
+      "id": "E3",
+      "artifact": "measurements.json",
+      "provenance": "allowlisted primary report.json values from uploaded archive; archive SHA in file",
+      "access": "sanitized public derivative"
+    },
+    {
+      "id": "E4",
+      "url": "https://github.com/denis-linux/AGI/blob/364b7e2e29dc544de3c523f43e88bacc847889a9/experiments/asm-runtime/results-2026-12-15.md",
+      "provenance": "prior analysis; not independent replication"
+    },
+    {
+      "id": "E5",
+      "url": "https://github.com/denis-linux/AGI/commit/855d902a4728cda443c6c67b7ac1cbe6e9665e1d",
+      "provenance": "README diagram insertion"
+    },
+    {
+      "id": "E6",
+      "url": "https://github.com/denis-linux/AGI/commit/0f50519576df55fe43a1036b6d3657dd51099038",
+      "provenance": "SVG adaptation; original profile graphic described Assist differently"
+    }
+  ],
+  "actions": [
+    {
+      "step": 1,
+      "tool": "conversation",
+      "action": "Survey upstream features; propose alternative runtime and possible roles.",
+      "evidence": [
+        "E1"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "GitHub",
+      "action": "Publish install+benchmark script and project documentation.",
+      "evidence": [
+        "E2"
+      ]
+    },
+    {
+      "step": 3,
+      "tool": "local Linux",
+      "action": "Operator runs benchmark, pastes summary, then uploads one archive.",
+      "evidence": [
+        "E3"
+      ]
+    },
+    {
+      "step": 4,
+      "tool": "analysis",
+      "action": "Recompute means from JSON samples, compare same-thread and best-vs-best; report negative prefill.",
+      "evidence": [
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "step": 5,
+      "tool": "GitHub",
+      "action": "Find profile SVG, compare target canonical hierarchy, adapt two obsolete Assist labels, insert into target README.",
+      "evidence": [
+        "E5",
+        "E6"
+      ]
+    },
+    {
+      "step": 6,
+      "tool": "archive inspection and JS",
+      "action": "Reopen primary archive; preserve all 60 measured rates and durations without local paths, recompute means and sample SD.",
+      "evidence": [
+        "E3"
+      ]
+    }
+  ],
+  "environment": {
+    "cpu": "Xeon E5-2697 v4",
+    "cores": 18,
+    "logical_threads": 36,
+    "ram_reported_GiB": 60,
+    "kernel": "Linux 6.17.0-41-generic",
+    "model": "Qwen3-0.6B Q8_0",
+    "llama_build": 13093,
+    "ngl": 0,
+    "asm_build": "FAST_Q8=1",
+    "seed_token": 1000,
+    "reps": 3,
+    "thread_grid": [
+      1,
+      4,
+      8,
+      18,
+      36
+    ],
+    "affinity": "not controlled (llama cpu_mask=0x0)",
+    "quality_test": null
+  },
+  "observations": [
+    "ASM decode higher at every sampled same-thread count; best sampled configs 4 vs 8 threads",
+    "ASM prefill lower at every sampled count; different batch schedules",
+    "llama decode nonmonotone, especially 18 threads",
+    "ASM decode near plateau at 4–18 threads",
+    "Raw JSON exposes fractional measurements lost by Markdown report",
+    "ASM times 63 passes for 64 output tokens; llama times 64 from empty cache",
+    "SVG presentation can drift from canonical architecture"
+  ],
+  "results": [
+    "best observed decode 44.98 vs 43.5958 tok/s (+3.175%)",
+    "18-thread same-config gain 44.838%, not general gain",
+    "best sampled prefill 330.283 vs 610.077 tok/s; ASM lower ~45.86% (exploratory, unmatched batching)",
+    "No measured concurrent throughput or learning speed on target"
+  ],
+  "metrics": [
+    {
+      "unit": "tokens/s",
+      "baseline": "llama.cpp",
+      "sample_size": 3,
+      "raw": "measurements.json",
+      "uncertainty": "sample SD, not confidence interval; no significance test"
+    },
+    {
+      "unit": "configured threads",
+      "baseline": 8,
+      "result": 4,
+      "limitation": "not CPU-seconds or energy"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "ASM is faster in observed short decode configurations",
+      "status": "observed",
+      "evidence": [
+        "E3"
+      ],
+      "limitations": "single host, small sample, different seed state"
+    },
+    {
+      "statement": "More threads always improves decode",
+      "status": "refuted",
+      "evidence": [
+        "E3"
+      ],
+      "limitations": "counterexample within this benchmark only"
+    },
+    {
+      "statement": "ASM is a universal replacement",
+      "status": "hypothesis",
+      "evidence": [
+        "E3"
+      ],
+      "limitations": "unsupported; prefill regression weighs against"
+    },
+    {
+      "statement": "Multiple lightweight workers could benefit from smaller thread budgets",
+      "status": "hypothesis",
+      "evidence": [
+        "E3"
+      ],
+      "limitations": "shared memory bandwidth and scheduling may negate gain"
+    },
+    {
+      "statement": "Reflex learning, GPU workers, embedded sensing, bare-metal and tool synthesis could help",
+      "status": "hypothesis",
+      "evidence": [
+        "E1"
+      ],
+      "limitations": "not tested; upstream support and security require audit"
+    }
+  ],
+  "breakthroughs": [
+    "Select by workload phase and useful system throughput, not by fastest single score",
+    "A negative result can redirect role assignment rather than discard technology",
+    "Presentation artifact portability requires semantic compatibility, not blind copying"
+  ],
+  "heuristics": [
+    "Reuse upstream harness and same source weights",
+    "Compare equal budget and separately tuned configurations",
+    "Prefer machine-readable raw samples over rendered summaries",
+    "Keep candidate backend behind interchangeable interface",
+    "Save evidence, constraints, next action together"
+  ],
+  "extracted_algorithms": [
+    {
+      "name": "phase-aware role selection",
+      "inputs": [
+        "workloads",
+        "candidate engines",
+        "resource budgets",
+        "quality gate"
+      ],
+      "preconditions": "comparable semantics or explicit caveats",
+      "steps": [
+        "separate stages",
+        "sweep resource grid",
+        "retain samples",
+        "compare matched and tuned baselines",
+        "retain Pareto candidates",
+        "test end-to-end/concurrency",
+        "assign role only after gates"
+      ],
+      "outputs": "conditional deployment decision",
+      "failure_modes": [
+        "proxy optimization",
+        "unmatched work",
+        "resource contention"
+      ]
+    },
+    {
+      "name": "source-to-target artifact adaptation",
+      "inputs": [
+        "source artifact",
+        "target canonical spec"
+      ],
+      "preconditions": "authorized repos",
+      "steps": [
+        "locate original",
+        "compare semantics",
+        "preserve style",
+        "patch only conflicting labels",
+        "write dependencies and README",
+        "read back and render-test"
+      ],
+      "outputs": "traceable consistent artifact",
+      "failure_modes": [
+        "stale diagrams",
+        "missing asset",
+        "unverified rendering"
+      ]
+    },
+    {
+      "name": "primary-evidence replay",
+      "inputs": [
+        "archive",
+        "claims",
+        "repository manifest"
+      ],
+      "preconditions": "authorized artifact",
+      "steps": [
+        "hash original",
+        "parse without extracting unsafe paths",
+        "allowlist fields",
+        "recompute",
+        "compare earlier claims",
+        "record contradictions and gaps",
+        "commit and read back"
+      ],
+      "outputs": "sanitized reproducible evidence",
+      "failure_modes": [
+        "rounding",
+        "summary mistaken for source",
+        "private paths"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "Inflated gain if using 18-thread comparison as universal",
+      "reproduction": "44.78/30.9173 vs 44.98/43.5958",
+      "expected": "two explicit denominators",
+      "actual": "earlier discussion could suggest large universal gain; later corrected",
+      "cause": "baseline selection",
+      "cause_confidence": "high",
+      "attempted_fixes": [
+        "best-vs-best comparison"
+      ],
+      "verified_fix": "arithmetic replay",
+      "prevention": "label comparisons and preserve sweep",
+      "regression_test": "18-thread gain must not populate best-vs-best field"
+    },
+    {
+      "symptom": "Markdown drops fractional precision",
+      "reproduction": "reported 44.33 vs primary 44.98 at 4 threads",
+      "cause": "rendered integer-rounded samples/summary; implementation cause not inspected",
+      "cause_confidence": "medium",
+      "verified_fix": "recompute primary values",
+      "prevention": "numeric parser and raw precision tests",
+      "regression_test": "compare JSON samples to displayed aggregate within declared tolerance"
+    },
+    {
+      "symptom": "Unequal decode seed and batch schedules",
+      "cause": "harness semantics differ",
+      "cause_confidence": "high",
+      "verified_fix": null,
+      "prevention": "matched token IDs/cache state/timed passes and batch policy; keep separate unmatched labels",
+      "regression_test": "reject equivalence claim for 63 vs 64 passes"
+    },
+    {
+      "symptom": "Extra human relay: ask what to send after runner",
+      "cause": "no one-shot sanitized result bundle/authorized artifact return",
+      "cause_confidence": "high",
+      "verified_fix": null,
+      "prevention": "bundle automatically, authorized runner if available",
+      "regression_test": "dry-run with missing transfer channel returns exactly one archive path"
+    },
+    {
+      "symptom": "Profile SVG contradicted target Assist invariant",
+      "cause": "duplicated docs/version drift",
+      "cause_confidence": "high",
+      "verified_fix": "target SVG labels changed; commits observed; render not independently checked",
+      "prevention": "single source or semantic invariant checks",
+      "regression_test": "Assist has no nested generative LLM; SVG link resolves"
+    },
+    {
+      "symptom": "Prior assistant claimed archive analysis before visible archive inspection; upstream metrics cited with unavailable references in current context",
+      "cause": "evidence/provenance gap, not proof of fabrication",
+      "cause_confidence": "high for missing visible tool evidence",
+      "verified_fix": "current primary archive reopened and rates reproduced; upstream figures not promoted",
+      "prevention": "read before claim, source status per statement",
+      "regression_test": "missing source blocks measured claim"
+    }
+  ],
+  "alternatives": [
+    "native CPU llama build; matched prefill; different thread affinity; deterministic scripts/retrieval before learned router; lightweight classifier vs trainer; CPU/GPU split; isolated VM only"
+  ],
+  "decisions": [
+    "retain general llama.cpp; experimental ASM candidate; no final role assignment",
+    "preserve existing AGI record by reference; add primary measurement derivative here",
+    "exclude entire archive and local paths from publication"
+  ],
+  "tradeoffs": [
+    "decode vs prefill",
+    "per-worker latency vs aggregate throughput",
+    "configured threads vs actual resources",
+    "portability vs architectural consistency"
+  ],
+  "counterexamples": [
+    "18-thread llama slower than 8",
+    "36-thread ASM slower than 4 for decode",
+    "best single-worker throughput cannot be multiplied by worker count",
+    "fast runtime does not make model smarter"
+  ],
+  "transfer_candidates": [
+    {
+      "domain": "database/network/file I/O",
+      "mechanism": "sweep concurrency, distinguish latency and throughput",
+      "validation": "same query/data, cache and resource budget"
+    },
+    {
+      "domain": "OCR / ML inference",
+      "mechanism": "phase-aware backend selection",
+      "validation": "matched inputs and quality, end-to-end latency"
+    },
+    {
+      "domain": "documentation",
+      "mechanism": "copy artifact and reconcile invariant",
+      "validation": "link/render and semantic checks"
+    },
+    {
+      "domain": "research archives",
+      "mechanism": "raw evidence replay and privacy allowlist",
+      "validation": "independent source comparison and synthetic secret fixture"
+    }
+  ],
+  "approximation_candidates": [
+    {
+      "formula": "T≈P/r_prefill+G/r_decode",
+      "domain": "same engine/config and similar short workload only",
+      "assumptions": "no startup, overlap, context growth or switching overhead",
+      "validation": "real end-to-end runs; no extrapolation to long contexts or concurrency",
+      "uncertainty": "unquantified"
+    }
+  ],
+  "improvement_candidates": [
+    "phase-sensitive runtime routing",
+    "same-budget concurrent worker experiment",
+    "automated sanitized evidence export",
+    "semantic documentation consistency test",
+    "evidence class and denominator checks"
+  ],
+  "human_interventions": [
+    "request benchmark",
+    "execute local script",
+    "paste result",
+    "upload archive",
+    "request diagram copy"
+  ],
+  "automation_candidates": [
+    "direct GitHub write/readback",
+    "one local runner generates allowlisted bundle",
+    "authorized artifact channel when available",
+    "automated source manifest and claim check"
+  ],
+  "open_questions": [
+    "actual CPU time, memory bandwidth, RSS/PSS, energy",
+    "quality equivalence and long context",
+    "GPU support on RTX 3050",
+    "trainer equivalence vs PyTorch",
+    "concurrent throughput and latency"
+  ],
+  "next_actions": [
+    {
+      "priority": 1,
+      "task": "Prepare and run matched-work CPU concurrency benchmark 1/2/4/8 workers, pin cores, fixed total budgets, randomized repetitions; compare tuned baselines, aggregate useful throughput and p95, quality gate",
+      "dependency": "authorized target execution or one local runner",
+      "acceptance": "no quality regression and meaningful reproducible throughput gain at fixed resources; predeclare threshold and noise model"
+    },
+    {
+      "priority": 2,
+      "task": "Test actual tool selection against deterministic/semantic baseline and fallback",
+      "dependency": "held-out corpus and quality evaluator"
+    },
+    {
+      "priority": 3,
+      "task": "Verify upstream GPU compatibility and trainer source before matched tests",
+      "dependency": "upstream source audit and hardware"
+    },
+    {
+      "priority": 4,
+      "task": "Test extraction safeguards on independent archive and mismatched diagram",
+      "dependency": "independent fixtures"
+    }
+  ],
+  "checkpoint": {
+    "completed": [
+      "source archive inspected",
+      "measurement samples persisted",
+      "prior AGI results linked",
+      "retrospective recorded"
+    ],
+    "resume": "start next_actions[0]; do not rerun CPU single-worker benchmark unless protocol correction requires it",
+    "blocked": "No authorized server execution channel established in this session; no new hardware runs."
+  },
+  "verification_status": "primary numerical recomputation completed; not independent hardware replication; repo readback separate operation"
+}
