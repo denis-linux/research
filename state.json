@@ -25,5 +25,22 @@
         "CD4"
       ]
     }
+  },
+  "additional_checkpoints": {
+    "universe-research-evidence-and-workflow": {
+      "phase": "evidence_capture",
+      "next": "UR-T1",
+      "completed": [
+        "available dialogue audit",
+        "source artifact readbacks",
+        "canonical donor mapping"
+      ],
+      "pending": [
+        "primary source validation",
+        "independent experiments",
+        "benchmark"
+      ],
+      "scope": "visible current chat only; no private raw transcript"
+    }
   }
 }
