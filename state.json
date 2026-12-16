@@ -134,6 +134,16 @@
         "HV-T1"
       ],
       "record": "studies/hidden-value-research-coordination/record.json"
+    },
+    "activity-state-transition": {
+      "phase": "evidence_capture",
+      "next": "AST-T1",
+      "pending": [
+        "AST-T1",
+        "AST-T2"
+      ],
+      "record": "studies/activity-state-transition/record.json",
+      "status": "independent_tests_pending"
     }
   },
   "reconciliation": {
