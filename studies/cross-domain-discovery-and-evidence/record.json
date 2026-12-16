@@ -1,0 +1,917 @@
+{
+  "id": "cross-domain-discovery-and-evidence",
+  "title": "Cross-domain discovery, external experience and evidence integrity",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "partial_evidence_design_only",
+  "tags": [
+    "discovery",
+    "transfer",
+    "scimon",
+    "evidence"
+  ],
+  "related_ids": [
+    "ALG-0036",
+    "ALG-0048",
+    "ALG-0050",
+    "ALG-0070",
+    "ALG-0077",
+    "agent-experience-learning"
+  ],
+  "objective": "Extract reusable mechanisms and prevent false completion from the available current-chat history",
+  "success_criteria": [
+    "Traceable sanitized findings",
+    "Preserve uncertainty and pending tasks",
+    "Verify publication"
+  ],
+  "initial_state": "Compressed earlier dialogue and visible latest GitHub receipt; existing research studies",
+  "constraints": [
+    "No private raw dialogue or local infrastructure",
+    "No invented metrics",
+    "No full transcript access"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://github.com/denis-linux/methodology/blob/main/tool-first-intelligence-guide.md",
+      "provenance": "compressed current-chat technical summary; link not independently revalidated in this audit",
+      "access": "public reference; raw dialogue excluded",
+      "version": null
+    },
+    {
+      "id": "S2",
+      "url": "https://github.com/denis-linux/methodology/blob/main/recursive-incremental-development.md",
+      "provenance": "compressed current-chat technical summary; link not independently revalidated in this audit",
+      "access": "public reference; raw dialogue excluded",
+      "version": null
+    },
+    {
+      "id": "S3",
+      "url": "https://github.com/denis-linux/methodology/blob/main/hypothesis-discovery-and-application.md",
+      "provenance": "compressed current-chat technical summary; link not independently revalidated in this audit",
+      "access": "public reference; raw dialogue excluded",
+      "version": null
+    },
+    {
+      "id": "S4",
+      "url": "https://github.com/denis-linux/methodology/blob/main/randomized-context-exploration.md",
+      "provenance": "compressed current-chat technical summary; link not independently revalidated in this audit",
+      "access": "public reference; raw dialogue excluded",
+      "version": null
+    },
+    {
+      "id": "S5",
+      "url": "https://github.com/EagleW/Scientific-Inspiration-Machines-Optimized-for-Novelty",
+      "provenance": "compressed current-chat technical summary; link not independently revalidated in this audit",
+      "access": "public reference; raw dialogue excluded",
+      "version": null
+    },
+    {
+      "id": "S6",
+      "url": "https://github.com/denis-linux/methodology/blob/main/virtual-world-forward-planning.md",
+      "provenance": "compressed current-chat technical summary; link not independently revalidated in this audit",
+      "access": "public reference; raw dialogue excluded",
+      "version": null
+    },
+    {
+      "id": "S7",
+      "url": "https://github.com/denis-linux/methodology/blob/main/experience-cases/llm-from-scratch.md",
+      "provenance": "compressed current-chat technical summary; link not independently revalidated in this audit",
+      "access": "public reference; raw dialogue excluded",
+      "version": null
+    },
+    {
+      "id": "S8",
+      "url": "https://github.com/denis-linux/methodology/blob/main/external-attention-learning.md",
+      "provenance": "compressed current-chat technical summary; link not independently revalidated in this audit",
+      "access": "public reference; raw dialogue excluded",
+      "version": null
+    },
+    {
+      "id": "S9",
+      "url": "https://github.com/denis-linux/methodology/blob/main/algorithm-discovery-engine/README.md",
+      "provenance": "compressed current-chat technical summary; link not independently revalidated in this audit",
+      "access": "public reference; raw dialogue excluded",
+      "version": null
+    },
+    {
+      "id": "S10",
+      "url": "https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0077.json",
+      "provenance": "compressed current-chat technical summary; link not independently revalidated in this audit",
+      "access": "public reference; raw dialogue excluded",
+      "version": null
+    },
+    {
+      "id": "S11",
+      "url": "https://github.com/denis-linux/algorithm-factory/commit/2c543af878f2831edf313c920fa21511fa683843",
+      "provenance": "visible connector write and readback, blob baf5af1e6d342ceebd5718bb58f251b335c5ec46",
+      "access": "public",
+      "version": "2c543af878f2831edf313c920fa21511fa683843"
+    }
+  ],
+  "actions": [
+    {
+      "sequence": 1,
+      "date": null,
+      "objective": "Tool-first, physical representation, analogy and game simulation",
+      "starting_state": "research workflow goal",
+      "hypothesis": "Existing tools before development; map causal invariants and test simulation against reality",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Existing tools before development; map causal invariants and test simulation against reality",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "design",
+      "evidence_refs": [
+        "S1"
+      ],
+      "errors": [],
+      "lessons": [
+        "Existing tools before development; map causal invariants and test simulation against reality"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": []
+    },
+    {
+      "sequence": 2,
+      "date": null,
+      "objective": "Recursive incremental development and goal feedback",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Accepted version becomes baseline; feedback is signal not proof; unfinished work may be harder than initial work",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Accepted version becomes baseline; feedback is signal not proof; unfinished work may be harder than initial work",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "design",
+      "evidence_refs": [
+        "S2"
+      ],
+      "errors": [],
+      "lessons": [
+        "Accepted version becomes baseline; feedback is signal not proof; unfinished work may be harder than initial work"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        1
+      ]
+    },
+    {
+      "sequence": 3,
+      "date": null,
+      "objective": "Practical application and hypothesis discovery",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Mechanism × problem × domain; demand and independent feasibility tests; distinguish association from causal explanation",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Mechanism × problem × domain; demand and independent feasibility tests; distinguish association from causal explanation",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "design",
+      "evidence_refs": [
+        "S3"
+      ],
+      "errors": [],
+      "lessons": [
+        "Mechanism × problem × domain; demand and independent feasibility tests; distinguish association from causal explanation"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        2
+      ]
+    },
+    {
+      "sequence": 4,
+      "date": null,
+      "objective": "Random context exploration",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Fixed question, bounded direct/adjacent/random retrieval, record misses, compare equal budgets; personalized feeds are dependent",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Fixed question, bounded direct/adjacent/random retrieval, record misses, compare equal budgets; personalized feeds are dependent",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "hypothesis",
+      "evidence_refs": [
+        "S4"
+      ],
+      "errors": [],
+      "lessons": [
+        "Fixed question, bounded direct/adjacent/random retrieval, record misses, compare equal budgets; personalized feeds are dependent"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        3
+      ]
+    },
+    {
+      "sequence": 5,
+      "date": null,
+      "objective": "SciMON",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Reuse upstream published outputs before model reproduction; semantic neighbors, graph/citation context, iterative novelty feedback; custom lexical overlap is not novelty",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Reuse upstream published outputs before model reproduction; semantic neighbors, graph/citation context, iterative novelty feedback; custom lexical overlap is not novelty",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "reported installation; benchmark raw report unavailable",
+      "evidence_refs": [
+        "S5"
+      ],
+      "errors": [],
+      "lessons": [
+        "Reuse upstream published outputs before model reproduction; semantic neighbors, graph/citation context, iterative novelty feedback; custom lexical overlap is not novelty"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        4
+      ]
+    },
+    {
+      "sequence": 6,
+      "date": null,
+      "objective": "Virtual forward planning",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Model only causal relevant variables, calibrate simulator, search branches and validate best candidates physically",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Model only causal relevant variables, calibrate simulator, search branches and validate best candidates physically",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "design",
+      "evidence_refs": [
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Model only causal relevant variables, calibrate simulator, search branches and validate best candidates physically"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        5
+      ]
+    },
+    {
+      "sequence": 7,
+      "date": null,
+      "objective": "LLM from scratch case",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Reported SGD poor output, AdamW qualitatively better, positional embeddings and hyperparameter search; no controlled ablation or validation loss",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Reported SGD poor output, AdamW qualitatively better, positional embeddings and hyperparameter search; no controlled ablation or validation loss",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "secondary transcript summary",
+      "evidence_refs": [
+        "S7"
+      ],
+      "errors": [],
+      "lessons": [
+        "Reported SGD poor output, AdamW qualitatively better, positional embeddings and hyperparameter search; no controlled ablation or validation loss"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        6
+      ]
+    },
+    {
+      "sequence": 8,
+      "date": null,
+      "objective": "External attention",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Frozen weights, external archive, fixed active budget, retrieval and verified procedural memory; embedding is index not reversible experience",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Frozen weights, external archive, fixed active budget, retrieval and verified procedural memory; embedding is index not reversible experience",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "design; existing agent-experience-learning study",
+      "evidence_refs": [
+        "S8"
+      ],
+      "errors": [],
+      "lessons": [
+        "Frozen weights, external archive, fixed active budget, retrieval and verified procedural memory; embedding is index not reversible experience"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        7
+      ]
+    },
+    {
+      "sequence": 9,
+      "date": null,
+      "objective": "Human-guided algorithm discovery",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Preference, attention and spontaneous association are distinct signals; neutral elicitation before cues, independent correctness tests; popularity not truth",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Preference, attention and spontaneous association are distinct signals; neutral elicitation before cues, independent correctness tests; popularity not truth",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "design",
+      "evidence_refs": [
+        "S9"
+      ],
+      "errors": [],
+      "lessons": [
+        "Preference, attention and spontaneous association are distinct signals; neutral elicitation before cues, independent correctness tests; popularity not truth"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        8
+      ]
+    },
+    {
+      "sequence": 10,
+      "date": null,
+      "objective": "External algorithm catalog and publication",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Compare donor mechanism and target operation by contract, license, constraints and tests; archive report is not archive payload",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Compare donor mechanism and target operation by contract, license, constraints and tests; archive report is not archive payload",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "observed ALG-0077 readback; archive bytes unavailable",
+      "evidence_refs": [
+        "S10"
+      ],
+      "errors": [],
+      "lessons": [
+        "Compare donor mechanism and target operation by contract, license, constraints and tests; archive report is not archive payload"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        9
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "sequence": 1,
+      "date": null,
+      "objective": "Tool-first, physical representation, analogy and game simulation",
+      "starting_state": "research workflow goal",
+      "hypothesis": "Existing tools before development; map causal invariants and test simulation against reality",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Existing tools before development; map causal invariants and test simulation against reality",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "design",
+      "evidence_refs": [
+        "S1"
+      ],
+      "errors": [],
+      "lessons": [
+        "Existing tools before development; map causal invariants and test simulation against reality"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": []
+    },
+    {
+      "sequence": 2,
+      "date": null,
+      "objective": "Recursive incremental development and goal feedback",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Accepted version becomes baseline; feedback is signal not proof; unfinished work may be harder than initial work",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Accepted version becomes baseline; feedback is signal not proof; unfinished work may be harder than initial work",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "design",
+      "evidence_refs": [
+        "S2"
+      ],
+      "errors": [],
+      "lessons": [
+        "Accepted version becomes baseline; feedback is signal not proof; unfinished work may be harder than initial work"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        1
+      ]
+    },
+    {
+      "sequence": 3,
+      "date": null,
+      "objective": "Practical application and hypothesis discovery",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Mechanism × problem × domain; demand and independent feasibility tests; distinguish association from causal explanation",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Mechanism × problem × domain; demand and independent feasibility tests; distinguish association from causal explanation",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "design",
+      "evidence_refs": [
+        "S3"
+      ],
+      "errors": [],
+      "lessons": [
+        "Mechanism × problem × domain; demand and independent feasibility tests; distinguish association from causal explanation"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        2
+      ]
+    },
+    {
+      "sequence": 4,
+      "date": null,
+      "objective": "Random context exploration",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Fixed question, bounded direct/adjacent/random retrieval, record misses, compare equal budgets; personalized feeds are dependent",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Fixed question, bounded direct/adjacent/random retrieval, record misses, compare equal budgets; personalized feeds are dependent",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "hypothesis",
+      "evidence_refs": [
+        "S4"
+      ],
+      "errors": [],
+      "lessons": [
+        "Fixed question, bounded direct/adjacent/random retrieval, record misses, compare equal budgets; personalized feeds are dependent"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        3
+      ]
+    },
+    {
+      "sequence": 5,
+      "date": null,
+      "objective": "SciMON",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Reuse upstream published outputs before model reproduction; semantic neighbors, graph/citation context, iterative novelty feedback; custom lexical overlap is not novelty",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Reuse upstream published outputs before model reproduction; semantic neighbors, graph/citation context, iterative novelty feedback; custom lexical overlap is not novelty",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "reported installation; benchmark raw report unavailable",
+      "evidence_refs": [
+        "S5"
+      ],
+      "errors": [],
+      "lessons": [
+        "Reuse upstream published outputs before model reproduction; semantic neighbors, graph/citation context, iterative novelty feedback; custom lexical overlap is not novelty"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        4
+      ]
+    },
+    {
+      "sequence": 6,
+      "date": null,
+      "objective": "Virtual forward planning",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Model only causal relevant variables, calibrate simulator, search branches and validate best candidates physically",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Model only causal relevant variables, calibrate simulator, search branches and validate best candidates physically",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "design",
+      "evidence_refs": [
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Model only causal relevant variables, calibrate simulator, search branches and validate best candidates physically"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        5
+      ]
+    },
+    {
+      "sequence": 7,
+      "date": null,
+      "objective": "LLM from scratch case",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Reported SGD poor output, AdamW qualitatively better, positional embeddings and hyperparameter search; no controlled ablation or validation loss",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Reported SGD poor output, AdamW qualitatively better, positional embeddings and hyperparameter search; no controlled ablation or validation loss",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "secondary transcript summary",
+      "evidence_refs": [
+        "S7"
+      ],
+      "errors": [],
+      "lessons": [
+        "Reported SGD poor output, AdamW qualitatively better, positional embeddings and hyperparameter search; no controlled ablation or validation loss"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        6
+      ]
+    },
+    {
+      "sequence": 8,
+      "date": null,
+      "objective": "External attention",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Frozen weights, external archive, fixed active budget, retrieval and verified procedural memory; embedding is index not reversible experience",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Frozen weights, external archive, fixed active budget, retrieval and verified procedural memory; embedding is index not reversible experience",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "design; existing agent-experience-learning study",
+      "evidence_refs": [
+        "S8"
+      ],
+      "errors": [],
+      "lessons": [
+        "Frozen weights, external archive, fixed active budget, retrieval and verified procedural memory; embedding is index not reversible experience"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        7
+      ]
+    },
+    {
+      "sequence": 9,
+      "date": null,
+      "objective": "Human-guided algorithm discovery",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Preference, attention and spontaneous association are distinct signals; neutral elicitation before cues, independent correctness tests; popularity not truth",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Preference, attention and spontaneous association are distinct signals; neutral elicitation before cues, independent correctness tests; popularity not truth",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "design",
+      "evidence_refs": [
+        "S9"
+      ],
+      "errors": [],
+      "lessons": [
+        "Preference, attention and spontaneous association are distinct signals; neutral elicitation before cues, independent correctness tests; popularity not truth"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        8
+      ]
+    },
+    {
+      "sequence": 10,
+      "date": null,
+      "objective": "External algorithm catalog and publication",
+      "starting_state": "prior conceptual work",
+      "hypothesis": "Compare donor mechanism and target operation by contract, license, constraints and tests; archive report is not archive payload",
+      "action": "Discussed or documented mechanism; see source",
+      "tool": "dialogue / GitHub; exact historical parameters unavailable",
+      "rationale": "Compare donor mechanism and target operation by contract, license, constraints and tests; archive report is not archive payload",
+      "expected_outcome": "transferable procedure",
+      "actual_outcome": "observed ALG-0077 readback; archive bytes unavailable",
+      "evidence_refs": [
+        "S10"
+      ],
+      "errors": [],
+      "lessons": [
+        "Compare donor mechanism and target operation by contract, license, constraints and tests; archive report is not archive payload"
+      ],
+      "decision": "retain as candidate unless evidence supports more",
+      "next_step": "independent test or source recovery",
+      "depends_on": [
+        9
+      ]
+    }
+  ],
+  "environment": {
+    "hardware": null,
+    "software": "GitHub connector; historical SciMON local installation reported",
+    "seed": null
+  },
+  "observations": [
+    "Existing tools before development; map causal invariants and test simulation against reality",
+    "Accepted version becomes baseline; feedback is signal not proof; unfinished work may be harder than initial work",
+    "Mechanism × problem × domain; demand and independent feasibility tests; distinguish association from causal explanation",
+    "Fixed question, bounded direct/adjacent/random retrieval, record misses, compare equal budgets; personalized feeds are dependent",
+    "Reuse upstream published outputs before model reproduction; semantic neighbors, graph/citation context, iterative novelty feedback; custom lexical overlap is not novelty",
+    "Model only causal relevant variables, calibrate simulator, search branches and validate best candidates physically",
+    "Reported SGD poor output, AdamW qualitatively better, positional embeddings and hyperparameter search; no controlled ablation or validation loss",
+    "Frozen weights, external archive, fixed active budget, retrieval and verified procedural memory; embedding is index not reversible experience",
+    "Preference, attention and spontaneous association are distinct signals; neutral elicitation before cues, independent correctness tests; popularity not truth",
+    "Compare donor mechanism and target operation by contract, license, constraints and tests; archive report is not archive payload"
+  ],
+  "results": [
+    {
+      "result": "ALG-0077 v1.11 saved and read back",
+      "status": "observed",
+      "evidence_refs": [
+        "S11"
+      ]
+    },
+    {
+      "result": "SciMON installation reported 63 files, 986M data and 670M results; units as reported, not byte counts",
+      "status": "reported",
+      "evidence_refs": [
+        "S5"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "name": "SciMON inventory files",
+      "value": 63,
+      "unit": "files",
+      "baseline": null,
+      "sample_size": 1,
+      "uncertainty": "reported in compressed history; raw inventory absent",
+      "raw_data_refs": []
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Existing tools before development; map causal invariants and test simulation against reality",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S1"
+      ],
+      "limitations": "design"
+    },
+    {
+      "statement": "Accepted version becomes baseline; feedback is signal not proof; unfinished work may be harder than initial work",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S2"
+      ],
+      "limitations": "design"
+    },
+    {
+      "statement": "Mechanism × problem × domain; demand and independent feasibility tests; distinguish association from causal explanation",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S3"
+      ],
+      "limitations": "design"
+    },
+    {
+      "statement": "Fixed question, bounded direct/adjacent/random retrieval, record misses, compare equal budgets; personalized feeds are dependent",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S4"
+      ],
+      "limitations": "hypothesis"
+    },
+    {
+      "statement": "Reuse upstream published outputs before model reproduction; semantic neighbors, graph/citation context, iterative novelty feedback; custom lexical overlap is not novelty",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S5"
+      ],
+      "limitations": "reported installation; benchmark raw report unavailable"
+    },
+    {
+      "statement": "Model only causal relevant variables, calibrate simulator, search branches and validate best candidates physically",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S6"
+      ],
+      "limitations": "design"
+    },
+    {
+      "statement": "Reported SGD poor output, AdamW qualitatively better, positional embeddings and hyperparameter search; no controlled ablation or validation loss",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S7"
+      ],
+      "limitations": "secondary transcript summary"
+    },
+    {
+      "statement": "Frozen weights, external archive, fixed active budget, retrieval and verified procedural memory; embedding is index not reversible experience",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S8"
+      ],
+      "limitations": "design; existing agent-experience-learning study"
+    },
+    {
+      "statement": "Preference, attention and spontaneous association are distinct signals; neutral elicitation before cues, independent correctness tests; popularity not truth",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S9"
+      ],
+      "limitations": "design"
+    },
+    {
+      "statement": "Compare donor mechanism and target operation by contract, license, constraints and tests; archive report is not archive payload",
+      "status": "observed",
+      "evidence_refs": [
+        "S10"
+      ],
+      "limitations": "observed ALG-0077 readback; archive bytes unavailable"
+    }
+  ],
+  "breakthroughs": [
+    "Use algorithm catalogs as donors of operations rather than prompts",
+    "Separate novelty retrieval from correctness evaluation",
+    "Separate source existence, byte access, analysis, publication and restoration",
+    "Use attention and preference as candidate generators, not evaluators"
+  ],
+  "heuristics": [
+    "Existing tools before development; map causal invariants and test simulation against reality",
+    "Accepted version becomes baseline; feedback is signal not proof; unfinished work may be harder than initial work",
+    "Mechanism × problem × domain; demand and independent feasibility tests; distinguish association from causal explanation",
+    "Fixed question, bounded direct/adjacent/random retrieval, record misses, compare equal budgets; personalized feeds are dependent",
+    "Reuse upstream published outputs before model reproduction; semantic neighbors, graph/citation context, iterative novelty feedback; custom lexical overlap is not novelty",
+    "Model only causal relevant variables, calibrate simulator, search branches and validate best candidates physically",
+    "Reported SGD poor output, AdamW qualitatively better, positional embeddings and hyperparameter search; no controlled ablation or validation loss",
+    "Frozen weights, external archive, fixed active budget, retrieval and verified procedural memory; embedding is index not reversible experience",
+    "Preference, attention and spontaneous association are distinct signals; neutral elicitation before cues, independent correctness tests; popularity not truth",
+    "Compare donor mechanism and target operation by contract, license, constraints and tests; archive report is not archive payload"
+  ],
+  "extracted_algorithms": [
+    {
+      "inputs": [
+        "goal",
+        "baseline",
+        "donor catalog"
+      ],
+      "preconditions": [
+        "authorized sources",
+        "fixed evaluator"
+      ],
+      "steps": [
+        "inventory",
+        "map operation contracts",
+        "select compatible donor",
+        "test against baseline and counterexamples",
+        "promote or reject"
+      ],
+      "outputs": [
+        "versioned candidate and evidence"
+      ],
+      "failure_modes": [
+        "semantic mismatch",
+        "license conflict",
+        "proxy optimization"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "Report or analyzer published without payload",
+      "cause": "manifest mismatch; precise historical cause unavailable",
+      "cause_confidence": "partial",
+      "attempted_fixes": [
+        "ALG-0077 v1.11"
+      ],
+      "verified_fix": "document readback only",
+      "prevention": "reconcile actual payload and hash",
+      "regression_test": "CD4"
+    },
+    {
+      "symptom": "SciMON lexical overlap interpreted as novelty",
+      "cause": "metric construct mismatch",
+      "cause_confidence": "high conceptual",
+      "attempted_fixes": [],
+      "verified_fix": null,
+      "prevention": "blind novelty and correctness evaluation",
+      "regression_test": "CD2"
+    },
+    {
+      "symptom": "Upstream legacy API and potential script defects",
+      "cause": "historical source inspection summary; not executed",
+      "cause_confidence": "unverified",
+      "attempted_fixes": [],
+      "verified_fix": null,
+      "prevention": "pin revision and smoke test before expensive runs",
+      "regression_test": "CD1"
+    }
+  ],
+  "alternatives": [
+    "direct retrieval",
+    "random retrieval",
+    "mixed retrieval",
+    "existing tool",
+    "new implementation"
+  ],
+  "decisions": [
+    "Use existing canonical methodologies as references",
+    "Do not publish unavailable raw artifacts or unverified report metrics"
+  ],
+  "tradeoffs": [
+    "diversity versus relevance",
+    "compression versus exceptions",
+    "simulation cost versus real trials"
+  ],
+  "counterexamples": [
+    "Random retrieval can waste budget",
+    "Similar text can express different mechanisms",
+    "A simulation can optimize an inaccurate model",
+    "A popular answer can be false"
+  ],
+  "transfer_candidates": [
+    {
+      "domain": "software optimization",
+      "change": "map donor operation to measured bottleneck"
+    },
+    {
+      "domain": "research literature",
+      "change": "citation and semantic graph retrieval"
+    },
+    {
+      "domain": "agent memory",
+      "change": "separate role archive and active context"
+    },
+    {
+      "domain": "deployment",
+      "change": "manifest and actual restoration"
+    }
+  ],
+  "approximation_candidates": [
+    {
+      "variables": [
+        "p",
+        "n"
+      ],
+      "formula": "1-(1-p)^n",
+      "domain": "independent trials with constant success probability",
+      "assumptions": "independence and known p",
+      "validation": "estimate on held-out corpus",
+      "uncertainty": "personalized feeds violate independence"
+    }
+  ],
+  "improvement_candidates": [
+    "Add per-study queue reconciliation and preserve earlier pending tasks",
+    "Compare donor transfer under fixed evaluator"
+  ],
+  "human_interventions": [
+    "manual report relay",
+    "repeat publication requests"
+  ],
+  "automation_candidates": [
+    "direct connector readback",
+    "authorized artifact runner",
+    "manifest reconciliation"
+  ],
+  "open_questions": [
+    "Raw report and archive availability",
+    "Does mixed retrieval outperform direct retrieval?",
+    "Which donor transfers improve actual tasks?"
+  ],
+  "next_actions": [
+    {
+      "id": "CD1",
+      "priority": 1,
+      "action": "Recover authorized SciMON report and archive manifest; pin upstream revision and verify license; recompute metrics from raw outputs",
+      "dependencies": [],
+      "acceptance": "Per-file counts, hashes, paired metrics and missing evidence explicitly reconciled",
+      "budget": "one bounded session",
+      "owner": "next authorized agent"
+    },
+    {
+      "id": "CD2",
+      "priority": 2,
+      "action": "Compare direct, random and mixed retrieval on frozen questions and corpus, equal total budget, blind evaluation",
+      "dependencies": [
+        "CD1"
+      ],
+      "acceptance": "Report useful verified hypotheses per hour, precision, cost and uncertainty including null results",
+      "budget": "pilot 20 questions, 3 seeds",
+      "owner": "next authorized runner"
+    },
+    {
+      "id": "CD3",
+      "priority": 3,
+      "action": "Mine public algorithm catalog by operation contract; test one donor against existing baseline and counterexamples",
+      "dependencies": [],
+      "acceptance": "License and revision recorded; independent correctness and performance tests; reject regressions",
+      "budget": "one bounded pilot",
+      "owner": "next authorized agent"
+    },
+    {
+      "id": "CD4",
+      "priority": 4,
+      "action": "Replay source coverage and multi-study queue reconciliation on synthetic missing/duplicate/stale fixtures",
+      "dependencies": [],
+      "acceptance": "No lost pending tasks or duplicate IDs; distinguish summary from raw evidence",
+      "budget": "one bounded session",
+      "owner": "next agent"
+    }
+  ],
+  "checkpoint": {
+    "phase": "partial retrospective",
+    "next": "CD1",
+    "pending": [
+      "CD1",
+      "CD2",
+      "CD3",
+      "CD4"
+    ]
+  },
+  "verification_status": "Historical ALG-0077 receipt visible; new files require readback; no independent experiment"
+}
