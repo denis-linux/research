@@ -187,3 +187,7 @@ Actual journey is separate from proposed optimization. Evidence and empirical li
 - [Declarative goals and adaptive opportunity](studies/declarative-goals-and-adaptive-opportunity/README.md) — ten sanitized candidate mechanisms, counterexamples and prospective tests; no independent empirical validation. [Record](studies/declarative-goals-and-adaptive-opportunity/record.json).
 
 - [Adaptive model role discovery](studies/adaptive-model-role-discovery/README.md) — ten transferable mechanisms, activation/lifecycle tests, negative-result repurposing; qualitative, independent validation pending.
+
+
+## От опыта к функциональной способности
+[Обезличенное исследование: 15 кандидатов](studies/chat-experience-to-capability-2026-12-17/README.md) — два контура улучшения, приобретение компетенций, метаобучение из поправок, возобновление и конфиденциальность. Качественная реконструкция, эксперименты не проведены.
