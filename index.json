@@ -201,6 +201,17 @@
         "verification",
         "composition"
       ]
+    },
+    {
+      "id": "agi-engineering-progress-map",
+      "path": "studies/agi-engineering-progress-map/README.md",
+      "record": "studies/agi-engineering-progress-map/record.json",
+      "status": "partial_evidence_design_only",
+      "tags": [
+        "AGI",
+        "multi-criteria",
+        "decision-interface"
+      ]
     }
   ]
 }
