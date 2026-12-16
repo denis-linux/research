@@ -56,3 +56,7 @@ P2: comprehension study: static nested schema vs chat trace vs physical analogy,
 P3: two logical units on one slot then actual multiple workers; bounded A2A, DAG, cancellation, deadlock tests; compare end-to-end quality and speed.
 P4: test skill acquisition and transfer on unseen domain; only then consider fine-tuning.
 Resume by reading FNA/1 and record.json, run P0 then P1; do not repeat already published specifications. ALG-0077 applied by direct GitHub actions, no human relay or confirmations. Research audit improvement: per-episode evidence ledger, explicit feedback-driven representation changes, separate documentation/empirical verification, checkpoint after limited batches. No new algorithm ID needed if existing records can absorb delta.
+
+
+## Deep audit and continuation
+[Hidden mechanisms](hidden-mechanisms.md) — H01–H12, ten requested questions, transfer, counterexamples and tests; hypotheses, not independent results. [Journey](journey.md) — actual, optimized and future paths. [Record](record.json).
