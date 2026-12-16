@@ -94,6 +94,26 @@
       "budget": "design then bounded pilot",
       "study": "universe-research-evidence-and-workflow",
       "owner": "next authorized agent"
+    },
+    {
+      "id": "AST-T1",
+      "action": "Build deterministic synthetic trajectory fixture: equal immediate output, delayed wear, conflicting goals, uncertain effect, mandatory constraint and null case. Compare immediate-only versus trajectory-aware selection.",
+      "acceptance": "Frozen oracle; report violations, regret and overhead; no invented empirical human effect",
+      "dependencies": [],
+      "budget": "one bounded session",
+      "owner": "next authorized agent",
+      "study": "activity-state-transition"
+    },
+    {
+      "id": "AST-T2",
+      "action": "Run matched-budget repeated task experiment with and without validated experience reuse; test held-out transfer and account for capture/retrieval overhead.",
+      "acceptance": "Report quality, total time, transfer and uncertainty; retain baseline on regression",
+      "dependencies": [
+        "AST-T1"
+      ],
+      "budget": "bounded pilot",
+      "owner": "next authorized runner",
+      "study": "activity-state-transition"
     }
   ],
   "additional_studies": {
