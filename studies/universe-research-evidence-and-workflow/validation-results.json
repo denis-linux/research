@@ -1,0 +1,58 @@
+{
+  "scope": "deterministic synthetic tests executed in JS orchestration session; Node CLI wrapper not independently run; exact comparison requires expected contents",
+  "actual_registry_errors": [],
+  "rows": [
+    {
+      "name": "missing file",
+      "baseline_detected": true,
+      "errors": [
+        "missing:conclusions.md"
+      ]
+    },
+    {
+      "name": "wrong content",
+      "baseline_detected": false,
+      "errors": [
+        "mismatch:journey.md"
+      ]
+    },
+    {
+      "name": "invalid JSON",
+      "baseline_detected": false,
+      "errors": [
+        "mismatch:record.json",
+        "invalid record JSON"
+      ]
+    },
+    {
+      "name": "missing index",
+      "baseline_detected": false,
+      "errors": [
+        "index cardinality"
+      ]
+    },
+    {
+      "name": "missing task",
+      "baseline_detected": false,
+      "errors": [
+        "queue:UR-T1",
+        "checkpoint"
+      ]
+    },
+    {
+      "name": "stale checkpoint",
+      "baseline_detected": false,
+      "errors": [
+        "checkpoint"
+      ]
+    },
+    {
+      "name": "unchanged",
+      "baseline_detected": false,
+      "errors": []
+    }
+  ],
+  "candidate_faults_detected": 6,
+  "baseline_faults_detected": 1,
+  "control_errors": []
+}
