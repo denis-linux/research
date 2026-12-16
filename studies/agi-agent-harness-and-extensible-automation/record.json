@@ -1,0 +1,82 @@
+{
+  "id": "agi-agent-harness-and-extensible-automation",
+  "title": "Agent harness, typed escalation and extensible automation",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "qualitative_observations_and_unvalidated_design",
+  "tags": [
+    "AGI",
+    "agent-harness",
+    "typed-escalation",
+    "automation",
+    "experience"
+  ],
+  "related_ids": [
+    "ALG-0039",
+    "ALG-0068",
+    "ALG-0077",
+    "ALG-0070",
+    "ALG-0026"
+  ],
+  "objective": "Extract transferable mechanisms from current AGI dialogue without duplicating existing algorithms",
+  "sources": [
+    "README.md#источники-и-следы"
+  ],
+  "candidates": [
+    {
+      "id": "H1",
+      "title": "Улучшение способности через изменение среды",
+      "status": "unvalidated_transfer_hypothesis",
+      "validation": "Инструмент не компенсирует незнание основ; лишние инструменты увеличивают шум и риск. Контрпример: модель не умеет интерпретировать ошибки компилятора."
+    },
+    {
+      "id": "H2",
+      "title": "Эскалация по типу дефицита, а не размеру модели",
+      "status": "unvalidated_transfer_hypothesis",
+      "validation": "Классы могут пересекаться; высокий риск требует эксперта даже при простом запросе. Контрпример: уверенная малая модель неверно выбирает инструмент."
+    },
+    {
+      "id": "H3",
+      "title": "Инверсия зависимости: функция стабильна, исполнитель заменяем",
+      "status": "unvalidated_transfer_hypothesis",
+      "validation": "Одинаковый формат не означает одинаковое качество и семантику; адаптер имеет стоимость. Контрпример: API совместим, но модель не поддерживает вызов инструментов."
+    },
+    {
+      "id": "H4",
+      "title": "Автоматизация будущих расширений через обнаружение",
+      "status": "unvalidated_transfer_hypothesis",
+      "validation": "Динамическое обнаружение может исполнить нежелательный файл; номера не выражают DAG, установка не транзакционна. Контрпример: новый модуль требует несовместимой версии зависимости."
+    },
+    {
+      "id": "H5",
+      "title": "Перенос проверки на границу применения",
+      "status": "unvalidated_transfer_hypothesis",
+      "validation": "Нельзя пропускать проверку при иных данных, высоких рисках или слабом источнике. Контрпример: высокий SWE-bench у сильной модели не гарантирует успех слабой."
+    },
+    {
+      "id": "H6",
+      "title": "Рекурсивное устранение человеческого посредничества",
+      "status": "unvalidated_transfer_hypothesis",
+      "validation": "Не автоматизировать важные человеческие решения; стоимость поддержки может превышать выгоду. Контрпример: разовая задача с дорогой интеграцией."
+    },
+    {
+      "id": "H7",
+      "title": "Компиляция опыта в более дешёвый маршрут",
+      "status": "unvalidated_transfer_hypothesis",
+      "validation": "Не все задачи повторяемы; автоматизация может законсервировать ошибки. Контрпример: изменившийся API или уникальная задача."
+    },
+    {
+      "id": "H8",
+      "title": "Разделение уровней доказательства и полноты архитектуры",
+      "status": "unvalidated_transfer_hypothesis",
+      "validation": "Проверка стоит времени; самопроверка не независима. Контрпример: commit существует, но скрипт не устанавливается."
+    }
+  ],
+  "limitations": [
+    "No target runtime test",
+    "No independent causal validation",
+    "Full text of entire catalogs not audited",
+    "Public sanitized reconstruction only"
+  ],
+  "next_action": "Contract smoke test and isolated dispatcher fixtures if deployment is requested"
+}
