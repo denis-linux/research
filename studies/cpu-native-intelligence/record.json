@@ -1,0 +1,396 @@
+{
+  "id": "cpu-native-intelligence",
+  "title": "CPU-native heterogeneous cognitive execution",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "hypothesis_and_analytic_checks_only",
+  "tags": [
+    "cpu",
+    "scheduling",
+    "neurosymbolic",
+    "resource-awareness"
+  ],
+  "related_ids": [
+    "agi-autonomous-scaling",
+    "ALG-0063",
+    "ALG-0070",
+    "ALG-0077"
+  ],
+  "objective": "Design CPU-first intelligence around comparative hardware capabilities rather than GPU-style dense inference; maximize correctly completed tasks per resource.",
+  "success_criteria": [
+    "Frozen task-level quality and safety requirements; compare end-to-end latency, throughput, joules per correct task, peak RSS and human interventions under equal CPU/RAM limits.",
+    "No claim of novelty or speedup without independent evidence."
+  ],
+  "initial_state": "A CPU-only architecture was requested; assistant proposed an intelligence kernel, shared resource pool and specialized task executors.",
+  "constraints": [
+    "No GPU in target experiment; no private infrastructure inventory or raw chat publication; no target execution access established."
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "provenance": "Sanitized current dialogue, initial user question and assistant sections 1–9",
+      "version": "available conversation before audit",
+      "access": "private original; technical paraphrase only"
+    },
+    {
+      "id": "S2",
+      "url": "https://github.com/denis-linux/methodology/blob/main/strength-based-role-allocation.md",
+      "provenance": "repository read",
+      "version": "304e6f14372a2dd7a4aaef0851c18b4130f0b7fa"
+    },
+    {
+      "id": "S3",
+      "url": "https://github.com/denis-linux/methodology/blob/main/neural-computation-offloading.md",
+      "version": "read during audit"
+    },
+    {
+      "id": "S4",
+      "url": "https://github.com/denis-linux/research/blob/main/studies/agi-autonomous-scaling/README.md",
+      "version": "2eea9fc056c4dabda322cd6950278f7cbcd93921"
+    },
+    {
+      "id": "S5",
+      "url": "https://github.com/microsoft/BitNet",
+      "access": "candidate upstream; original benchmark not retrieved during audit"
+    }
+  ],
+  "actions": [
+    {
+      "step": 1,
+      "tool": "dialogue",
+      "inputs": "CPU vs GPU analogy",
+      "outputs": "hardware-first design goal",
+      "evidence": [
+        "S1"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "design reasoning",
+      "outputs": "logic/search/prediction/coding/learning/verification roles, OS scheduler analogy, shared RAM",
+      "evidence": [
+        "S1"
+      ]
+    },
+    {
+      "step": 3,
+      "tool": "arithmetic",
+      "outputs": "DDR bandwidth upper bound and explicit assumptions",
+      "evidence": [
+        "S1",
+        "D1"
+      ]
+    },
+    {
+      "step": 4,
+      "tool": "GitHub connector",
+      "outputs": "repository README/index and relevant methods inspected; duplicate mechanisms mapped to existing records",
+      "evidence": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "environment": {
+    "hardware": "generic CPU-only x86 AVX2 testbed; illustrative 18 physical cores / 36 logical threads; exact private inventory omitted",
+    "software": "candidate llama.cpp, BitNet.cpp, OpenMP, oneTBB, FAISS, Z3, SWI-Prolog, SQLite, ONNX Runtime; versions unpinned",
+    "seed": null
+  },
+  "observations": [
+    "The initial answer treated a shared memory pool as architecture, not a measured result.",
+    "The prior scaling study requires private logical unit memory; shared physical RAM does not imply shared logical access.",
+    "The assistant offered numerical potential/complexity ratings without empirical calibration; these are not evidence.",
+    "No experiment, logs or physical baseline was present in the current dialogue."
+  ],
+  "results": [
+    {
+      "id": "D1",
+      "type": "conditional arithmetic",
+      "formula": "channels * 2133e6 transfers/s * 8 bytes",
+      "inputs": {
+        "rate_MT_s": 2133,
+        "bytes_per_transfer": 8,
+        "channels": [
+          2,
+          4
+        ]
+      },
+      "outputs_GB_s": [
+        34.128,
+        68.256
+      ],
+      "ratio": 2,
+      "limitations": "Peak theoretical decimal GB/s; actual channel population, rate, contention and efficiency unverified."
+    }
+  ],
+  "metrics": [
+    {
+      "name": "theoretical memory bandwidth",
+      "unit": "GB/s",
+      "baseline": 34.128,
+      "candidate": 68.256,
+      "sample_size": 0,
+      "uncertainty": "not empirical",
+      "raw_data_reference": "D1"
+    },
+    {
+      "name": "measured task success/latency/energy",
+      "value": null,
+      "reason": "no runs"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Heterogeneous CPU execution can improve task-level efficiency by skipping unnecessary inference.",
+      "status": "hypothesis",
+      "evidence": [
+        "S1",
+        "S3"
+      ],
+      "limitations": "Routing, verification and memory contention may erase savings."
+    },
+    {
+      "statement": "Doubling active equal-rate independent memory channels doubles theoretical peak bandwidth.",
+      "status": "validated",
+      "evidence": [
+        "D1"
+      ],
+      "limitations": "Mathematical result only, not speedup."
+    },
+    {
+      "statement": "BitNet speedup 2.37–6.17x on selected x86 baselines was mentioned.",
+      "status": "observed",
+      "evidence": [
+        "S1"
+      ],
+      "limitations": "Reported claim in dialogue; primary benchmark not inspected, not transferable to target; do not cite as verified."
+    },
+    {
+      "statement": "18 physical cores and 36 logical threads are not equivalent to 36 independent full cores.",
+      "status": "observed",
+      "evidence": [
+        "S1"
+      ],
+      "limitations": "SMT shares execution resources; profile actual topology."
+    }
+  ],
+  "breakthroughs": [
+    "Change the workload to fit the resource instead of optimizing a mismatched workload.",
+    "Treat token generation as an optional expensive operation and the unit of success as an original task.",
+    "Distinguish logical memory ownership from physical memory allocation; can reuse CPU scheduling while preserving per-unit ownership.",
+    "Parallelize the DAG of independent operations, not arbitrary reasoning tokens; throughput and latency can diverge."
+  ],
+  "heuristics": [
+    "Resource first → capability → eligible task → baseline → conditional assignment.",
+    "Use verified native tool for deterministic work; LLM fallback for ambiguity.",
+    "Count critical path, shared bandwidth and overhead rather than nominal worker count."
+  ],
+  "extracted_algorithms": [
+    {
+      "name": "Capability-aware execution",
+      "inputs": [
+        "task DAG",
+        "executor contracts",
+        "measured topology/cost",
+        "quality gates"
+      ],
+      "preconditions": [
+        "authorized executors",
+        "comparable tasks"
+      ],
+      "steps": [
+        "remove unnecessary stages",
+        "inventory eligible executors",
+        "estimate total cost and critical path including shared resource contention",
+        "schedule ready tasks within CPU/RAM budgets",
+        "verify result and fallback",
+        "update profiles after load changes"
+      ],
+      "outputs": [
+        "verified result",
+        "trace and cost"
+      ],
+      "failure_modes": [
+        "incorrect routing",
+        "oversubscription",
+        "stale profile",
+        "unbounded search"
+      ],
+      "reuse": [
+        "ALG-0063",
+        "ALG-0077",
+        "SBRA",
+        "NCO",
+        "BDO"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "Professor/schoolchildren analogy implies superior intelligence or one independent professor per core",
+      "expected": "hardware capability not anthropomorphic intelligence",
+      "actual": "oversimplified analogy",
+      "cause": "conceptual conflation",
+      "cause_confidence": "high for text",
+      "attempted_fixes": [
+        "distinguish latency-oriented cores, SIMD/SIMT, SMT and memory hierarchy"
+      ],
+      "verified_fix": null,
+      "prevention": "require capability-to-operation mapping and counterexample",
+      "regression_test": "dense batched GEMM versus irregular branching"
+    },
+    {
+      "symptom": "Static core allocation and channel peak imply speedup",
+      "expected": "measure actual topology and co-run interference",
+      "actual": "illustrative allocation and peak arithmetic only",
+      "cause": "missing target profile",
+      "cause_confidence": "high",
+      "attempted_fixes": [
+        "separate estimates from measurements"
+      ],
+      "verified_fix": null,
+      "prevention": "profile physical siblings, NUMA, RAM bandwidth and concurrent tasks",
+      "regression_test": "two memory-bound workers vs isolated execution"
+    },
+    {
+      "symptom": "Current audit initial bulk tool output truncated",
+      "expected": "complete source coverage",
+      "actual": "partial tool display",
+      "cause": "response size limit",
+      "cause_confidence": "high",
+      "attempted_fixes": [
+        "retrieve targeted files/sections and compact index"
+      ],
+      "verified_fix": "targeted retrieval succeeded; full unrelated corpus not read",
+      "prevention": "coverage ledger with source revision and ranges",
+      "regression_test": "oversized README and index fixture"
+    }
+  ],
+  "alternatives": [
+    "single CPU LLM with tools baseline",
+    "fixed specialized pools",
+    "adaptive DAG scheduler",
+    "serial deterministic fast path",
+    "small quantized model versus larger CPU model"
+  ],
+  "decisions": [
+    "extend existing inventory and methodology rather than new duplicate algorithm",
+    "retain conceptual ratings only as uncalibrated qualitative prioritization",
+    "exclude unrelated chats and private inventory"
+  ],
+  "tradeoffs": [
+    "parallelism vs memory bandwidth",
+    "quality vs routing cost",
+    "latency vs throughput",
+    "shared read-only artifacts vs private logical state"
+  ],
+  "counterexamples": [
+    "dense batched matrix workload may favor GPU; outside CPU-only constraint",
+    "a tiny serial deterministic task can be slower with scheduler overhead",
+    "two RAM-bound inference workers may reduce throughput",
+    "a shared writable memory store violates private-unit invariant if applied to autonomous units"
+  ],
+  "transfer_candidates": [
+    {
+      "domain": "Linux diagnostics",
+      "mechanism": "parallel independent log/state collection and verified scripted fast path",
+      "test": "injected known faults; same correctness and budget"
+    },
+    {
+      "domain": "OCR pipelines",
+      "mechanism": "parallel independent documents with RAM/IO admission",
+      "test": "synthetic public documents, identical OCR accuracy"
+    },
+    {
+      "domain": "multi-agent clusters",
+      "mechanism": "private memory ownership with resource-aware scheduling",
+      "test": "access isolation and transport overhead"
+    },
+    {
+      "domain": "compilers",
+      "mechanism": "DAG scheduling with deterministic passes",
+      "test": "equivalent outputs and build time"
+    }
+  ],
+  "approximation_candidates": [
+    {
+      "variables": [
+        "channels",
+        "MT/s",
+        "bytes/transfer"
+      ],
+      "domain": "theoretical DRAM peak",
+      "assumptions": "equal active channels",
+      "validation": "measure STREAM or equivalent; no extrapolation to token/s",
+      "uncertainty": "unknown efficiency"
+    },
+    {
+      "variables": [
+        "stage latency",
+        "dependencies",
+        "queue",
+        "bandwidth"
+      ],
+      "domain": "task DAG",
+      "assumptions": "profile by workload and concurrency",
+      "validation": "held-out traces",
+      "uncertainty": "contention/nonstationarity"
+    }
+  ],
+  "improvement_candidates": [
+    "NUMA/topology-aware inventory",
+    "admission control for memory-bound workers",
+    "estimate roofline and measure before pinning",
+    "model-versus-tool routing with fallback",
+    "source coverage gate for extraction"
+  ],
+  "human_interventions": {
+    "additional_confirmations": 0,
+    "manual_execution_requests": 0,
+    "manual_minutes": null
+  },
+  "automation_candidates": [
+    "single authorized target benchmark runner collecting machine-readable topology, versions and paired metrics",
+    "direct git write and readback",
+    "range-aware source retrieval"
+  ],
+  "open_questions": [
+    "Which tasks are CPU-native winners at equal quality?",
+    "What is actual bandwidth and thread scaling?",
+    "Does adaptive scheduling beat fixed pools after overhead?",
+    "Which upstream benchmarks and prior art match the exact comparison?"
+  ],
+  "next_actions": [
+    {
+      "priority": 1,
+      "action": "Locate authorized target runner; collect lscpu topology, NUMA and channel evidence locally, sanitize exported aggregates; pin software/model revisions.",
+      "acceptance": "reproducible manifest without private inventory",
+      "dependency": "target access"
+    },
+    {
+      "priority": 2,
+      "action": "Run isolated CPU inference and deterministic tasks with 1,2,4,8,18,36 threads where available; repeated runs and warmup.",
+      "acceptance": "raw timings, correctness and uncertainty",
+      "dependency": "P1"
+    },
+    {
+      "priority": 3,
+      "action": "Compare serial, static and adaptive scheduling on frozen mixed task DAGs, with memory-bound stress and fallback ablation.",
+      "acceptance": "paired task success and resource metrics; no quality regression; predeclare meaningful gain",
+      "dependency": "P2"
+    },
+    {
+      "priority": 4,
+      "action": "Verify original BitNet benchmark and scheduling/roofline prior art; test transfer on independent synthetic workload.",
+      "acceptance": "primary evidence and separate novelty assessment"
+    }
+  ],
+  "checkpoint": {
+    "completed": "dialogue extraction, analytic calculation, relevant catalog search",
+    "next": "target runner discovery and empirical benchmark",
+    "budget": "next agent sets finite budget before runs",
+    "owner": "next authorized research agent"
+  },
+  "verification_status": "content readback required; no physical validation"
+}
