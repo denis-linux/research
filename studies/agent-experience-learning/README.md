@@ -45,3 +45,6 @@ Canonical donors: [SDLF](https://github.com/denis-linux/methodology/blob/main/se
 
 ## Joint-property counterexamples
 [Additional mechanisms H9–H12](hidden-mechanisms.md#additional-pass--joint-properties-contract-changes-and-synthetic-counterexamples) and [synthetic fixture results](composition-fixtures.json), [reproduction source](composition-fixtures.js). Four logical fixture checks passed; no real-model or production validation. Canonical refinements: ALG-0024, ALG-0070, ALG-0075, SDLF v0.4 and EEA. Follow-ups AEL-T7 and AEL-T8 in record.json and queue.json.
+
+## Second-order audit
+[Six anonymized candidate mechanisms](second-order-learning-audit.md): evidence lineage, validation debt, rule interference, public abstraction and behavioral reliance. Existing ALG-0017, ALG-0054 and SDL refined; tests pending.
