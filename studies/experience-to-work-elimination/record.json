@@ -1,0 +1,223 @@
+{
+  "id": "experience-to-work-elimination",
+  "title": "Experience to work elimination",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "hypothesis",
+  "tags": [
+    "experience",
+    "automation",
+    "human-effort"
+  ],
+  "related_ids": [
+    "ALG-0005",
+    "ALG-0060",
+    "ALG-0062",
+    "ALG-0077"
+  ],
+  "objective": "Reduce lifecycle obligatory human effort while preserving outcomes and governance",
+  "success_criteria": [
+    "positive net human time savings",
+    "matched correctness",
+    "mandatory approvals preserved"
+  ],
+  "sources": [
+    {
+      "type": "sanitized current dialogue reconstruction",
+      "coverage": "available current turns only"
+    }
+  ],
+  "journey": [
+    "goal",
+    "automation survey",
+    "simulation correction",
+    "generalized objective",
+    "diary seed",
+    "retrospective"
+  ],
+  "extracted_algorithms": [
+    {
+      "id": "C1",
+      "name": "Lifetime labor objective",
+      "observation": "Goal changed from faster work to no obligatory work",
+      "mechanism": "Optimize total lifecycle human effort, not operation latency",
+      "steps": [
+        "Estimate frequency and horizon",
+        "compare elimination, delegation, automation and baseline",
+        "include setup, maintenance, recovery and mandatory approvals",
+        "accept positive net benefit"
+      ],
+      "transfer": "Server monitoring; household routines",
+      "counterexample": "One-off tasks or changing requirements",
+      "test": "Matched horizon total human minutes and correctness",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C2",
+      "name": "Dual-use experience",
+      "observation": "Diary proposed as sole human input",
+      "mechanism": "An action can deliver output and a reusable demonstration",
+      "steps": [
+        "Capture permitted goal/state/action/outcome",
+        "retain exceptions",
+        "extract conditional skill",
+        "replay independently"
+      ],
+      "transfer": "Learning, maintenance, experiments",
+      "counterexample": "Recording overhead or sensitive data",
+      "test": "Compare raw logs, structured traces and no capture at equal budget",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C3",
+      "name": "Experience compilation",
+      "observation": "Diary reframed as executable source",
+      "mechanism": "Translate traces into conditional policies rather than fixed scripts",
+      "steps": [
+        "Reconstruct state transitions",
+        "identify missing variables",
+        "infer competing rules",
+        "compile tool contracts",
+        "test held-out cases"
+      ],
+      "transfer": "Support workflows, education",
+      "counterexample": "Tacit knowledge and confounding",
+      "test": "Independent executor success and exception rate",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C4",
+      "name": "Reverse minimal seed",
+      "observation": "Conversation moved from autonomy to diary",
+      "mechanism": "Backchain from outcome to minimal sufficient inputs",
+      "steps": [
+        "Define end state",
+        "derive dependencies",
+        "find smallest feasible input",
+        "test forward chain"
+      ],
+      "transfer": "Architecture, goal planning",
+      "counterexample": "Necessary input not sufficient",
+      "test": "Ablate each prerequisite and measure outcome",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C5",
+      "name": "Executable reality",
+      "observation": "Simulation proposed instead of direct prompting",
+      "mechanism": "Search over state transitions with calibrated models",
+      "steps": [
+        "Choose task-relevant state",
+        "reuse simulator",
+        "calibrate",
+        "branch",
+        "rank",
+        "test safely in real environment"
+      ],
+      "transfer": "CPU tuning, logistics",
+      "counterexample": "Model mismatch; 3D without dynamics",
+      "test": "Held-out prediction and real transfer error",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C6",
+      "name": "Counterfactual experience",
+      "observation": "Diary plus simulation enables alternate paths",
+      "mechanism": "One trace anchors multiple hypotheses, not multiple observations",
+      "steps": [
+        "Find decision points",
+        "generate alternatives",
+        "simulate",
+        "select discriminating tests",
+        "validate"
+      ],
+      "transfer": "Debugging, research",
+      "counterexample": "Unidentifiable causal effects",
+      "test": "Pre-register predictions and compare new observations",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C7",
+      "name": "Class elimination",
+      "observation": "Scope expanded from task to all work",
+      "mechanism": "Find shared generator of repeated tasks",
+      "steps": [
+        "Cluster by causal mechanism",
+        "eliminate generator or automate shared operator",
+        "test exceptions"
+      ],
+      "transfer": "Incident prevention, learning",
+      "counterexample": "Similar symptoms with different causes",
+      "test": "Recurrence and coverage on held-out task classes",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C8",
+      "name": "Residual intervention learning",
+      "observation": "Zero obligatory labor makes remaining intervention salient",
+      "mechanism": "Interventions reveal capability gaps, not necessarily defects",
+      "steps": [
+        "Log intervention",
+        "classify mandatory vs avoidable",
+        "identify data/tool/skill/permission gap",
+        "fix",
+        "replay"
+      ],
+      "transfer": "Agents, manufacturing",
+      "counterexample": "Consent and safety approvals must remain",
+      "test": "Avoidable interventions at matched quality and safety",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C9",
+      "name": "Recursive observer removal",
+      "observation": "Diary itself consumes labor",
+      "mechanism": "Apply automation to capture, extraction, evaluation and maintenance",
+      "steps": [
+        "Measure pipeline overhead",
+        "choose largest avoidable cost",
+        "reuse tools",
+        "test and rollback",
+        "stop at negative return"
+      ],
+      "transfer": "Event logging, CI",
+      "counterexample": "Surveillance, runaway optimization",
+      "test": "Net saved minutes and privacy regression tests",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C10",
+      "name": "Time reinvestment",
+      "observation": "Goal is freedom rather than throughput",
+      "mechanism": "Use a bounded portion of realized savings to remove next obligation",
+      "steps": [
+        "Measure savings",
+        "protect free time",
+        "rank next opportunity",
+        "reinvest voluntarily",
+        "remeasure"
+      ],
+      "transfer": "Personal workflows, business",
+      "counterexample": "New obligations absorb savings",
+      "test": "Actual discretionary time over matched periods",
+      "status": "hypothesis"
+    }
+  ],
+  "metrics": [],
+  "results": [],
+  "claims": [
+    {
+      "statement": "Dialogue progressed from end goal to minimal proposed input",
+      "status": "observed"
+    },
+    {
+      "statement": "Diary-derived policies reduce obligatory labor",
+      "status": "hypothesis"
+    }
+  ],
+  "next_actions": [
+    "Build bounded synthetic fixture and independent evaluator"
+  ],
+  "checkpoint": "design only; no empirical test",
+  "verification_status": "publication readback required"
+}
