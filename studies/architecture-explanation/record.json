@@ -33,7 +33,7 @@
       "url": "https://github.com/denis-linux/methodology/blob/main/universal-architecture-explanation.md",
       "provenance": "full file read in current audit; proposal with CPU illustration",
       "access": "public",
-      "version": null,
+      "version": "Git blob f6fc292bc5dedecf4b52ec6e96a986263e21c846",
       "license": "public GitHub reference; license not independently checked"
     },
     {
@@ -340,8 +340,16 @@
     "source_coverage": "public references and sanitized conversation, historical raw source partially unavailable"
   },
   "verification_status": {
-    "research_write": "pending",
-    "independent_execution": "not_run"
+    "research_write": "verified_by_exact_file_readback_after_initial_commit",
+    "initial_publication_commit": "9331bcfeadc5cd85a03078c4d07b3e7d4c48c586",
+    "readback_paths": [
+      "studies/architecture-explanation/README.md",
+      "studies/architecture-explanation/record.json",
+      "studies/architecture-explanation/journey.md"
+    ],
+    "independent_execution": "not_run",
+    "primary_evidence_validation": "partial",
+    "external_historical_sources": "partly summarized and not all independently inspected"
   },
   "journey": [
     {
