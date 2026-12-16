@@ -1,0 +1,17 @@
+{
+  "study": "agent-experience-learning",
+  "phase": "design_and_evidence_capture",
+  "next": "T1",
+  "completed": [
+    "dialogue retrospective",
+    "existing-library lookup",
+    "prior publication evidence"
+  ],
+  "pending": [
+    "empirical model trials",
+    "primary-source revalidation",
+    "independent process replay"
+  ],
+  "budget": "bounded per next action",
+  "scope": "current visible conversation only"
+}
