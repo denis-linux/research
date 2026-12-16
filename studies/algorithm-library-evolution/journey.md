@@ -54,3 +54,16 @@ Actual: E1–E8. Optimized (untested): inventory, measured gap, fixture, donor, 
 T2 Build known-mechanism before/after pairs and ambiguous/noise controls; compare direct inference with competing-hypothesis replay.
 T3 Compare raw algorithm context, compact skill cards and cards plus practice on held-out tasks using fixed model and token budget.
 T4 Mine 30 distinct licensed mechanisms from NIST DADS, ACM CALGO and TheAlgorithms; test 20 compatible donor-target pairs against no-transfer and random-transfer controls.
+
+## Handoff audit and recovered details (append-only)
+- E1: separate creator/improver; geometric example 1.1^10 = 2.59374246, analytic only.
+- E2: 18 indexed seeds reported read; L0/L1/L2 representations; no learning benchmark.
+- E3: IDs 0018/0019 occupied; preserve them, allocate 0020–0033; 14 new operators reported, no capability gain measured.
+- E4: endpoint ambiguity requires competing hypotheses, replay and ablation.
+- E5: licensed reuse; seven transformation levels, TRIZ/SCAMPER and evolutionary search as donors; no novelty experiment.
+- E6: NIST DADS, ACM CALGO, TheAlgorithms; sparse compatibility matrix; no mass import.
+- E7/E8: source selection and autonomy; exact intermediate history unavailable.
+- E9: prior publication saved eight files; index coverage discrepancy reported; local checkpoint avoided overwriting other studies, but global continuation and standalone files absent.
+- E10: explicit four-artifact handoff, source manifest and keyed queue/state merge; verification separate. Next T1.
+
+Exact dates, tools and parameters for early episodes unavailable; no fabricated steps. See record.json.
