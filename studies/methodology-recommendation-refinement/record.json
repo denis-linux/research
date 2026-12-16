@@ -35,7 +35,7 @@
       "url": "https://github.com/denis-linux/methodology/blob/main/source-driven-methodology-refinement.md",
       "provenance": "current GitHub file read in this audit; version 2.1",
       "access": "public; full primary methodology",
-      "version": null,
+      "version": "Git blob 846af8b314bac0a8abd6914ff0a68f5e22656827 (inspected SDMR v2.1 before subsequent v2.2 update)",
       "license": "public GitHub reference; license not independently checked"
     },
     {
@@ -255,7 +255,25 @@
       "limitations": "Specification drafts, not implementations; 'refuted' only as characterization of deliverables."
     }
   ],
-  "metrics": [],
+  "metrics": [
+    {
+      "name": "recommendations_preliminarily_drafted_reported",
+      "value": 78,
+      "unit": "files",
+      "baseline": 78,
+      "sample_size": 78,
+      "uncertainty": "source includes visible direct write/readback for later batches and compressed earlier dialogue; not a full current 78-file primary-source audit",
+      "raw_data_refs": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S9"
+      ]
+    }
+  ],
   "claims": [
     {
       "statement": "The available trace reports 78 of 78 catalog entries received SDMR 2.1 sections; final visible batches have exact-file readbacks.",
@@ -473,8 +491,16 @@
     "source_coverage": "public references and sanitized conversation, historical raw source partially unavailable"
   },
   "verification_status": {
-    "research_write": "pending",
-    "independent_execution": "not_run"
+    "research_write": "verified_by_exact_file_readback_after_initial_commit",
+    "initial_publication_commit": "9331bcfeadc5cd85a03078c4d07b3e7d4c48c586",
+    "readback_paths": [
+      "studies/methodology-recommendation-refinement/README.md",
+      "studies/methodology-recommendation-refinement/record.json",
+      "studies/methodology-recommendation-refinement/journey.md"
+    ],
+    "independent_execution": "not_run",
+    "primary_evidence_validation": "partial",
+    "external_historical_sources": "partly summarized and not all independently inspected"
   },
   "journey": [
     {
@@ -551,5 +577,6 @@
       "MR-T1",
       "MR-T2"
     ]
-  }
+  },
+  "followup_experiment": "https://github.com/denis-linux/research/blob/main/experiments/study-index-reconciliation/README.md"
 }
