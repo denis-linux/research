@@ -1,0 +1,565 @@
+{
+  "id": "agi-functional-context-switching",
+  "title": "Functional neuroprocessor and replaceable working memory",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "qualitative_observations_and_unvalidated_design",
+  "tags": [
+    "AGI",
+    "memory",
+    "context",
+    "skills",
+    "visualization",
+    "delegation"
+  ],
+  "related_ids": [
+    "ALG-0054",
+    "ALG-0070",
+    "ALG-0077",
+    "ALG-0034"
+  ],
+  "objective": "Preserve fixed cognitive function while swapping external experience; make nested units and communication understandable.",
+  "success_criteria": [
+    "retain goal and pinned evidence",
+    "enforce context budget and access",
+    "distinguish verified originals from interpretations",
+    "predict next actor and data flow",
+    "independent held-out evaluation"
+  ],
+  "initial_state": "HTMA/DCN design with excessive perceived complexity; no integrated runtime established",
+  "constraints": [
+    "local-first",
+    "bounded context and inference slots",
+    "no confidential or personal data publication",
+    "reuse ready components"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/denis-linux/AGI/commit/a5b452cc3b65c517bc4a320ea65381b8402b635a",
+      "version": "FNA/1",
+      "provenance": "visible successful GitHub write/readback",
+      "access": "repository link; no private data copied"
+    },
+    {
+      "url": "https://github.com/denis-linux/architecture/commit/cac08f6a9bfdfe63485178a847447104b6002bac",
+      "provenance": "visible connector response"
+    },
+    {
+      "url": "https://github.com/denis-linux/methodology/commit/2daa6a3d49d6bf3eb6780d33b541b390599dcea6",
+      "provenance": "visible connector response"
+    },
+    {
+      "artifact": "README.md#обезличенный-журнал-исходных-наблюдений",
+      "provenance": "sanitized episode reconstruction from available dialogue; earlier beginning summarized; no raw export",
+      "access": "derived public record"
+    }
+  ],
+  "actions": [
+    {
+      "order": 1,
+      "description": "E01 prior-art retrieval; OpenViking candidate",
+      "tool": null,
+      "inputs": "available dialogue",
+      "outputs": "README episode E01",
+      "evidence_refs": [
+        "README.md"
+      ]
+    },
+    {
+      "order": 2,
+      "description": "E02 MNP evidence contract",
+      "tool": null,
+      "inputs": "available dialogue",
+      "outputs": "README episode E02",
+      "evidence_refs": [
+        "README.md"
+      ]
+    },
+    {
+      "order": 3,
+      "description": "E03 cyclic switching after diagram rejection",
+      "tool": null,
+      "inputs": "available dialogue",
+      "outputs": "README episode E03",
+      "evidence_refs": [
+        "README.md"
+      ]
+    },
+    {
+      "order": 4,
+      "description": "E04 token budget and skill library",
+      "tool": null,
+      "inputs": "available dialogue",
+      "outputs": "README episode E04",
+      "evidence_refs": [
+        "README.md"
+      ]
+    },
+    {
+      "order": 5,
+      "description": "E05 A2A and bounded concurrency",
+      "tool": null,
+      "inputs": "available dialogue",
+      "outputs": "README episode E05",
+      "evidence_refs": [
+        "README.md"
+      ]
+    },
+    {
+      "order": 6,
+      "description": "E06 nested diagram correction",
+      "tool": null,
+      "inputs": "available dialogue",
+      "outputs": "README episode E06",
+      "evidence_refs": [
+        "README.md"
+      ]
+    },
+    {
+      "order": 7,
+      "description": "E07 evidence-only operator and professional profiles",
+      "tool": null,
+      "inputs": "available dialogue",
+      "outputs": "README episode E07",
+      "evidence_refs": [
+        "README.md"
+      ]
+    },
+    {
+      "order": 8,
+      "description": "E08 repository publication",
+      "tool": "GitHub connector",
+      "inputs": "available dialogue",
+      "outputs": "README episode E08",
+      "evidence_refs": [
+        "README.md"
+      ]
+    },
+    {
+      "order": 9,
+      "description": "E09 synthetic ADB trace",
+      "tool": null,
+      "inputs": "available dialogue",
+      "outputs": "README episode E09",
+      "evidence_refs": [
+        "README.md"
+      ]
+    },
+    {
+      "order": 10,
+      "description": "E10 HTML v0.1/v0.2 with chat and mixed feedback",
+      "tool": "HTML artifact creation reported",
+      "inputs": "available dialogue",
+      "outputs": "README episode E10",
+      "evidence_refs": [
+        "README.md"
+      ]
+    },
+    {
+      "order": 11,
+      "description": "E11 human analogy and KEEP/EVICT/LOAD",
+      "tool": null,
+      "inputs": "available dialogue",
+      "outputs": "README episode E11",
+      "evidence_refs": [
+        "README.md"
+      ]
+    },
+    {
+      "order": 12,
+      "description": "E12 cross-repo FNA propagation",
+      "tool": "GitHub connector",
+      "inputs": "available dialogue",
+      "outputs": "README episode E12",
+      "evidence_refs": [
+        "README.md"
+      ]
+    }
+  ],
+  "environment": {
+    "hardware": "single commodity GPU, 8 GB VRAM proposed; CPU retrieval",
+    "software": "llama.cpp, OpenViking, MCP, A2A, Agent Skills candidates; versions not pinned",
+    "seed": null,
+    "configuration": "8192 context and one inference slot proposed, not benchmarked"
+  },
+  "observations": [
+    "User rejected static/abstract diagrams, liked HTML initially, later rejected visual representation as insufficient",
+    "Human analogy clarified distinction between fixed function and changing experience",
+    "Tool-call ceiling interrupted GitHub batch; subsequent calls continued"
+  ],
+  "results": [
+    "FNA architecture documents published",
+    "26 files across 9 repos reported by successful commits; 17 readbacks visible",
+    "No model runtime experiment"
+  ],
+  "metrics": [
+    {
+      "name": "prior_document_commits",
+      "value": 26,
+      "unit": "files",
+      "baseline": null,
+      "sample_size": 26,
+      "uncertainty": "historical visible write responses",
+      "raw_data_ref": "README E12"
+    },
+    {
+      "name": "prior_readback",
+      "value": 17,
+      "unit": "files",
+      "baseline": null,
+      "sample_size": 26,
+      "uncertainty": "remaining 9 not reread in visible history",
+      "raw_data_ref": "README E12"
+    },
+    {
+      "name": "model_accuracy_latency",
+      "value": null,
+      "unit": null,
+      "baseline": null,
+      "sample_size": 0,
+      "uncertainty": "not measured"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Documentation exists and was read back for core repositories",
+      "status": "observed",
+      "evidence_refs": [
+        "E08",
+        "E12"
+      ],
+      "limitations": "not code validation"
+    },
+    {
+      "statement": "Fixed function and context replacement can improve useful knowledge per bounded window",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "E03",
+        "E11"
+      ],
+      "limitations": "retrieval omissions and inference costs"
+    },
+    {
+      "statement": "Context manager improves outcomes over direct retrieval",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "E07",
+        "E11"
+      ],
+      "limitations": "requires ablation"
+    },
+    {
+      "statement": "More graphical detail alone resolved understanding",
+      "status": "refuted",
+      "evidence_refs": [
+        "E06",
+        "E10"
+      ],
+      "limitations": "only this qualitative dialogue, not universal"
+    },
+    {
+      "statement": "Human memory transfer reproduces personality",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "E11"
+      ],
+      "limitations": "metaphor only; no empirical support, not an engineering claim"
+    }
+  ],
+  "breakthroughs": [
+    "function separate from domain experience",
+    "context manager distinct from retrieval",
+    "representation ladder reveals architectural responsibility",
+    "provenance distinct from truth"
+  ],
+  "heuristics": [
+    "reuse before inventing",
+    "knowledge deficit vs ability deficit",
+    "desk/archive analogy",
+    "original evidence pinning",
+    "readback closure"
+  ],
+  "extracted_algorithms": [
+    {
+      "name": "function_preserving_context_swap",
+      "inputs": [
+        "goal",
+        "function",
+        "refs",
+        "budget"
+      ],
+      "preconditions": [
+        "authorized corpus"
+      ],
+      "steps": [
+        "retrieve",
+        "plan KEEP/EVICT/LOAD",
+        "validate",
+        "rebuild",
+        "verify"
+      ],
+      "outputs": [
+        "new prompt",
+        "evidence refs"
+      ],
+      "failure_modes": [
+        "lost pins",
+        "wrong source",
+        "overflow"
+      ],
+      "canonical": "ALG-0054 / FNA"
+    },
+    {
+      "name": "deficit_typed_delegation",
+      "inputs": [
+        "task",
+        "capability gap"
+      ],
+      "preconditions": [
+        "known permissions"
+      ],
+      "steps": [
+        "classify missing knowledge/skill/tool/permission",
+        "select minimum route",
+        "verify"
+      ],
+      "outputs": [
+        "result or blocker"
+      ],
+      "failure_modes": [
+        "unnecessary delegation",
+        "deadlock"
+      ],
+      "canonical": "ALG-0077"
+    },
+    {
+      "name": "evidence_only_operator",
+      "inputs": [
+        "query",
+        "authorized source IDs"
+      ],
+      "preconditions": [
+        "trusted reader"
+      ],
+      "steps": [
+        "select action",
+        "controller reads original",
+        "check provenance",
+        "verify meaning"
+      ],
+      "outputs": [
+        "evidence envelope"
+      ],
+      "failure_modes": [
+        "authentic but false source"
+      ],
+      "canonical": "FNA / MNP"
+    },
+    {
+      "name": "representation_ladder",
+      "inputs": [
+        "abstract architecture",
+        "feedback"
+      ],
+      "preconditions": [
+        "known function"
+      ],
+      "steps": [
+        "map actors and objects",
+        "simulate one item",
+        "map back to contract",
+        "test prediction"
+      ],
+      "outputs": [
+        "understandable model"
+      ],
+      "failure_modes": [
+        "analogy hides boundaries"
+      ],
+      "canonical": "RAM-A"
+    },
+    {
+      "name": "commit_readback_closure",
+      "inputs": [
+        "target ledger"
+      ],
+      "preconditions": [
+        "write permission"
+      ],
+      "steps": [
+        "dedup",
+        "commit",
+        "read back",
+        "resume pending"
+      ],
+      "outputs": [
+        "verified paths"
+      ],
+      "failure_modes": [
+        "tool ceiling",
+        "stale SHA"
+      ],
+      "canonical": "ALG-0070 / ALG-0077"
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "unreadable visualizations",
+      "reproduction": "E03/E06/E10",
+      "expected": "understand flow without reading",
+      "actual": "repeated feedback",
+      "cause": "semantic representation mismatch or viewport",
+      "cause_confidence": "medium",
+      "attempted_fixes": [
+        "nested diagrams",
+        "HTML",
+        "chat",
+        "analogy"
+      ],
+      "verified_fix": null,
+      "prevention": "comprehension gate before polishing",
+      "regression_test": "predict next actor/action on unseen task"
+    },
+    {
+      "symptom": "batch interrupted",
+      "reproduction": "E12",
+      "expected": "all writes",
+      "actual": "tool call ceiling",
+      "cause": "explicit tool limit",
+      "cause_confidence": "high",
+      "attempted_fixes": [
+        "smaller batches"
+      ],
+      "verified_fix": "subsequent commits returned",
+      "prevention": "bounded batches and checkpoint",
+      "regression_test": "inject interruption and resume without duplicate writes"
+    }
+  ],
+  "alternatives": [
+    "direct retrieval",
+    "shared model operator",
+    "specialized function caller",
+    "append-only context",
+    "static diagram",
+    "HTML",
+    "physical analogy"
+  ],
+  "decisions": [
+    "fixed function",
+    "logical roles decoupled from physical models",
+    "evidence gate",
+    "OpenViking-first"
+  ],
+  "tradeoffs": [
+    "retrieval recall vs budget",
+    "LLM2 benefit vs overhead",
+    "parallelism vs contention",
+    "analogy vs formal precision"
+  ],
+  "counterexamples": [
+    "authentic but outdated source",
+    "dependent tasks cannot parallelize",
+    "human identity not reducible to context",
+    "compression may omit negation"
+  ],
+  "transfer_candidates": [
+    "incident diagnostics",
+    "code review",
+    "literature review",
+    "teaching",
+    "document audit",
+    "heterogeneous scheduling"
+  ],
+  "approximation_candidates": [
+    {
+      "variables": [
+        "n",
+        "k",
+        "d"
+      ],
+      "domain": "independent equal-duration tasks",
+      "assumptions": "true parallel workers, no overhead",
+      "formula": "ceil(n/k)*d",
+      "validation": "benchmark actual scheduling",
+      "uncertainty": "not measured"
+    },
+    {
+      "variables": [
+        "window",
+        "rules",
+        "state",
+        "skills",
+        "output",
+        "reserve"
+      ],
+      "domain": "token budget",
+      "assumptions": "actual formatted token counts",
+      "formula": "window minus non-evidence allocations",
+      "validation": "tokenizer and boundary tests",
+      "uncertainty": "illustrative allocations"
+    }
+  ],
+  "improvement_candidates": [
+    "context swap fixture",
+    "representation comprehension gate",
+    "typed deficits",
+    "source and publication coverage ledger"
+  ],
+  "human_interventions": [
+    "repeated requests for simpler visuals",
+    "requests to add chat",
+    "repeated save requests"
+  ],
+  "automation_candidates": [
+    "direct connector publishing",
+    "bounded batch retry",
+    "machine-readable evidence ledger",
+    "automated fixture tests"
+  ],
+  "open_questions": [
+    "Does LLM2 improve retrieval and outcomes?",
+    "Which context policy preserves reasoning?",
+    "Which representation improves comprehension?",
+    "Optimal concurrency on actual hardware?"
+  ],
+  "next_actions": [
+    {
+      "priority": 0,
+      "action": "implement deterministic context swap fixture",
+      "acceptance": "pins/ACL/budget enforced; invalid plans rejected; baseline comparison",
+      "dependency": "FNA contract"
+    },
+    {
+      "priority": 1,
+      "action": "OpenViking integration and held-out memory benchmark",
+      "dependency": "P0 and local runtime"
+    },
+    {
+      "priority": 2,
+      "action": "representation comparison with unseen scenarios",
+      "dependency": "matched scenarios"
+    },
+    {
+      "priority": 3,
+      "action": "two-unit A2A and slot scheduling",
+      "dependency": "P1"
+    },
+    {
+      "priority": 4,
+      "action": "skill transfer and optional training",
+      "dependency": "verified deficits"
+    }
+  ],
+  "checkpoint": {
+    "stage": "documented qualitative audit",
+    "resume": "P0; do not repeat already published specifications",
+    "budget": "next runner sets finite budget",
+    "missing": [
+      "raw initial chat export",
+      "HTML source inspection",
+      "real model logs",
+      "independent validation"
+    ]
+  },
+  "verification_status": "historical GitHub evidence observed; current study readback pending at record creation; runtime not validated"
+}
