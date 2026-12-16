@@ -95,6 +95,29 @@
       "scope": "sanitized available conversation; historical raw originals partly unavailable",
       "status": "independent_tests_pending",
       "record": "index.json"
+    },
+    "agi-methodology-evolution-2026-12-17": {
+      "phase": "partial_evidence_handoff",
+      "next": "AME-T1",
+      "completed": [
+        "prior audit",
+        "canonical source recovery",
+        "four handoff artifacts"
+      ],
+      "pending": [
+        "AME-T1",
+        "AME-T2",
+        "AME-T3",
+        "AME-T4",
+        "AME-T5",
+        "AME-T6",
+        "AME-T7",
+        "AME-T8",
+        "AME-T9"
+      ],
+      "scope": "available conversation only; early originals and runtime logs missing",
+      "record": "studies/agi-methodology-evolution-2026-12-17/record.json",
+      "roadmap": "studies/agi-methodology-evolution-2026-12-17/roadmap.md"
     }
   },
   "reconciliation": {
