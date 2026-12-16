@@ -1,2 +1,96 @@
+# Research — Continuous Research & Experience Accumulation
+
+Open research repository for reproducible experiments, scientific discovery, transferable knowledge and iterative algorithm improvement.
+
+## Purpose / Цель
+
+Preserve not merely conclusions but the experience that produced them, so another AI or researcher can reproduce, critique, generalize, combine and improve it. Treat every investigation, including unsuccessful ones, as potential training material for better procedures. This is external knowledge accumulation, not automatic model-weight training.
+
+## Agent interaction protocol / Алгоритм взаимодействия
+
+1. **Load:** read this README, relevant studies, index (if present), prior failures and linked algorithms. Search for existing results before doing new work.
+2. **Capture:** inspect all available source material; reconstruct the goal, initial state, chronological actions, decisions, alternatives, outcomes and evidence. Mark inaccessible history and missing evidence explicitly.
+3. **Analyze:** answer the questions below; distinguish observations, interpretations, hypotheses and validated results.
+4. **Extract:** identify explicit and implicit algorithms, heuristics, reusable components, causal hypotheses, constraints and counterexamples.
+5. **Generalize:** express transferable knowledge as inputs, preconditions, steps, outputs, failure modes and applicability limits. Search for analogous tasks and test transfer rather than assuming it.
+6. **Improve:** propose alternatives, establish baseline and acceptance criteria, test candidates independently, record regressions and reject unverified improvements.
+7. **Prevent:** convert recurring errors into actionable safeguards, tests, validation checks or tool automation. Verify the safeguard on the original failure and a different case.
+8. **Persist:** create or extend the canonical study, deduplicate by topic/evidence, preserve provenance and previous results, link related algorithms and methodologies. Never publish private or confidential data, credentials, restricted datasets or unauthorized source material.
+9. **Verify:** read back committed files, verify links and evidence; report commit and unresolved blockers. Do not claim execution or validation that did not occur.
+10. **Continue:** record next questions, priority, dependencies and checkpoint. A later agent resumes from that checkpoint without repeating completed work.
+
+## Mandatory retrospective questions / Вопросы извлечения опыта
+
+| Area | Questions |
+|---|---|
+| Goal | What did we want? Why? What was the measurable success criterion? |
+| Process | What exactly did we do, in what order, with which tools, inputs and versions? |
+| Result | What was obtained? What evidence supports it? What remains unknown? |
+| Breakthrough | What was unusually effective, surprising, elegant or high-leverage? Why? Can it be reproduced? |
+| Heuristics | What shortcut, analogy, intuition, decomposition or rule of thumb helped? When does it fail? |
+| Wrong turns | Where did we deviate from the goal? What early signal could have revealed this? |
+| Errors | What failed, under which conditions, with what symptoms and consequences? |
+| Root cause | What evidence distinguishes the root cause from plausible alternatives? |
+| Correction | What fixed the problem? What did not? Was the fix tested? |
+| Prevention | What invariant, preflight check, regression test, guardrail or automation would prevent recurrence? |
+| Counterfactual | What could have been done differently? Which alternatives remain untested? |
+| Improvement | What could be faster, simpler, cheaper, more accurate or more autonomous? How to measure it? |
+| Hidden algorithms | What repeated decision sequence or implicit reasoning pattern can become a reusable procedure? |
+| Transfer | Where else could this work? What must change? What counterexample limits it? |
+| Approximation | Which variables, units, observations, ranges and uncertainty allow estimation or prediction? Is interpolation justified? Is extrapolation risky? |
+| Knowledge gaps | What data, experiments or sources are missing? What would falsify the hypothesis? |
+| Human effort | Which manual actions, repeated instructions and approvals were unnecessary? Which can safely be automated? |
+| Next step | What is the smallest useful next experiment, its acceptance criterion and required resources? |
+
+## Study record format / Формат исследования
+
+Use Markdown for human-readable explanation and JSON for machine-readable records. Recommended paths: studies/<stable-id>/README.md and studies/<stable-id>/record.json. Keep large artifacts externally linked with hashes and licenses where applicable. These are conventions, not claims that directories already exist.
+
+Required record fields (use null or empty arrays when unavailable; explain missing data):
+
+- id, title, created_at, updated_at, status, tags, related_ids
+- objective, success_criteria, initial_state, constraints
+- sources (URL or artifact reference, version/date, provenance, access/license)
+- actions (ordered steps, tool, parameters, inputs, outputs, evidence references)
+- environment (hardware/software versions, seed and configuration where relevant)
+- observations, results, metrics (units, baseline, sample size, uncertainty, raw data references)
+- claims (statement, evidence references, status: observed / hypothesis / validated / refuted, limitations)
+- breakthroughs, heuristics, extracted_algorithms (inputs, steps, outputs, preconditions, failure modes)
+- failures (symptom, reproduction, expected/actual, cause, cause confidence, attempted fixes, verified fix, prevention, regression test)
+- alternatives, decisions, tradeoffs, counterexamples
+- transfer_candidates, approximation_candidates (variables, domain, assumptions, validation and uncertainty)
+- improvement_candidates, human_interventions, automation_candidates
+- open_questions, next_actions, checkpoint, verification_status
+
+Never fabricate measurements or turn a qualitative impression into a numeric result. Preserve negative results and conflicting evidence. For predictions, use held-out validation where possible, report uncertainty and avoid unsupported extrapolation.
+
+## Continuous improvement / Непрерывное улучшение
+
+Load experience → select a gap → propose a testable improvement → measure baseline → test candidate → compare → accept or reject → preserve evidence → update reusable procedures → checkpoint → repeat.
+
+Each iteration must have a finite time/compute/cost budget and explicit acceptance criteria. Use independent evaluation and regression tests; preserve previous versions and allow rollback. If no useful improvement is found, record the negative result and change hypothesis or wait for new evidence. Do not manufacture work or promise monotonically increasing intelligence.
+
+Improve the research protocol itself using the same loop. Evaluate it by reproducibility, task success, human interventions, latency, cost, error recurrence and transfer performance. Do not optimize a proxy metric at the expense of correctness or safety.
+
+An external agent or scheduled runner is required for autonomous execution. This README alone does not run an infinite loop.
+
+## Repository relationships
+
+- [algorithm-factory](https://github.com/denis-linux/algorithm-factory): reusable algorithms; consult its creation/improvement rules and ALG-0077 before updating.
+- [methodology](https://github.com/denis-linux/methodology): general research and reasoning principles.
+- research: public evidence, experiments and sanitized transferable experience. Personal diaries and confidential work remain outside this public repository.
+
+Recommended future files: index.json (searchable metadata), queue.json (prioritized research tasks), state.json (resumable checkpoints), schema/ (validation), experiments/ (reproduction scripts), benchmarks/ (evaluation), and .github/workflows/ (bounded automation). Do not assume these exist; inspect before use.
+
+## Definition of done
+
+A study is complete when another researcher can understand what was attempted, why, what worked or failed, how to reproduce it, what can be reused, what should be prevented and what to do next. Missing evidence is explicitly marked. Publication is checked for confidentiality, provenance and duplication; the committed result is read back.
+
+## Quick instruction for any AI
+
+Read this README. Retrieve relevant prior experience. Analyze the available research history using every applicable retrospective question. Save verified and unverified findings with distinct labels. Extract transferable algorithms and error-prevention rules, test proposed improvements where possible, update the canonical record without duplication, verify GitHub persistence and leave a resumable next step. Return a concise summary, links and blockers.
+
+## Original README
+
 # research
 Open research repository for continuous knowledge accumulation, reproducible experiments, scientific discovery, algorithm development, and iterative intelligence improvement through accumulated experience.Open research repository for continuous knowledge accumulation, reproducible experiments, scientific discovery, algorithm development
