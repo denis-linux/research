@@ -52,6 +52,56 @@
         "T4"
       ],
       "record": "studies/algorithm-library-evolution/record.json"
+    },
+    "methodology-recommendation-refinement": {
+      "phase": "study_records_committed_and_read_back",
+      "next": "MR-T1",
+      "pending": [
+        "MR-T1",
+        "MR-T2"
+      ],
+      "scope": "sanitized available conversation; historical raw originals partly unavailable",
+      "status": "independent_tests_pending",
+      "record": "studies/methodology-recommendation-refinement/record.json"
+    },
+    "architecture-explanation": {
+      "phase": "study_records_committed_and_read_back",
+      "next": "AE-T1",
+      "pending": [
+        "AE-T1",
+        "AE-T2"
+      ],
+      "scope": "sanitized available conversation; historical raw originals partly unavailable",
+      "status": "independent_tests_pending",
+      "record": "studies/architecture-explanation/record.json"
+    },
+    "constraint-driven-experience-learning": {
+      "phase": "study_records_committed_and_read_back",
+      "next": "CDEL-T1",
+      "pending": [
+        "CDEL-T1",
+        "CDEL-T2"
+      ],
+      "scope": "sanitized available conversation; historical raw originals partly unavailable",
+      "status": "independent_tests_pending",
+      "record": "studies/constraint-driven-experience-learning/record.json"
+    },
+    "research-index-audit": {
+      "phase": "study_records_committed_and_read_back",
+      "next": "IDX-T1",
+      "pending": [
+        "IDX-T1"
+      ],
+      "scope": "sanitized available conversation; historical raw originals partly unavailable",
+      "status": "independent_tests_pending",
+      "record": "index.json"
     }
+  },
+  "reconciliation": {
+    "current_index_count": 14,
+    "prior_repository_directory_count": 11,
+    "new_studies_count": 3,
+    "previous_index_count_before_reconciliation": 5,
+    "remaining": "independent execution, primary-source validation and 78-entry source-stage audit"
   }
 }
