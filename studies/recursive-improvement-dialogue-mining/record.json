@@ -316,5 +316,32 @@
       "RIDM-T4"
     ]
   },
-  "verification_status": "Design records; Git readback checked separately; no empirical validation"
+  "verification_status": "Design records; Git readback checked separately; no empirical validation",
+  "supplements": [
+    {
+      "id": "abstraction-boundary-tests",
+      "path": "abstraction-boundary-tests.md",
+      "status": "synthetic_logic_only",
+      "candidates": [
+        "H13",
+        "H14"
+      ],
+      "results": {
+        "fixture_cases": 8,
+        "omit_authorization_correct": 7,
+        "omit_stability_correct": 7,
+        "preserve_contract_correct": 8,
+        "distinct_mechanisms": 2,
+        "coarse_labels": 1
+      },
+      "limitations": [
+        "Toy labels defined by contract; no real privacy data or independent validation"
+      ],
+      "canonical_updates": [
+        "ALG-0007",
+        "automatic-experience-mining.md"
+      ],
+      "next_test": "Independent synthetic corpus with paraphrases, collisions, omitted predicates and release constraints"
+    }
+  ]
 }
