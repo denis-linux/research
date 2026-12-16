@@ -1,0 +1,355 @@
+{
+  "id": "agi-distributed-pipeline-plasticity",
+  "title": "Hidden algorithms in AGI pipeline and plasticity",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "hypothesis",
+  "tags": [
+    "AGI",
+    "pipeline",
+    "plasticity",
+    "retrospective"
+  ],
+  "related_ids": [],
+  "objective": "Extract transferable mechanisms without duplicate algorithms",
+  "success_criteria": [
+    "ground candidates in visible episodes",
+    "document tests and counterexamples",
+    "verify persistence"
+  ],
+  "initial_state": "existing AGI documentation and algorithm libraries",
+  "constraints": [
+    "partial earlier history",
+    "no runtime access",
+    "no raw private transcript"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/denis-linux/AGI",
+      "provenance": "current dialogue and prior write receipts",
+      "access": "public documentation"
+    }
+  ],
+  "actions": [
+    "inspect visible dialogue",
+    "inspect library indexes and selected canonical records",
+    "extract candidates",
+    "map to existing algorithms"
+  ],
+  "environment": null,
+  "observations": [
+    {
+      "id": "C1",
+      "text": "Исправление Mini AI: помощник может быть полноценной моделью; CPU/GPU не определяют интеллект."
+    },
+    {
+      "id": "C2",
+      "text": "Разделение мышления и ответа: пока B отвечает на A, A думает над B."
+    },
+    {
+      "id": "C3",
+      "text": "От текущего интеллекта перешли к способности учиться, затем к причине плато."
+    },
+    {
+      "id": "C4",
+      "text": "Гипотеза KIR и отделение приёма информации от проверки."
+    },
+    {
+      "id": "C5",
+      "text": "Пользователь исправил акцент Mini AI; README изменён, затем прочитан обратно."
+    },
+    {
+      "id": "C6",
+      "text": "Комментарий о профессорах и школьниках вызвал HAIA; аналогия затем ограничена."
+    },
+    {
+      "id": "C7",
+      "text": "Коммиты сопровождались повторным чтением main; проверка строк не доказывает runtime."
+    },
+    {
+      "id": "C8",
+      "text": "Декомпозиция → инструмент → хост → конвейер → пластичность."
+    }
+  ],
+  "results": "8 reconstructed candidates, no empirical validation",
+  "metrics": [],
+  "claims": [
+    {
+      "statement": "Смешение роли, реализации и места исполнения искусственно сужает пространство решений.",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "C1"
+      ],
+      "limitations": "Жёсткая привязка к оборудованию или лицензии; перенос может быть дороже."
+    },
+    {
+      "statement": "Перекрытие стадий разных задач устраняет часть простоя, не сокращая автоматически критический путь одной задачи.",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "C2"
+      ],
+      "limitations": "Один запрос или строгая зависимость следующего от ответа предыдущего; перегрузка очереди."
+    },
+    {
+      "statement": "Оптимизация производной качества вместо уровня открывает новые цели; плато становится сигналом диагностики.",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "C3"
+      ],
+      "limitations": "Шум, исчерпание данных, физический предел; быстрый рост с низкой базы не означает лучший итог."
+    },
+    {
+      "statement": "Новая информация может быть отвергнута слишком рано либо принята без проверки; независимый буфер сохраняет альтернативы.",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "C4"
+      ],
+      "limitations": "Недостоверный источник, атака на память, несовместимые контексты; буфер ограничен."
+    },
+    {
+      "statement": "Ошибка формулировки раскрывает скрытое требование; локальная правка может оставить противоречия в зависимых документах.",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "C5"
+      ],
+      "limitations": "Разовая стилистическая просьба не является универсальным правилом."
+    },
+    {
+      "statement": "Переносится структура различий ресурсов, а не буквальное свойство умности.",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "C6"
+      ],
+      "limitations": "GPU может быстрее выполнять большую reasoning-модель; аналогия не доказательство."
+    },
+    {
+      "statement": "Подтверждение действия и достижение цели — разные состояния.",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "C7"
+      ],
+      "limitations": "Readback не доказывает семантическую полноту или научную эффективность."
+    },
+    {
+      "statement": "При смене масштаба меняется класс ограничений и допустимых операторов.",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "C8"
+      ],
+      "limitations": "Ненужная сложность и стоимость координации; физический предел."
+    }
+  ],
+  "extracted_algorithms": [
+    {
+      "id": "C1",
+      "name": "Развязка функции и носителя",
+      "steps": [
+        "Определить выход и инварианты",
+        "перечислить исполнителей и хосты",
+        "измерить совместимость и стоимость",
+        "выбрать",
+        "перепроверить при смене нагрузки."
+      ],
+      "preconditions": "goal, relevant observations, bounded budget",
+      "outputs": "Фиксировать контракт функции, а не исполнителя.",
+      "failure_modes": "Жёсткая привязка к оборудованию или лицензии; перенос может быть дороже.",
+      "validation": "Сравнить фиксированное и адаптивное размещение при одинаковом качестве.",
+      "existing": "ALG-0045; BDO"
+    },
+    {
+      "id": "C2",
+      "name": "Конвейер независимых экземпляров",
+      "steps": [
+        "Построить DAG",
+        "выделить стадии и независимые экземпляры",
+        "измерить времена",
+        "ввести ограниченные очереди",
+        "балансировать узкое место",
+        "проверить порядок и результат."
+      ],
+      "preconditions": "goal, relevant observations, bounded budget",
+      "outputs": "Оптимизировать поток, а не только отдельный экземпляр.",
+      "failure_modes": "Один запрос или строгая зависимость следующего от ответа предыдущего; перегрузка очереди.",
+      "validation": "100 независимых задач, последовательный и конвейерный режим; throughput, p95, стоимость и ошибки.",
+      "existing": "ALG-0045; BDO"
+    },
+    {
+      "id": "C3",
+      "name": "Смена объекта оптимизации",
+      "steps": [
+        "Задать качество и бюджет",
+        "измерять кривую на новых задачах и retention",
+        "обнаружить устойчивое плато",
+        "проверить причины",
+        "изменить один фактор",
+        "повторить."
+      ],
+      "preconditions": "goal, relevant observations, bounded budget",
+      "outputs": "Измерять способность улучшаться отдельно от текущего результата.",
+      "failure_modes": "Шум, исчерпание данных, физический предел; быстрый рост с низкой базы не означает лучший итог.",
+      "validation": "Контролируемые потоки задач, одинаковый бюджет, несколько seeds; сравнить итог и площадь кривой.",
+      "existing": "ALG-0017; ALGORITHM_IMPROVER; IRI"
+    },
+    {
+      "id": "C4",
+      "name": "Карантин противоречий",
+      "steps": [
+        "Записать наблюдение и источник",
+        "отделить старую модель",
+        "сформировать альтернативы",
+        "проверить независимым тестом",
+        "обновить или оставить конкурирующие гипотезы."
+      ],
+      "preconditions": "goal, relevant observations, bounded budget",
+      "outputs": "Принять к рассмотрению не значит признать истинным.",
+      "failure_modes": "Недостоверный источник, атака на память, несовместимые контексты; буфер ограничен.",
+      "validation": "Сравнить немедленный отказ, безусловное принятие и карантин на истинных/ложных изменениях.",
+      "existing": "ALG-0029; ALG-0020"
+    },
+    {
+      "id": "C5",
+      "name": "Коррекция как изменение инварианта",
+      "steps": [
+        "Сравнить до/после",
+        "выделить запрещённое допущение",
+        "сформулировать инвариант",
+        "найти зависимые артефакты",
+        "исправить",
+        "тестировать исходный и новый случай."
+      ],
+      "preconditions": "goal, relevant observations, bounded budget",
+      "outputs": "Из обратной связи извлекать проверяемое правило, а не только исправлять фразу.",
+      "failure_modes": "Разовая стилистическая просьба не является универсальным правилом.",
+      "validation": "Внести конфликт в два документа; сравнить локальную правку и распространение инварианта.",
+      "existing": "ALG-0077; ALG-0034"
+    },
+    {
+      "id": "C6",
+      "name": "Аналогия как генератор архитектурных операторов",
+      "steps": [
+        "Записать соответствия",
+        "отделить метафору от механизма",
+        "найти несоответствия",
+        "вывести варианты",
+        "проверить на целевой нагрузке."
+      ],
+      "preconditions": "goal, relevant observations, bounded budget",
+      "outputs": "Из аналогии извлекать причинный механизм и условия его переноса.",
+      "failure_modes": "GPU может быстрее выполнять большую reasoning-модель; аналогия не доказательство.",
+      "validation": "Сравнить решения по аналогии и по профилированию; проверить малые и большие нагрузки.",
+      "existing": "ALG-0036; perspective-shift"
+    },
+    {
+      "id": "C7",
+      "name": "Проверка результата по конечному состоянию",
+      "steps": [
+        "Задать ожидаемый payload",
+        "выполнить",
+        "прочитать целевую версию",
+        "сравнить содержание",
+        "отдельно проверить исполнение и визуализацию",
+        "отметить пробелы."
+      ],
+      "preconditions": "goal, relevant observations, bounded budget",
+      "outputs": "Проверять артефакт в месте его фактического использования.",
+      "failure_modes": "Readback не доказывает семантическую полноту или научную эффективность.",
+      "validation": "Фикстуры неверного содержимого, stale branch, отсутствующего индекса.",
+      "existing": "ALG-0070; ALG-0077"
+    },
+    {
+      "id": "C8",
+      "name": "Многоуровневый перенос узкого места",
+      "steps": [
+        "Задать метрику",
+        "построить уровни операция/алгоритм/роль/хост/поток/обучение",
+        "измерить ограничение",
+        "предложить перенос между уровнями",
+        "сравнить сквозной эффект."
+      ],
+      "preconditions": "goal, relevant observations, bounded budget",
+      "outputs": "Если локальная оптимизация исчерпана, проверить соседние уровни системы.",
+      "failure_modes": "Ненужная сложность и стоимость координации; физический предел.",
+      "validation": "Абляции каждого уровня и их комбинаций при равном бюджете.",
+      "existing": "ALG-0045; ALGORITHM_IMPROVER; BDO"
+    }
+  ],
+  "breakthroughs": [
+    "function/implementation/host separation",
+    "inter-request pipeline",
+    "plateau as diagnostic trigger"
+  ],
+  "heuristics": [],
+  "failures": [
+    {
+      "symptom": "mini AI treated as architectural requirement",
+      "cause": "role and implementation conflated",
+      "cause_confidence": "interpretation",
+      "verified_fix": "README readback, not all dependent docs audited"
+    }
+  ],
+  "alternatives": [
+    "monolithic replication",
+    "serial execution",
+    "static placement"
+  ],
+  "decisions": [
+    "extend existing methods instead of creating duplicate IDs"
+  ],
+  "tradeoffs": [
+    "throughput vs latency and hardware cost",
+    "stability vs plasticity"
+  ],
+  "counterexamples": [
+    "Жёсткая привязка к оборудованию или лицензии; перенос может быть дороже.",
+    "Один запрос или строгая зависимость следующего от ответа предыдущего; перегрузка очереди.",
+    "Шум, исчерпание данных, физический предел; быстрый рост с низкой базы не означает лучший итог.",
+    "Недостоверный источник, атака на память, несовместимые контексты; буфер ограничен.",
+    "Разовая стилистическая просьба не является универсальным правилом.",
+    "GPU может быстрее выполнять большую reasoning-модель; аналогия не доказательство.",
+    "Readback не доказывает семантическую полноту или научную эффективность.",
+    "Ненужная сложность и стоимость координации; физический предел."
+  ],
+  "transfer_candidates": [
+    "Команда: эксперт или скрипт; обучение: преподаватель или тренажёр.",
+    "Редакция, сборка, лаборатория, обработка документов.",
+    "Образование, тренировка навыков, производительность команды.",
+    "Научные споры, диагностика инцидентов, пересмотр планов.",
+    "Требования продукта, обучение сотрудника, редактура.",
+    "Логистика, распределение специалистов, дизайн учебных процессов.",
+    "Резервные копии, заявки, релизы, документы.",
+    "Производство, организация работы, исследовательский процесс."
+  ],
+  "approximation_candidates": [],
+  "improvement_candidates": [
+    "C1+C2+C8",
+    "C3+C4",
+    "C5+C7"
+  ],
+  "human_interventions": [
+    "corrected model-size assumption",
+    "requested publication"
+  ],
+  "automation_candidates": [
+    "invariant propagation",
+    "readback checks"
+  ],
+  "open_questions": [
+    "actual pipeline throughput",
+    "causes of plateau"
+  ],
+  "next_actions": [
+    "simulate pipeline",
+    "benchmark matched resources",
+    "test contradictory streams"
+  ],
+  "checkpoint": "conceptual audit",
+  "verification_status": "publication readback required",
+  "journey": [
+    "PFI",
+    "README questions",
+    "pipeline correction",
+    "KIR",
+    "HAIA",
+    "retrospective"
+  ]
+}
