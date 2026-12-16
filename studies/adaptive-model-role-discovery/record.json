@@ -1,0 +1,152 @@
+{
+  "id": "adaptive-model-role-discovery",
+  "title": "Adaptive model role discovery",
+  "status": "qualitative_unvalidated",
+  "objective": "Extract transferable mechanisms from role reassessment after a failed task",
+  "success_criteria": [
+    "grounded candidates with counterexamples and tests",
+    "deduplicate against relevant canonical records",
+    "verify publication"
+  ],
+  "source_scope": "Available technical dialogue and partial earlier summaries; no raw private content published",
+  "observations": [
+    "CPU model launch succeeded",
+    "Short answer tests were weak",
+    "Independent generation calls did not carry state",
+    "Alternative roles were proposed but not tested"
+  ],
+  "claims": [
+    {
+      "id": "H1",
+      "title": "Инверсия полезности",
+      "observation": "Плохой диалог не исключает иных функций",
+      "mechanism": "Сохранить объект, изменить искомую функцию",
+      "steps": "Инвентаризация → механизм → задачи → baseline → пилот",
+      "transfer": "Оборудование, специализация, научные открытия",
+      "counterexample": "Необычность не равна ценности; ограничить бюджет",
+      "test": "Сравнить прямой и обратный поиск на скрытых задачах",
+      "related": "SBRA/CAP; ALG-0006,0035",
+      "status": "hypothesis"
+    },
+    {
+      "id": "H2",
+      "title": "Локализация отрицательного результата",
+      "observation": "Провал одной роли породил альтернативы",
+      "mechanism": "Отрицательное свидетельство ограничено контрактом теста",
+      "steps": "Локализовать → выделить непроверенное → альтернативы → тест → отказ/роль",
+      "transfer": "Повторное использование прототипов",
+      "counterexample": "Критический дефект безопасности не устраняется переименованием",
+      "test": "Сравнить отбраковку и переоценку по чистой пользе",
+      "related": "SBRA; ALG-0075",
+      "status": "hypothesis"
+    },
+    {
+      "id": "H3",
+      "title": "Активация способности в тесте",
+      "observation": "Независимые запросы не переносили адаптивное состояние",
+      "mechanism": "Интерфейс может не активировать механизм",
+      "steps": "Механизм → предусловия → проверка активации → абляция",
+      "transfer": "Оценка ПО и оборудования",
+      "counterexample": "Обязательный интерфейс сам может быть непригоден",
+      "test": "Сброс/перенос состояния/отключение адаптации при поддержке",
+      "related": "ALG-0039,0008",
+      "status": "hypothesis"
+    },
+    {
+      "id": "H4",
+      "title": "Разделение сроков жизни состояния",
+      "observation": "Временная адаптация не равна устойчивому навыку",
+      "mechanism": "Разные контуры обновления",
+      "steps": "Классифицировать → адаптировать → проверить → сохранить → восстановить",
+      "transfer": "Кеши, обучение, организационная память",
+      "counterexample": "Не сохранять шум и ошибки",
+      "test": "Новый навык, отвлечение, перезапуск, старые навыки",
+      "related": "FNA; ALG-0067",
+      "status": "hypothesis"
+    },
+    {
+      "id": "H5",
+      "title": "Достаточный промежуточный сигнал",
+      "observation": "Для оценки неожиданности не нужна генерация объяснения",
+      "mechanism": "Удаление суффикса вычислительного графа",
+      "steps": "Цель → первый достаточный сигнал → убрать хвост → эквивалентность → замер",
+      "transfer": "Классификация, ранняя остановка",
+      "counterexample": "Прокси может пропускать критические случаи",
+      "test": "Сравнить scoring и полный pipeline по качеству и затратам",
+      "related": "ALG-0043",
+      "status": "hypothesis"
+    },
+    {
+      "id": "H6",
+      "title": "Каскадная концентрация интеллекта",
+      "observation": "Фильтр может эскалировать только сложные события",
+      "mechanism": "Условное распределение дорогого ресурса",
+      "steps": "Дешёвый этап → риск/неопределенность → эскалация → проверка → настройка",
+      "transfer": "Поддержка, мониторинг",
+      "counterexample": "Редкие критические пропуски; обязательный fallback",
+      "test": "Сравнить каскад и универсальный исполнитель, включая FN",
+      "related": "SBRA; ALG-0039",
+      "status": "hypothesis"
+    },
+    {
+      "id": "H7",
+      "title": "Минимально достаточный исполнитель",
+      "observation": "Простой статистический метод может выиграть у нейросети",
+      "mechanism": "Ограниченная оптимизация полной стоимости",
+      "steps": "Порог качества → простой baseline → измерить → усложнить при необходимости",
+      "transfer": "Автоматизация, оборудование",
+      "counterexample": "Учитывать интеграцию и ошибки",
+      "test": "Парные тесты стоимости корректной задачи",
+      "related": "SBRA; ALG-0006",
+      "status": "hypothesis"
+    },
+    {
+      "id": "H8",
+      "title": "Ошибка в новый тест",
+      "observation": "Выявлен отсутствующий контроль состояния",
+      "mechanism": "Обратная связь улучшает измеритель",
+      "steps": "Симптом → недостающий контроль → различающий тест → регрессия",
+      "transfer": "QA, обучение",
+      "counterexample": "Не ослаблять старые критерии ради победы",
+      "test": "Внедрить известные дефекты и сравнить протоколы",
+      "related": "ALG-0008,0010,0039",
+      "status": "hypothesis"
+    },
+    {
+      "id": "H9",
+      "title": "Структурный перенос",
+      "observation": "Адаптивное предсказание применимо как гипотеза в разных потоках",
+      "mechanism": "Инвариант вход-состояние-выход",
+      "steps": "Абстрагировать → аналог → ограничения → профильный baseline → тест",
+      "transfer": "Текст, телеметрия, код, сжатие",
+      "counterexample": "Одинаковая форма не означает одинаковое распределение",
+      "test": "Независимые задачи и профильные baselines",
+      "related": "ALG-0003,0036",
+      "status": "hypothesis"
+    },
+    {
+      "id": "H10",
+      "title": "Двойной контур развития",
+      "observation": "Эксперимент изменил и оценку модели, и метод оценки",
+      "mechanism": "Раздельное улучшение объекта и исследователя",
+      "steps": "Замер → ошибки обоих уровней → кандидаты → независимые тесты → версия",
+      "transfer": "R&D, образование",
+      "counterexample": "Метаработа без результата; конечный бюджет",
+      "test": "Фиксированный/адаптивный протокол на holdout",
+      "related": "ALG-0017,0042; EPE",
+      "status": "hypothesis"
+    }
+  ],
+  "metrics": null,
+  "limitations": [
+    "No independent benchmark",
+    "No full prior-art search",
+    "Not all library records read in full"
+  ],
+  "next_actions": [
+    "Inspect state API",
+    "Compare reset/persist/ablation and simple baselines",
+    "Test role discovery and activation gate on held-out cases"
+  ],
+  "checkpoint": "Candidate refinements pending independent evaluation"
+}
