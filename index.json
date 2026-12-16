@@ -180,6 +180,13 @@
         "research-continuation",
         "evidence-quality",
         "workflow-automation"
+      ],
+      "artifacts": [
+        "studies/universe-research-evidence-and-workflow/conclusions.md",
+        "studies/universe-research-evidence-and-workflow/journey.md",
+        "studies/universe-research-evidence-and-workflow/roadmap.md",
+        "studies/universe-research-evidence-and-workflow/record.json",
+        "studies/universe-research-evidence-and-workflow/hidden-mechanisms.md"
       ]
     }
   ]
