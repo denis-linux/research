@@ -398,6 +398,13 @@
           "status": "pending"
         }
       ]
-    }
+    },
+    "hidden-value-research-coordination": [
+      {
+        "id": "HV-T1",
+        "action": "Paired replay of prose vs manifest validator",
+        "acceptance": "Measure detection, false positives, effort and cost"
+      }
+    ]
   }
 }
