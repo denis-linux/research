@@ -363,6 +363,18 @@
         "privacy",
         "evidence"
       ]
+    },
+    {
+      "id": "control-bottleneck-migration",
+      "path": "studies/control-bottleneck-migration/README.md",
+      "record": "studies/control-bottleneck-migration/record.json",
+      "status": "qualitative_observations_unvalidated_candidates",
+      "tags": [
+        "control",
+        "automation",
+        "prompt-optimization",
+        "human-intervention"
+      ]
     }
   ]
 }
