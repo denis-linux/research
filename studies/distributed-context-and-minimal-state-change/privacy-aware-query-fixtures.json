@@ -1,0 +1,128 @@
+{
+  "scope": "Synthetic Boolean model only; no private data, original dialogue, real system execution or independent empirical validation.",
+  "candidates": [
+    {
+      "id": "C12",
+      "title": "Контроль раскрытия на уровне вопроса и ответа",
+      "observation": "Distributed retrieval and restricted publication can coexist only if the query and its answer are both authorized.",
+      "mechanism": "An existence bit, locator or routing message can reveal a protected fact even without source text.",
+      "principle": "Authorize information flow, not only document reads.",
+      "steps": [
+        "Classify query, target, result and purpose",
+        "Check permission before dispatch and before response",
+        "Return policy-neutral unavailable when existence is protected",
+        "Track adaptive query combinations and enforce limits",
+        "Verify with synthetic denied and permitted cases"
+      ],
+      "examples": [
+        "Internal expert networks",
+        "Federated archives",
+        "Access-controlled troubleshooting"
+      ],
+      "limitations": "Policy-neutral responses may still leak through timing or metadata; authorization is contextual.",
+      "counterexample": "A public catalogue permits existence disclosure; hiding it unnecessarily reduces utility.",
+      "test": "Compare read-only ACL, response-aware ACL and cumulative query policy using synthetic membership questions and allowed controls.",
+      "donors": [
+        "ALG-0054",
+        "DCM"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "C13",
+      "title": "Достаточное обобщение с сохранением проверяемости",
+      "observation": "A reusable procedure can be separated from original source details, while source evidence remains private.",
+      "mechanism": "Maintain distinct private provenance and public testable representation; preserve functional invariants, not identifying details.",
+      "principle": "Publish the smallest safe representation that still supports the intended test.",
+      "steps": [
+        "Identify necessary behavioral constraints",
+        "Keep private source provenance local",
+        "Replace examples with clearly synthetic fixtures",
+        "Check functional equivalence and combined disclosure risk",
+        "Withhold if either test cannot be satisfied"
+      ],
+      "examples": [
+        "Training manuals",
+        "Research sharing",
+        "Reusable debugging patterns"
+      ],
+      "limitations": "Some rare mechanisms remain identifying even after redaction; synthetic tests do not establish original empirical evidence.",
+      "counterexample": "An empirical claim dependent on withheld measurements cannot be reproduced from invented examples.",
+      "test": "Compare raw, redacted and synthetic representations for held-out task correctness and simulated linkage risk.",
+      "donors": [
+        "ALG-0025",
+        "ALG-0070",
+        "AEM-2"
+      ],
+      "status": "existing mechanism composition; no duplicate canonical record"
+    },
+    {
+      "id": "C14",
+      "title": "Различение информационного и нормативного прироста",
+      "observation": "A repeated audit may have a changed publication constraint without new independent technical evidence.",
+      "mechanism": "Source revision and acceptance policy are orthogonal state coordinates.",
+      "principle": "Re-evaluate only what changed; do not count a new constraint as new evidence.",
+      "steps": [
+        "Freeze source and policy versions",
+        "Compute evidence and policy deltas separately",
+        "Re-evaluate affected artifacts",
+        "Keep evidence count unchanged for derivative analyses",
+        "Return no-change when neither coordinate changes"
+      ],
+      "examples": [
+        "Compliance reviews",
+        "Software releases",
+        "Learning assessments"
+      ],
+      "limitations": "Policy changes can require a full review if dependencies are unknown.",
+      "counterexample": "A newly executed experiment adds evidence even if policy is unchanged.",
+      "test": "Cross source-changed/source-unchanged with policy-changed/policy-unchanged; verify intended audit actions.",
+      "donors": [
+        "ALG-0075",
+        "ALG-0070"
+      ],
+      "status": "already covered in canonical records"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "F1",
+      "authorizedRead": true,
+      "authorizedExistence": false,
+      "actualExists": true,
+      "readOnly": "YES",
+      "flowAware": "UNAVAILABLE"
+    },
+    {
+      "id": "F2",
+      "authorizedRead": true,
+      "authorizedExistence": false,
+      "actualExists": false,
+      "readOnly": "NO",
+      "flowAware": "UNAVAILABLE"
+    },
+    {
+      "id": "F3",
+      "authorizedRead": true,
+      "authorizedExistence": true,
+      "actualExists": true,
+      "readOnly": "YES",
+      "flowAware": "YES"
+    },
+    {
+      "id": "F4",
+      "authorizedRead": true,
+      "authorizedExistence": true,
+      "actualExists": false,
+      "readOnly": "NO",
+      "flowAware": "NO"
+    }
+  ],
+  "checks": {
+    "readOnlyDistinguishesProtectedPair": true,
+    "flowAwareDistinguishesProtectedPair": false,
+    "permittedControlsPreserved": true
+  },
+  "limitations": "Identical status does not establish noninterference for timing, size, routing or adaptive composition. The assumed policy separates internal read permission from external existence disclosure.",
+  "next": "Test authorized query and reply flow including metadata/timing, derived evidence, and adaptive queries on isolated synthetic corpus."
+}
