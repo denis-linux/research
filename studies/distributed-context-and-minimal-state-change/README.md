@@ -140,3 +140,6 @@ C11 объединяет C1/C3/C4/C6/C10. Не новый доказанный �
 ## Дальше
 - DCM-T1: Create frozen synthetic multi-shard corpus with AND/OR dependencies, hidden negatives, conflicts and rare evidence. Compare four retrieval arms at matched total budget. Report evidence recall, accuracy, tokens, latency, false negatives, memory; no preclaimed gain.
 - DCM-T2: Replay rename, archive reuse and migration fixtures with and without state delta gate. Preserve all requested changes and invariants; count excess actions and missed requirements.
+
+## Дополнительный анализ: граница раскрытия
+[Обезличенные кандидаты C12–C14 и синтетическая проверка](privacy-aware-query-fixtures.json). Различаем разрешение на чтение и раскрытие существования, приватное происхождение и публичный проверяемый механизм, прирост свидетельств и изменение требований. Последние два уже покрыты существующими алгоритмами. Булева модель проверена; реальная безопасность не установлена.
