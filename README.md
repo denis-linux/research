@@ -112,3 +112,7 @@ Open research repository for continuous knowledge accumulation, reproducible exp
 
 ## Evidence coverage safeguard (candidate)
 For compressed or partial histories, maintain an explicit source manifest distinguishing original bytes, summaries and derived calculations. Never reconstruct missing raw data as observations. Reconcile each claim against its evidence class; checkpoint missing source retrieval separately. Test on a truncated corpus and a complete control corpus before claiming improvement. See [AGI scaling retrospective](studies/agi-autonomous-scaling/README.md).
+
+## Сохранение промежуточных результатов
+
+Для длинного прогона сохраняйте в устойчивом хранилище обезличенную строку с идентификатором вопроса, эталоном, рангом, единицей измерения и версией. Перед публикацией сверьте число уникальных строк с планом. При пропуске сохраните наблюдаемый префикс и границы результата. Код выхода подтверждает завершение процесса; точные метрики требуют самих строк. Повторный запуск получает новый идентификатор. Проверено на двух случаях: полный журнал маршрутизации позволяет пересчитать 25/26, а 11 доступных рангов поиска дают диапазон 10–11/12. Независимая проверка долговечности хранения ещё требуется. [Исследование](studies/local-tool-routing-and-passage-retrieval/README.md).
