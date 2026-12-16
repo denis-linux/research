@@ -284,6 +284,19 @@
         "minimal-mutation",
         "experience"
       ]
+    },
+    {
+      "id": "agi-agent-harness-and-extensible-automation",
+      "path": "studies/agi-agent-harness-and-extensible-automation/README.md",
+      "record": "studies/agi-agent-harness-and-extensible-automation/record.json",
+      "status": "qualitative_observations_and_unvalidated_design",
+      "tags": [
+        "AGI",
+        "agent-harness",
+        "typed-escalation",
+        "automation",
+        "experience"
+      ]
     }
   ]
 }
