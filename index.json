@@ -188,6 +188,19 @@
         "studies/universe-research-evidence-and-workflow/record.json",
         "studies/universe-research-evidence-and-workflow/hidden-mechanisms.md"
       ]
+    },
+    {
+      "id": "intellectual-methods-hidden-mechanisms",
+      "path": "studies/intellectual-methods-hidden-mechanisms/README.md",
+      "record": "studies/intellectual-methods-hidden-mechanisms/record.json",
+      "status": "qualitative_observations_unvalidated_candidates",
+      "tags": [
+        "experience-mining",
+        "tool-creation",
+        "attention",
+        "verification",
+        "composition"
+      ]
     }
   ]
 }
