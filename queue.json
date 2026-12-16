@@ -190,6 +190,24 @@
       "acceptance": "No lost required changes or invariant violations; measure excess operations.",
       "budget": "bounded pilot",
       "owner": "next authorized runner"
+    },
+    {
+      "id": "T5",
+      "priority": 5,
+      "action": "Compare relevance-only vs discriminating observation selection on synthetic cases with known hidden state, distractors, costs and mandatory safety checks.",
+      "dependencies": [],
+      "acceptance": "Measure accuracy, query count, total cost and mandatory-check omissions; no promotion without held-out gain.",
+      "owner": "next authorized agent",
+      "budget": "bounded synthetic pilot"
+    },
+    {
+      "id": "T6",
+      "priority": 6,
+      "action": "Replay unchanged audit twice then append independent event; compare source-cutoff method with ordinary repeated extraction.",
+      "dependencies": [],
+      "acceptance": "No duplicates, correct evidence counts, original chronology unchanged; no false no-change on independent event.",
+      "owner": "next authorized agent",
+      "budget": "bounded synthetic pilot"
     }
   ],
   "additional_studies": {
