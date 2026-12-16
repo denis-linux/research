@@ -152,3 +152,6 @@ Reconcile index against actual study directories; preserve pending tasks and che
 
 ## AGI methodology evolution audit
 [Study](studies/agi-methodology-evolution-2026-12-17/README.md) — 14 episodes, 10 error cases, 10 transfer hypotheses, reconstructed test fixture and resume tasks. For conversation audits distinguish source summaries, original messages, tool receipts, runtime logs and inferences; publication is not empirical validation. Record inaccessible spans; reconcile concurrent changes. Independent process evaluation pending.
+
+## Shared research state reconciliation (candidate)
+Compare actual study directory inventory with index; classify unindexed records without deleting them. Keep per-study continuation when shared queue/state belongs to another study. Re-read current SHA before mutation, merge unrelated entries, retry conflicts within budget. Test stale SHA, occupied ID, orphan study and unchanged replay. [Motivation and test plan](studies/algorithm-library-evolution/record.json). No measured efficacy yet.
