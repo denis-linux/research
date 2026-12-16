@@ -17,3 +17,7 @@ Screened the full inventories of research, methodology and 78 indexed algorithms
 
 ## Supplement: abstraction boundary and projection collisions
 [Anonymized mechanisms and executed synthetic counterexamples](abstraction-boundary-tests.md): H13 and H14; retain decision predicates during abstraction and distinguish semantic equivalence from coarse projection collisions. Exact toy enumeration only, independent validation pending. No new algorithm ID.
+
+
+## Supplement: goal–operator feedback
+[Adaptive planning depth, selective abstraction, goal ordering and anomaly classification](goal-operator-feedback.md): H15–H18, four targeted refinements of existing canonical records, not new IDs. Generalized observations and synthetic examples; independent efficacy tests pending.
