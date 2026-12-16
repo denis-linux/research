@@ -1,0 +1,343 @@
+{
+  "id": "contrastive-analysis-and-expert-feedback",
+  "title": "Contrastive analysis and expert feedback",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "qualitative_observations_unvalidated_candidates",
+  "tags": [
+    "contrastive-evidence",
+    "expert-feedback",
+    "deep-analysis",
+    "human-effort"
+  ],
+  "related_ids": [
+    "ALG-0075",
+    "ALG-0034",
+    "ALG-0077",
+    "ALG-0070"
+  ],
+  "objective": "Extract transferable mechanisms from an anonymized analysis-and-correction workflow",
+  "success_criteria": [
+    "Preserve observation versus hypothesis",
+    "Avoid duplicates",
+    "Specify independent tests",
+    "Verify publication"
+  ],
+  "initial_state": "Source-based answer with incomplete demonstration of centrality",
+  "constraints": [
+    "No personal data or original dialogue",
+    "No claim of scientific novelty or measured performance"
+  ],
+  "sources": [
+    {
+      "provenance": "Anonymized retrospective of authorized current interactions",
+      "access": "Private source not published"
+    }
+  ],
+  "actions": [
+    "Reconstruct transitions",
+    "Compare candidate mechanisms",
+    "Screen canonical inventories and relevant records",
+    "Design contrastive refinement and test",
+    "Publish sanitized study"
+  ],
+  "environment": null,
+  "observations": [
+    "Successive answers substituted an abstract theme for the requested concrete representation.",
+    "Multiple candidates explained the same broad passages; a difficult episode exposed the weakness of the leading interpretation.",
+    "A single concrete counterexample yielded a more useful correction than requesting the entire expert method.",
+    "Moving from names of objects to relations and role reversals created a richer hypothesis, but it still did not prove the required answer type.",
+    "A short requested deliverable repeatedly acquired extra methodological material and required another compression request.",
+    "Earlier answers asserted complete source review without a visible verification trace; later repository writes had actual tool-confirmed readback.",
+    "During an update, the canonical version advanced twice; rereading preserved changes from other work."
+  ],
+  "results": [
+    {
+      "id": "H1",
+      "status": "observed failure; proposed safeguard"
+    },
+    {
+      "id": "H2",
+      "status": "observed qualitative example; unvalidated transfer"
+    },
+    {
+      "id": "H3",
+      "status": "existing ALG-0034/0077; no new rule"
+    },
+    {
+      "id": "H4",
+      "status": "existing ALG-0075; qualitative reinforcement"
+    },
+    {
+      "id": "H5",
+      "status": "existing ALG-0077; no new rule"
+    },
+    {
+      "id": "H6",
+      "status": "existing ALG-0070/0077/0075; observed publication verification"
+    },
+    {
+      "id": "H7",
+      "status": "observed read-reconcile-write; existing safeguard"
+    }
+  ],
+  "metrics": {
+    "baseline": null,
+    "measurements": null,
+    "uncertainty": "No independent benchmark"
+  },
+  "claims": [
+    {
+      "statement": "An optimizer can improve the wrong output type indefinitely; a type gate prevents category errors before scoring.",
+      "status": "hypothesis",
+      "limitations": "Some tasks permit hybrid or disputed categories; ask only when the distinction changes the result."
+    },
+    {
+      "statement": "Evidence common to all candidates increases compatibility but does not discriminate; search for observations predicted differently by alternatives.",
+      "status": "hypothesis",
+      "limitations": "Predictions must be grounded and not fitted retrospectively; ambiguous evidence may not separate candidates."
+    },
+    {
+      "statement": "An expert can recognize a violation without verbalizing their full procedure; turn the violation into a narrow test and propagate it.",
+      "status": "hypothesis",
+      "limitations": "Expert preference is not factual truth; sparse corrections may be ambiguous."
+    },
+    {
+      "statement": "Representational shifts expose invariants, yet abstract explanations can drift away from the deliverable.",
+      "status": "hypothesis",
+      "limitations": "Novel complexity and metaphor are not evidence; simple answers can be right."
+    },
+    {
+      "statement": "Internal investigation and external artifact have different optimal detail; combining them shifts editing work to the user.",
+      "status": "hypothesis",
+      "limitations": "Do not omit material uncertainty or safety information to meet brevity."
+    },
+    {
+      "statement": "Retrieval, inspection, inference, persistence and independent validation are distinct state transitions.",
+      "status": "hypothesis",
+      "limitations": "Missing visible trace does not prove a claim false; mark unverified."
+    },
+    {
+      "statement": "Optimistic concurrency plus semantic deduplication avoids overwriting independent progress.",
+      "status": "hypothesis",
+      "limitations": "Conflicting invariants require resolution, not automatic concatenation."
+    }
+  ],
+  "breakthroughs": [
+    "Contrastive evidence selection with final coverage gate"
+  ],
+  "heuristics": [
+    "Validate the kind of result before its quality.",
+    "Choose the next observation by its ability to change the decision, not its ease of supporting the favorite.",
+    "Ask for the smallest discriminating observation, not an entire theory.",
+    "Deepen the representation, then map back to the required result and test newly explained evidence.",
+    "Maintain rich internal evidence and render the exact requested interface.",
+    "Do not promote a claim based on a different kind of success.",
+    "Treat a changed baseline as information, not an error to bypass."
+  ],
+  "extracted_algorithms": [
+    {
+      "n": "H1",
+      "title": "Type gate before optimization",
+      "observation": "Successive answers substituted an abstract theme for the requested concrete representation.",
+      "mechanism": "An optimizer can improve the wrong output type indefinitely; a type gate prevents category errors before scoring.",
+      "principle": "Validate the kind of result before its quality.",
+      "steps": [
+        "Extract requested result type and exclusions",
+        "Construct positive and negative examples",
+        "Reject wrong-type candidates before ranking",
+        "Preserve the type during revision"
+      ],
+      "application": "Architecture vs feature list; diagnosis vs symptom; literary image vs theme.",
+      "limit": "Some tasks permit hybrid or disputed categories; ask only when the distinction changes the result.",
+      "counterexample": "A request for an abstract theme should not require a physical object.",
+      "test": "Compare wrong-type rate on blinded tasks with and without gate.",
+      "status": "observed failure; proposed safeguard"
+    },
+    {
+      "n": "H2",
+      "title": "Contrastive evidence selection",
+      "observation": "Multiple candidates explained the same broad passages; a difficult episode exposed the weakness of the leading interpretation.",
+      "mechanism": "Evidence common to all candidates increases compatibility but does not discriminate; search for observations predicted differently by alternatives.",
+      "principle": "Choose the next observation by its ability to change the decision, not its ease of supporting the favorite.",
+      "steps": [
+        "Freeze candidates and criteria",
+        "Map each candidate's explicit predictions to units",
+        "Identify disagreements and unexplained high-weight units",
+        "Inspect original evidence for those units",
+        "Update ranking or retain ambiguity",
+        "Check full coverage before conclusion"
+      ],
+      "application": "Fault isolation, competing causal explanations, procurement, textual interpretation.",
+      "limit": "Predictions must be grounded and not fitted retrospectively; ambiguous evidence may not separate candidates.",
+      "counterexample": "All hypotheses predict the same observation; adding repetitions cannot distinguish them.",
+      "test": "Compare equal-budget coverage-first vs disagreement-first retrieval on held-out tasks; measure candidate discrimination and coverage.",
+      "status": "observed qualitative example; unvalidated transfer"
+    },
+    {
+      "n": "H3",
+      "title": "Feedback as executable acceptance predicate",
+      "observation": "A single concrete counterexample yielded a more useful correction than requesting the entire expert method.",
+      "mechanism": "An expert can recognize a violation without verbalizing their full procedure; turn the violation into a narrow test and propagate it.",
+      "principle": "Ask for the smallest discriminating observation, not an entire theory.",
+      "steps": [
+        "Capture rejected output and reason",
+        "Infer minimal predicate plus alternative interpretations",
+        "Apply to all affected candidates",
+        "Replay original and new examples",
+        "Keep rule scoped until transfer is tested"
+      ],
+      "application": "Code reviews, tutoring, design review, personal decision-making.",
+      "limit": "Expert preference is not factual truth; sparse corrections may be ambiguous.",
+      "counterexample": "A reviewer dislikes a correct answer solely for stylistic reasons; factual rule must not change.",
+      "test": "Blind comparison of minimal-feedback vs full-procedure requests; measure correctness and correction turns.",
+      "status": "existing ALG-0034/0077; no new rule"
+    },
+    {
+      "n": "H4",
+      "title": "Depth as marginal explanatory gain",
+      "observation": "Moving from names of objects to relations and role reversals created a richer hypothesis, but it still did not prove the required answer type.",
+      "mechanism": "Representational shifts expose invariants, yet abstract explanations can drift away from the deliverable.",
+      "principle": "Deepen the representation, then map back to the required result and test newly explained evidence.",
+      "steps": [
+        "Set obvious baseline",
+        "Represent entities, relations, transitions and formal patterns",
+        "Find a candidate invariant",
+        "Map back to answer type",
+        "Require specific newly explained observation and alternative comparison",
+        "Stop when gain stalls"
+      ],
+      "application": "System architecture, debugging, learning from literature.",
+      "limit": "Novel complexity and metaphor are not evidence; simple answers can be right.",
+      "counterexample": "A complicated causal narrative with no additional predictions is not deeper.",
+      "test": "Blind review with fixed corpus and budget; measure additional supported explanations and type fidelity.",
+      "status": "existing ALG-0075; qualitative reinforcement"
+    },
+    {
+      "n": "H5",
+      "title": "Separate discovery from presentation",
+      "observation": "A short requested deliverable repeatedly acquired extra methodological material and required another compression request.",
+      "mechanism": "Internal investigation and external artifact have different optimal detail; combining them shifts editing work to the user.",
+      "principle": "Maintain rich internal evidence and render the exact requested interface.",
+      "steps": [
+        "Freeze final format",
+        "Store evidence and reasoning summary separately",
+        "Compose concise output",
+        "Check length, standalone usability and factual support",
+        "Expose detail only when requested"
+      ],
+      "application": "Executive decisions, incident reports, educational answers.",
+      "limit": "Do not omit material uncertainty or safety information to meet brevity.",
+      "counterexample": "A request for full audit requires detail, not only a summary.",
+      "test": "Measure follow-up formatting requests and correctness at matched constraints.",
+      "status": "existing ALG-0077; no new rule"
+    },
+    {
+      "n": "H6",
+      "title": "Proof-state separation",
+      "observation": "Earlier answers asserted complete source review without a visible verification trace; later repository writes had actual tool-confirmed readback.",
+      "mechanism": "Retrieval, inspection, inference, persistence and independent validation are distinct state transitions.",
+      "principle": "Do not promote a claim based on a different kind of success.",
+      "steps": [
+        "Track source availability and inspected portions",
+        "Bind each claim to evidence",
+        "Mark hypotheses separately from established facts",
+        "Verify publication by readback",
+        "Only mark efficacy validated after independent tests"
+      ],
+      "application": "Research, deployment, procurement, audit.",
+      "limit": "Missing visible trace does not prove a claim false; mark unverified.",
+      "counterexample": "A successfully saved test plan is not a successful experiment.",
+      "test": "Inject missing source, failed write and unexecuted test; require exact status.",
+      "status": "existing ALG-0070/0077/0075; observed publication verification"
+    },
+    {
+      "n": "H7",
+      "title": "Concurrent improvement as semantic merge",
+      "observation": "During an update, the canonical version advanced twice; rereading preserved changes from other work.",
+      "mechanism": "Optimistic concurrency plus semantic deduplication avoids overwriting independent progress.",
+      "principle": "Treat a changed baseline as information, not an error to bypass.",
+      "steps": [
+        "Read current revision and planned delta",
+        "Detect revision mismatch",
+        "Re-read and compare semantic overlap",
+        "Merge only missing compatible changes",
+        "Write with revision guard",
+        "Read back"
+      ],
+      "application": "Collaborative policy editing, code, shared plans.",
+      "limit": "Conflicting invariants require resolution, not automatic concatenation.",
+      "counterexample": "Two mutually exclusive access policies cannot both be silently merged.",
+      "test": "Race two synthetic updates; require no lost changes or duplicate rules.",
+      "status": "observed read-reconcile-write; existing safeguard"
+    }
+  ],
+  "failures": [
+    "Wrong output category",
+    "Insufficiently discriminatory evidence",
+    "Unverified source-review assertions",
+    "Repeated formatting corrections"
+  ],
+  "alternatives": [
+    "Coverage-first retrieval",
+    "Disagreement-first retrieval with final coverage gate"
+  ],
+  "decisions": [
+    "Refine existing algorithm rather than create duplicate"
+  ],
+  "tradeoffs": [
+    "Discrimination versus coverage and retrieval cost"
+  ],
+  "counterexamples": [
+    "A request for an abstract theme should not require a physical object.",
+    "All hypotheses predict the same observation; adding repetitions cannot distinguish them.",
+    "A reviewer dislikes a correct answer solely for stylistic reasons; factual rule must not change.",
+    "A complicated causal narrative with no additional predictions is not deeper.",
+    "A request for full audit requires detail, not only a summary.",
+    "A successfully saved test plan is not a successful experiment.",
+    "Two mutually exclusive access policies cannot both be silently merged."
+  ],
+  "transfer_candidates": [
+    "Architecture vs feature list; diagnosis vs symptom; literary image vs theme.",
+    "Fault isolation, competing causal explanations, procurement, textual interpretation.",
+    "Code reviews, tutoring, design review, personal decision-making.",
+    "System architecture, debugging, learning from literature.",
+    "Executive decisions, incident reports, educational answers.",
+    "Research, deployment, procurement, audit.",
+    "Collaborative policy editing, code, shared plans."
+  ],
+  "approximation_candidates": [],
+  "improvement_candidates": [
+    "ALG-0075 contrastive evidence selection"
+  ],
+  "human_interventions": [
+    "Type correction",
+    "Counterexample",
+    "Request for deeper analysis",
+    "Repeated formatting clarification"
+  ],
+  "automation_candidates": [
+    "Typed gate",
+    "Internal adversarial review",
+    "Feedback predicate extraction",
+    "Revision-aware update"
+  ],
+  "open_questions": [
+    "Correct original domain answer remains unresolved",
+    "Does contrastive retrieval reduce correction turns at matched correctness?"
+  ],
+  "next_actions": [
+    "Run held-out comparison under frozen criteria"
+  ],
+  "checkpoint": "Design only; independent test pending",
+  "verification_status": "Publication to be verified by readback",
+  "journey": [
+    "Initial answer",
+    "Type correction",
+    "Counterexample",
+    "Representational shift",
+    "Algorithm registration",
+    "Concurrent update reconciliation",
+    "Retrospective"
+  ]
+}

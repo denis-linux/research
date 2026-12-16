@@ -400,6 +400,19 @@
         "simulation",
         "sample-efficiency"
       ]
+    },
+    {
+      "id": "contrastive-analysis-and-expert-feedback",
+      "path": "studies/contrastive-analysis-and-expert-feedback/README.md",
+      "record": "studies/contrastive-analysis-and-expert-feedback/record.json",
+      "journey": "studies/contrastive-analysis-and-expert-feedback/journey.md",
+      "status": "qualitative_observations_unvalidated_candidates",
+      "tags": [
+        "contrastive-evidence",
+        "expert-feedback",
+        "deep-analysis",
+        "human-effort"
+      ]
     }
   ]
 }
