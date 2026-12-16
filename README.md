@@ -178,3 +178,5 @@ Actual journey is separate from proposed optimization. Evidence and empirical li
 - [Executed synthetic study-index reconciliation fixture](experiments/study-index-reconciliation/README.md) — 5/5 seeded faults detected in deterministic runtime, existence-only baseline 1/5; no independent end-to-end reliability proof.
 
 - [AGI distributed pipeline and plasticity retrospective](studies/agi-distributed-pipeline-plasticity/README.md) — eight reconstructed mechanisms, counterexamples and deferred tests; [record](studies/agi-distributed-pipeline-plasticity/record.json), [journey](studies/agi-distributed-pipeline-plasticity/journey.md).
+
+- [Activity state transitions and passive outcomes](studies/activity-state-transition/README.md) — 12 candidate mechanisms, POM and ALG-0046 refinement; empirical validation pending. [Record](studies/activity-state-transition/record.json), [roadmap](studies/activity-state-transition/roadmap.md).
