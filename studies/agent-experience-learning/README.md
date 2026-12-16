@@ -35,3 +35,7 @@ Canonical donors: [SDLF](https://github.com/denis-linux/methodology/blob/main/se
 - T2 — Run same fixed model and 8192-token budget on no-memory, raw retrieved dialogue, fixed procedural representation and learner-proposed representation; paired seeds, fresh sessions; separately compare Letta/RLM if compatible. Acceptance: Report accuracy, exception recall, repeated errors, total tokens including conversion, latency, RAM, human actions and uncertainty; retain baseline if no gain.
 - T3 — Validate source links and original publications for MemGPT, RLM, Reflexion, ExpeL, StreamingLLM, Infini-attention, Mem0 and EM-LLM; record revisions, limits and compatibility. Acceptance: Primary source evidence per claim; mark unresolved links.
 - T4 — Replay publication audit on synthetic missing-file, wrong-content, missing-index and unchanged-state fixtures, compare receipt gate vs simple existence check. Acceptance: Detect all seeded errors, no duplicate write on unchanged replay; report human actions and false positives.
+
+
+## Sequential dialogue feedback retrospective (2026-12-17)
+[Ten grounded candidate mechanisms and test plan](dialogue-feedback-retrospective.md): contract delta, independent evidence gates, prefix replay, regression tests, durable state, adapters, experience yield and meta-learning. Qualitative observations only; no independent benchmark. ALG-0034, ALG-0054 and SDL refined without new duplicate IDs.
