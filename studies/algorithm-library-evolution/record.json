@@ -177,6 +177,54 @@
       "steps": "represent, discover, ground, validate, transfer, checkpoint",
       "outputs": "candidate skill",
       "failure_modes": "false pattern or ungrounded semantics"
+    },
+    {
+      "id": "ALG-0030",
+      "steps": "Assimilation: L0 trigger/contraindication, L1 contract, L2 source/tests; rehearse and independently test",
+      "inputs": "task and authorized evidence",
+      "preconditions": "applicable contract and bounded budget",
+      "outputs": "candidate or verified artifact",
+      "failure_modes": "unverified transfer or incomplete coverage"
+    },
+    {
+      "id": "ALG-0031",
+      "steps": "Gap-driven external extraction, composition, evaluation and checkpoint",
+      "inputs": "task and authorized evidence",
+      "preconditions": "applicable contract and bounded budget",
+      "outputs": "candidate or verified artifact",
+      "failure_modes": "unverified transfer or incomplete coverage"
+    },
+    {
+      "id": "ALG-0035",
+      "steps": "Transform representation through search rules, check prior art and utility",
+      "inputs": "task and authorized evidence",
+      "preconditions": "applicable contract and bounded budget",
+      "outputs": "candidate or verified artifact",
+      "failure_modes": "unverified transfer or incomplete coverage"
+    },
+    {
+      "id": "ALG-0036",
+      "steps": "Mine licensed donors, normalize, deduplicate, sparse compatibility matrix, matched evaluation",
+      "inputs": "task and authorized evidence",
+      "preconditions": "applicable contract and bounded budget",
+      "outputs": "candidate or verified artifact",
+      "failure_modes": "unverified transfer or incomplete coverage"
+    },
+    {
+      "id": "ALG-0070",
+      "steps": "Reconcile manifest, index, queue, checkpoint and readback",
+      "inputs": "task and authorized evidence",
+      "preconditions": "applicable contract and bounded budget",
+      "outputs": "candidate or verified artifact",
+      "failure_modes": "unverified transfer or incomplete coverage"
+    },
+    {
+      "id": "ALG-0077",
+      "steps": "Select shortest authorized route and execute next bounded action",
+      "inputs": "task and authorized evidence",
+      "preconditions": "applicable contract and bounded budget",
+      "outputs": "candidate or verified artifact",
+      "failure_modes": "unverified transfer or incomplete coverage"
     }
   ],
   "failures": [
@@ -231,7 +279,8 @@
       "domain": "positive comparable metric",
       "assumptions": "each gain measured against previous version",
       "validation": "independent matched tests",
-      "uncertainty": "no observed gain series; geometric formula is conditional"
+      "uncertainty": "no observed gain series; geometric formula is conditional",
+      "formula": "Q_n=Q_0*product(1+r_i); constant 10% for 10 steps gives 2.59374246 times (analytic example, not measurement)"
     }
   ],
   "improvement_candidates": [
@@ -287,10 +336,10 @@
   ],
   "checkpoint": {
     "next": "T1",
-    "completed": "qualitative extraction",
-    "pending": "empirical tests and raw historical source recovery if authorized"
+    "completed": "available-history extraction and handoff preparation",
+    "pending": "T1–T4 empirical tests; original history recovery if authorized"
   },
-  "verification_status": "historical evidence partial; current publication to be checked by fresh readback",
+  "verification_status": "Source manifest retrieved; final handoff readback recorded in separate receipt",
   "journey": [
     {
       "sequence": 1,
@@ -363,6 +412,110 @@
       "actual_outcome": "Direct tool evidence: version 1.10 commit 4ae2637bb7f526d0fa5b24f87b906ff20ec24f8b; readback verified; seed_unvalidated.",
       "evidence": "ALG-0077",
       "next": "T1"
+    },
+    {
+      "sequence": 9,
+      "id": "E9",
+      "objective": "Persist research experience",
+      "action": "Create canonical study and update existing protocol, methodology and ALG-0070; preserve unrelated global queue",
+      "actual_outcome": "Eight files reported read back; standalone conclusions/roadmap and global continuation missing",
+      "evidence": "previous visible publication turn",
+      "next": "E10"
+    },
+    {
+      "sequence": 10,
+      "id": "E10",
+      "objective": "Complete handoff",
+      "action": "Recover available details, add standalone documents, merge study-keyed continuation, verify payloads",
+      "actual_outcome": "Handoff preparation; verification separately recorded",
+      "evidence": "current audit",
+      "next": "T1"
+    }
+  ],
+  "source_manifest": [
+    {
+      "path": "ALGORITHM_CREATOR.md",
+      "sha": "385391a1eb60d28152fb32ad50c6d557520ed233",
+      "bytes": 4575,
+      "status": "retrieved; presence checked, not runtime validated"
+    },
+    {
+      "path": "ALGORITHM_IMPROVER.md",
+      "sha": "cd9f42cf81617918e2051818aa6108f66161090f",
+      "bytes": 5639,
+      "status": "retrieved; presence checked, not runtime validated"
+    },
+    {
+      "path": "ALGORITHM_ASSIMILATOR.md",
+      "sha": "bb36cb8a3946e27ac1b1e9d876a260408e65aff3",
+      "bytes": 6379,
+      "status": "retrieved; presence checked, not runtime validated"
+    },
+    {
+      "path": "OPEN_ENDED_INTELLIGENCE_EVOLUTION.md",
+      "sha": "82f2836983df61f6fa906d6c710a947ad6b927a0",
+      "bytes": 3688,
+      "status": "retrieved; presence checked, not runtime validated"
+    },
+    {
+      "path": "algorithms/ALG-0034.json",
+      "sha": "4c035f26afe7155a572ed5a79b6a24183bbfcc5d",
+      "bytes": 1047,
+      "status": "retrieved; presence checked, not runtime validated"
+    },
+    {
+      "path": "algorithms/ALG-0035.json",
+      "sha": "575228ae0e75550983e6d8a278d730e11b3c4724",
+      "bytes": 1134,
+      "status": "retrieved; presence checked, not runtime validated"
+    },
+    {
+      "path": "algorithms/ALG-0036.json",
+      "sha": "e54998968c80f4568c7818428bbd95eb789aa697",
+      "bytes": 967,
+      "status": "retrieved; presence checked, not runtime validated"
+    },
+    {
+      "path": "algorithms/ALG-0062.json",
+      "sha": "4840370eb401e8efafe6f8890f635f81098e6c45",
+      "bytes": 783,
+      "status": "retrieved; presence checked, not runtime validated"
+    },
+    {
+      "path": "algorithms/ALG-0077.json",
+      "sha": "89c93fcbd56a6e5e5271d24da4ac1ee22f270b3f",
+      "bytes": 29950,
+      "status": "retrieved; presence checked, not runtime validated"
+    }
+  ],
+  "coverage_audit": {
+    "available": "E1–E8 compressed history, previous publication actions and current request",
+    "missing": "original early messages, exact timings, raw experiment logs, intervening skipped messages",
+    "recovered": [
+      "historical ID collision",
+      "geometric formula",
+      "assimilation levels",
+      "donor compatibility",
+      "prior publication and index discrepancy"
+    ],
+    "limitations": "No empirical capability measurements; no claim of complete original history."
+  },
+  "prompt_protocol_findings": [
+    {
+      "issue": "Previous delivery verified eight files but omitted standalone conclusions and roadmap and global queue/state entries.",
+      "cause": "Prior deliverable contract less explicit; local checkpoint chosen to avoid overwriting unrelated work.",
+      "prevention": "Explicit four-file manifest plus keyed queue/state merge; verify content and preserved entries.",
+      "status": "observed omission; safeguard already in ALG-0070/0077, no duplicate rule needed"
+    },
+    {
+      "issue": "Full history requested but only compressed historical context available.",
+      "prevention": "Source coverage ledger and explicit missing spans; do not invent chronology.",
+      "status": "existing safeguard"
+    },
+    {
+      "issue": "Completeness audit can be confused with empirical validation.",
+      "prevention": "Separate content checks from experiments and record acceptance criteria.",
+      "status": "existing safeguard"
     }
   ]
 }
