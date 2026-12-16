@@ -161,6 +161,13 @@
     {
       "result": "No training, memory recall or transfer benchmark executed",
       "status": "not_run"
+    },
+    {
+      "result": "Exact synthetic enumeration and logic fixtures: XOR pair net value +0.3 versus each singleton -0.1; synthetic minimum group sizes 2,2,1 under assumed linkage; mixed revision false pass; four of four specified audit routes match.",
+      "status": "synthetic_fixture_observed",
+      "evidence_refs": [
+        "studies/agent-experience-learning/composition-fixtures.json"
+      ]
     }
   ],
   "metrics": [
@@ -490,6 +497,26 @@
       "acceptance": "No duplicates, correct evidence counts, original chronology unchanged; no false no-change on independent event.",
       "owner": "next authorized agent",
       "budget": "bounded synthetic pilot"
+    },
+    {
+      "id": "AEL-T7",
+      "priority": 7,
+      "action": "Compare bounded complementary query bundles against singleton-greedy selection on independent synthetic and model tasks.",
+      "dependencies": [
+        "T1"
+      ],
+      "acceptance": "Report total loss, acquisition and evaluation cost, mandatory-check compliance and uncertainty; retain baseline if no gain.",
+      "budget": "bounded matched-budget pilot",
+      "owner": "next authorized runner"
+    },
+    {
+      "id": "AEL-T8",
+      "priority": 8,
+      "action": "Test cumulative disclosure, revision-consistent publication and evidence/contract delta routing on independent synthetic fixtures.",
+      "dependencies": [],
+      "acceptance": "Detect seeded linkage and inconsistent-state errors; distinguish changed requirements from independent evidence; no claim of real anonymization from synthetic tests.",
+      "budget": "bounded synthetic pilot",
+      "owner": "next authorized runner"
     }
   ],
   "checkpoint": {
@@ -500,14 +527,17 @@
       "existing-library lookup",
       "prior publication evidence",
       "deep mechanism extraction",
-      "journey reconstruction"
+      "journey reconstruction",
+      "joint-property synthetic counterexamples and canonical refinements"
     ],
     "pending": [
       "empirical model trials",
       "primary-source revalidation",
       "independent process replay",
       "T5 discriminating-query evaluation",
-      "T6 recursive audit replay"
+      "T6 recursive audit replay",
+      "AEL-T7 bundle selection transfer",
+      "AEL-T8 independent joint-invariant tests"
     ],
     "budget": "bounded per next action",
     "scope": "current visible conversation only"
@@ -534,7 +564,25 @@
       "ALG-0075",
       "SDLF v0.3"
     ],
-    "scope": "current dialogue; separately scoped prior retrospective not used as primary evidence"
+    "scope": "current dialogue; separately scoped prior retrospective not used as primary evidence",
+    "additional_pass": {
+      "candidate_ids": [
+        "H9",
+        "H10",
+        "H11",
+        "H12"
+      ],
+      "status": "synthetic_counterexamples_verified_real_transfer_unvalidated",
+      "fixture_source": "studies/agent-experience-learning/composition-fixtures.js",
+      "fixture_results": "studies/agent-experience-learning/composition-fixtures.json",
+      "canonical_updates": [
+        "ALG-0024",
+        "ALG-0070",
+        "ALG-0075",
+        "SDLF v0.4",
+        "EEA"
+      ]
+    }
   },
   "journey": [
     {
