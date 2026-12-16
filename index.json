@@ -1,0 +1,16 @@
+{
+  "studies": [
+    {
+      "id": "agent-experience-learning",
+      "path": "studies/agent-experience-learning/README.md",
+      "record": "studies/agent-experience-learning/record.json",
+      "status": "partial_evidence_design_only",
+      "tags": [
+        "agent-memory",
+        "in-context-learning",
+        "representation-selection",
+        "publication-verification"
+      ]
+    }
+  ]
+}
