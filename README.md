@@ -64,6 +64,21 @@ Required record fields (use null or empty arrays when unavailable; explain missi
 
 Never fabricate measurements or turn a qualitative impression into a numeric result. Preserve negative results and conflicting evidence. For predictions, use held-out validation where possible, report uncertainty and avoid unsupported extrapolation.
 
+## Research Journey / Пошаговый дневник исследования
+
+Preserve the chronological trajectory, not just the final outcome. Maintain studies/<stable-id>/journey.md and a machine-readable journey array in record.json. Reconstruct only the available history; mark gaps, uncertain ordering and retrospective interpretations. Never invent intermediate steps or publish confidential conversation content.
+
+For each step record: sequence number, date/time if known, objective, starting state, question or hypothesis, action, tool and parameters, rationale, expected outcome, actual outcome, evidence references, errors, lessons, decision, next step and links to preceding/dependent steps. Mark abandoned branches, backtracking, breakthroughs and changes of direction. Separate what was known at the time from hindsight.
+
+Maintain three roadmaps:
+- Actual roadmap: the real chronological path, including unsuccessful attempts, dead ends and decision branches.
+- Optimized roadmap: a proposed shorter or more reliable path derived from actual evidence; label untested shortcuts and validate before claiming improvement.
+- Future roadmap: prioritized next tasks, dependencies, hypotheses, acceptance criteria and resumable checkpoint.
+
+Compare actual and optimized paths using available evidence: steps, time, cost, human interventions, failures and outcome quality. Extract reusable decision patterns, early warning signals, shortcuts and prevention rules. Link extracted algorithms to the steps that motivated them. Use the actual journey as an immutable historical record; append corrections with provenance rather than silently rewriting history. Update the future roadmap after each iteration.
+
+A study is not fully captured until its available journey and all three roadmaps are recorded, or their missing portions are explicitly explained.
+
 ## Continuous improvement / Непрерывное улучшение
 
 Load experience → select a gap → propose a testable improvement → measure baseline → test candidate → compare → accept or reject → preserve evidence → update reusable procedures → checkpoint → repeat.
