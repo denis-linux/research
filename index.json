@@ -375,6 +375,18 @@
         "prompt-optimization",
         "human-intervention"
       ]
+    },
+    {
+      "id": "numeric-decoding-and-goal-continuation",
+      "path": "studies/numeric-decoding-and-goal-continuation/README.md",
+      "record": "studies/numeric-decoding-and-goal-continuation/record.json",
+      "journey": "studies/numeric-decoding-and-goal-continuation/journey.md",
+      "status": "qualitative_observations_unvalidated_candidates",
+      "tags": [
+        "decoding",
+        "grounding",
+        "goal-continuation"
+      ]
     }
   ]
 }
