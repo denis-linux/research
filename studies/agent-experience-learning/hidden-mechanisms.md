@@ -102,3 +102,42 @@ A: качественное наблюдение о корректировках
 
 ## Источники и границы
 [Исходная ретроспектива](README.md), [технический след](source-trace.md), [record](record.json), [SDLF](https://github.com/denis-linux/methodology/blob/main/self-directed-learning-format.md), [ALG-0024](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0024.json), [ALG-0075](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0075.json). Не публикуются личные данные и исходный приватный чат. Нет независимого теста, первоисточники научной литературы не перепроверены в этом проходе.
+
+## Additional pass — joint properties, contract changes and synthetic counterexamples
+
+Status: exact results on artificial fixtures; real model performance, real privacy assurance and production verification reliability remain unmeasured. This extension contains only generalized mechanisms and artificial examples. It does not publish raw dialogue or personal details. See [fixture source](composition-fixtures.js) and [fixture results](composition-fixtures.json). Reproduce with `node composition-fixtures.js` in a local sandbox; the same function was executed in the research tool environment before publication.
+
+### H9 — Complementary information bundles
+- Observation: decision-value selection can reject every individually unhelpful observation; a finite-context learning interface may require several interdependent facts.
+- Mechanism and principle: value of a set need not equal the sum of element values. Seek interactions, not just individually strong inputs.
+- Algorithm: freeze decision, loss, permissible queries and budget; evaluate singleton and bounded complementary bundles/sequences; prioritize plausible interactions; estimate total acquisition and evaluation cost; choose best feasible set or abstain; evaluate on untouched tasks. Preserve mandatory checks.
+- Applications: fault diagnosis, scientific experiments, teaching, design interfaces, cross-domain search.
+- Counterexamples and limits: independent additive signals or redundant data may favor singleton selection; exponential combinations require bounded search; probability assumptions may be wrong.
+- Test: exact XOR with two fair independent bits and zero-one loss. No observation or either singleton has Bayes risk 0.5; pair risk 0. At cost 0.1 per bit, singleton net value -0.1 each, pair +0.3. Verified on four artificial states. Compare bounded bundle selection with singleton-greedy selection on additional unseen tasks before claiming improvement. Canonical delta: ALG-0024 and SDLF v0.4.
+
+### H10 — Cumulative disclosure instead of per-artifact privacy
+- Observation: a publication contract can require anonymized abstractions across multiple derived artifacts; individual redaction does not imply joint privacy.
+- Mechanism and principle: information can reconstruct details through intersections even when each fragment is ambiguous in isolation. Assess the release set and plausible auxiliary information.
+- Algorithm: define authorized publication fields and adversarial linkage assumptions; review new abstractions together with prior permitted releases; remove unnecessary identifiers, timestamps, rare combinations and unique traces; generalize or replace with synthetic examples; repeat review of combined material; withhold anything that cannot be safely abstracted. Never infer that a simple group-size test guarantees anonymity.
+- Applications: research summaries, operational reports, teaching examples, aggregate analytics.
+- Counterexamples and limits: aggregation may lose reproducibility; unknown outside knowledge can defeat release-time review. Independent unlinked samples need not compose in the same way. Keep originals only within authorized local storage; don't disclose linkable private source pointers.
+- Test: four synthetic rows with two binary attributes; each attribute alone creates groups of size 2, the joint attributes distinguish a row (size 1) under an assumed linkage. Verified artificial group counts, not real reidentification or a privacy guarantee. Canonical delta: ALG-0070 and EEA.
+
+### H11 — Revision-consistent proof of completion
+- Observation: multiple linked artifacts may be written or read at different revisions, including while another process changes the repository. Independent successful readbacks need not establish one jointly valid state.
+- Mechanism and principle: validity is a property of a consistent state, not the sum of passing observations from incompatible states.
+- Algorithm: enumerate required artifacts and joint invariants; pin an immutable revision per repository; retrieve all dependencies at that revision; evaluate payloads, links and manifest together; if head changed and latest-state verification is required, rerun within budget; for multiple repositories record revision vector and compatibility, not global atomicity; checkpoint exact gaps.
+- Applications: release management, databases, financial reconciliation, backups, scientific reproducibility.
+- Counterexamples and limits: a fixed snapshot can be internally valid but stale; independent items may not require a joint invariant; pinning does not prove execution.
+- Test: synthetic r0 passes payload but fails index, r1 fails payload but passes index. Mixed read passes though zero revisions satisfy both; pinned check rejects. Verified logical fixture, not a production race benchmark. Canonical delta: ALG-0070 and EEA.
+
+### H12 — Two-axis semantic delta in repeated audits
+- Observation: a repeated extraction request may preserve the underlying evidence while adding or changing a publication constraint. New requirements are not new observations.
+- Mechanism and principle: distinguish knowledge-state evolution from task-contract evolution; re-evaluate the relevant scope without manufacturing evidence or needless versions.
+- Algorithm: freeze source revision and contract; compare evidence delta and requirement delta independently; route neither -> verified no-change, requirement only -> scoped constraint recheck, evidence only -> extract delta, both -> extract and recheck; verify protected invariants and update only necessary canonical records; do not make a new study merely for a repeated request.
+- Applications: change management, compliance reviews, research revisions, software maintenance and personal planning.
+- Counterexamples and limits: a privacy change may require broad review even with unchanged evidence; a changed source can be only a derivative retelling rather than independent evidence; ambiguous equivalence requires explicit uncertainty.
+- Test: four artificial boolean cases covering the routing matrix; all four match expected classification in the logic fixture. This tests the explicit classifier, not automatic understanding of real natural-language requirements. Canonical delta: ALG-0075 and EEA.
+
+### Composition and ten-question synthesis
+The strongest candidate is joint-invariant analysis: test value, safety and correctness of combinations rather than assuming properties compose. H9 improves information acquisition, H10 constrains disclosure, H11 constrains evidence verification, H12 decides when to rerun them. H1–H8 remain earlier mechanisms, not new independent observations. A composite controller chooses useful evidence bundles, retains private originals where authorized, releases only safe abstractions, verifies consistent revisions, and repeats only on evidence or contract change. Compare against singleton selection, per-file screening, mixed-head verification and unconditional re-audit with independently defined expected results. Negative cases are substantive information, not excuses to increase the catalog. Transfer: learning and diagnosis (joint evidence), teamwork and research (contract changes), security and reporting (cumulative disclosure), software release and decision audits (consistent state). Abstraction levels: individual fact -> interaction -> set -> state -> state transition -> invariant -> meta-controller. A life heuristic: avoid treating individually correct partial observations as proof that an entire plan is correct; ask which combination matters. Counterexample: costly combinatorial analysis on a simple independent problem can waste time. No world-novelty claim; concepts overlap established value-of-information, disclosure composition and consistent-snapshot ideas. External prior-art verification remains pending.
