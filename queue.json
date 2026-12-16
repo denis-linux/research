@@ -248,6 +248,26 @@
       "budget": "bounded pilot; not executed",
       "owner": "next authorized runner",
       "study": "recursive-improvement-dialogue-mining"
+    },
+    {
+      "id": "AEL-T7",
+      "priority": 7,
+      "action": "Compare bounded complementary query bundles against singleton-greedy selection on independent synthetic and model tasks.",
+      "dependencies": [
+        "T1"
+      ],
+      "acceptance": "Report total loss, acquisition and evaluation cost, mandatory-check compliance and uncertainty; retain baseline if no gain.",
+      "budget": "bounded matched-budget pilot",
+      "owner": "next authorized runner"
+    },
+    {
+      "id": "AEL-T8",
+      "priority": 8,
+      "action": "Test cumulative disclosure, revision-consistent publication and evidence/contract delta routing on independent synthetic fixtures.",
+      "dependencies": [],
+      "acceptance": "Detect seeded linkage and inconsistent-state errors; distinguish changed requirements from independent evidence; no claim of real anonymization from synthetic tests.",
+      "budget": "bounded synthetic pilot",
+      "owner": "next authorized runner"
     }
   ],
   "additional_studies": {
