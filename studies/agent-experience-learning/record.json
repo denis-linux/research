@@ -19,7 +19,9 @@
     "ALG-0077",
     "SDLF",
     "OEL",
-    "EDAE"
+    "EDAE",
+    "ALG-0034",
+    "SDL"
   ],
   "objective": "Preserve growing role-specific experience outside finite context, let learner propose how to receive data, and deliver verified persistent research artifacts with minimal human effort.",
   "success_criteria": [
@@ -488,5 +490,8 @@
     "budget": "bounded per next action",
     "scope": "current visible conversation only"
   },
-  "verification_status": "Historical public files read back; current publication to be verified after writing."
+  "verification_status": "Historical public files read back; current publication to be verified after writing.",
+  "supplementary_retrospectives": [
+    "studies/agent-experience-learning/dialogue-feedback-retrospective.md"
+  ]
 }
