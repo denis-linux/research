@@ -48,3 +48,6 @@ Reported SciMON inventory: 63 files, 986M data, 670M results. Raw report unavail
 [Decision mechanisms](decision-mechanisms.md) · [machine-readable supplement](decision-mechanisms.json). Five bounded cases and proposed tests.
 
 [Recursive audit delta: semantic debt, research frontier and privacy-preserving abstraction](recursive-audit-delta.md). Conditional refinements; no independent new experiment.
+
+## Decoder–generator meta-discovery retrospective
+[Ten anonymized candidate mechanisms, limitations and tests](decoder-generator-meta-retrospective.md). Extends existing study without duplicate study ID; decoder grounding refinement, no empirical result.
