@@ -387,6 +387,19 @@
         "grounding",
         "goal-continuation"
       ]
+    },
+    {
+      "id": "research-tool-trajectory-learning",
+      "path": "studies/research-tool-trajectory-learning/README.md",
+      "record": "studies/research-tool-trajectory-learning/record.json",
+      "journey": "studies/research-tool-trajectory-learning/journey.md",
+      "status": "qualitative_observations_and_unvalidated_design",
+      "tags": [
+        "research-to-tool",
+        "trajectory-learning",
+        "simulation",
+        "sample-efficiency"
+      ]
     }
   ]
 }
