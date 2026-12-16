@@ -116,3 +116,12 @@ For compressed or partial histories, maintain an explicit source manifest distin
 ## Сохранение промежуточных результатов
 
 Для длинного прогона сохраняйте в устойчивом хранилище обезличенную строку с идентификатором вопроса, эталоном, рангом, единицей измерения и версией. Перед публикацией сверьте число уникальных строк с планом. При пропуске сохраните наблюдаемый префикс и границы результата. Код выхода подтверждает завершение процесса; точные метрики требуют самих строк. Повторный запуск получает новый идентификатор. Проверено на двух случаях: полный журнал маршрутизации позволяет пересчитать 25/26, а 11 доступных рангов поиска дают диапазон 10–11/12. Независимая проверка долговечности хранения ещё требуется. [Исследование](studies/local-tool-routing-and-passage-retrieval/README.md).
+
+
+## Audit refinement — evidence stages and recoverability
+
+Candidate protocol refinement (not empirically validated): maintain a source coverage ledger; explicitly distinguish reported result, write acknowledgement, target-branch content readback, independent execution and clean-state restoration. For public derived records do not copy private raw transcripts or private repository identifiers. Check manifest and recoverability rather than merely presence of a report. A repeated audit with unchanged semantic content should produce verified no-change, not duplicate studies. Evaluate against injected missing payload, inaccessible source and stale checkpoint cases. [Evidence and next experiments](https://github.com/denis-linux/research/blob/main/studies/instruction-first-neuroprocessors-and-recovery/record.json).
+
+## Studies
+
+- [Instruction-first neuroprocessors and recovery](studies/instruction-first-neuroprocessors-and-recovery/README.md) — procedural memory, dual-representation repair, backup limitations and verification; partial evidence.
