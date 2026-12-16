@@ -36,6 +36,18 @@
         "frontier",
         "roles"
       ]
+    },
+    {
+      "id": "universe-research-evidence-and-workflow",
+      "path": "studies/universe-research-evidence-and-workflow/README.md",
+      "record": "studies/universe-research-evidence-and-workflow/record.json",
+      "status": "partial_evidence_design_only",
+      "tags": [
+        "literature-based-discovery",
+        "research-continuation",
+        "evidence-quality",
+        "workflow-automation"
+      ]
     }
   ]
 }
