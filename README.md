@@ -145,3 +145,6 @@ Before synthesis assign chronological episode IDs, record actual coverage and mi
 
 ## Evidence integrity checkpoint (2026-12-17)
 Before claiming source verification, reopen primary artifacts when available and record coverage and fingerprints. Reconcile raw precision with summaries; label workload equivalence and comparison denominators. Publish allowlisted evidence and link prior canonical reports rather than duplicate them. Verify persistence, actual execution, correctness and rendering as separate states. Test safeguards on the original failure and independent fixtures; do not promote untested safeguards. Example: [ASM runtime retrospective](studies/agi-asm-runtime/README.md).
+
+## Multi-study continuation safeguard (candidate)
+Reconcile index against actual study directories; preserve pending tasks and checkpoints by stable study ID instead of replacing the global queue with the latest study. Test missing and duplicate entries and stale state; do not mark unrelated studies complete. [Cross-domain retrospective](studies/cross-domain-discovery-and-evidence/README.md).
