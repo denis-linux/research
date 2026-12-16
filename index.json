@@ -48,6 +48,17 @@
         "evidence-quality",
         "workflow-automation"
       ]
+    },
+    {
+      "id": "algorithm-library-evolution",
+      "path": "studies/algorithm-library-evolution/README.md",
+      "record": "studies/algorithm-library-evolution/record.json",
+      "status": "partial_evidence_design_only",
+      "tags": [
+        "algorithm-mining",
+        "transfer",
+        "assimilation"
+      ]
     }
   ]
 }
