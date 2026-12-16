@@ -38,6 +38,62 @@
       "acceptance": "Detect all seeded errors, no duplicate write on unchanged replay; report human actions and false positives.",
       "budget": "one bounded session",
       "owner": "next agent"
+    },
+    {
+      "id": "UR-T1",
+      "priority": 1,
+      "action": "Audit every bibliography entry in S1 against DOI/PMID and original title, abstract/full text, retraction status and evidence class; record exact spans and invalid links.",
+      "dependencies": [],
+      "acceptance": "Every included claim has matching primary evidence or explicit unresolved status; no fabricated citation.",
+      "budget": "one bounded literature pass",
+      "study": "universe-research-evidence-and-workflow",
+      "owner": "next authorized agent"
+    },
+    {
+      "id": "UR-T2",
+      "priority": 2,
+      "action": "Compare RCCR and ordinary gap search on a frozen set of 30 public papers; independently label documented constraints, later solutions and feasibility.",
+      "dependencies": [
+        "UR-T1"
+      ],
+      "acceptance": "Report precision, coverage, cost and uncertainty; no novelty claim without current prior art and experimental result.",
+      "budget": "pilot, not executed",
+      "study": "universe-research-evidence-and-workflow",
+      "owner": "next authorized agent"
+    },
+    {
+      "id": "UR-T3",
+      "priority": 3,
+      "action": "Run a small reproducible LBD benchmark using a pinned public implementation and time-split corpus; compare lexical baseline and graph method.",
+      "dependencies": [
+        "UR-T1"
+      ],
+      "acceptance": "Record source license, environment, held-out metrics, failed runs, cost and reproducibility.",
+      "budget": "one pilot session",
+      "study": "universe-research-evidence-and-workflow",
+      "owner": "next authorized agent"
+    },
+    {
+      "id": "UR-T4",
+      "priority": 4,
+      "action": "Test research publication gate on synthetic stale-date, incomplete citation, wrong-content, concurrent-write and no-change fixtures; compare existence-only baseline.",
+      "dependencies": [],
+      "acceptance": "Detect seeded defects without publishing private text or duplicate writes; report false positives and manual interactions.",
+      "budget": "one bounded session",
+      "study": "universe-research-evidence-and-workflow",
+      "owner": "next authorized agent"
+    },
+    {
+      "id": "UR-T5",
+      "priority": 5,
+      "action": "Prototype evidence-based decision support using synthetic ordinary decisions, fixed user-defined goals and prospective probabilistic forecasts; compare Brier score against base-rate model.",
+      "dependencies": [
+        "UR-T1"
+      ],
+      "acceptance": "No hidden-message inference; compare calibrated predictions, safety and human effort on untouched cases.",
+      "budget": "design then bounded pilot",
+      "study": "universe-research-evidence-and-workflow",
+      "owner": "next authorized agent"
     }
   ],
   "additional_studies": {
