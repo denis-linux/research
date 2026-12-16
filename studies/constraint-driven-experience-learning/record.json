@@ -34,7 +34,7 @@
       "url": "https://github.com/denis-linux/methodology/blob/main/constraint-driven-experience-learning.md",
       "provenance": "CDEL v0.2 read in current audit, includes EFAC same-concept alias and factorial design",
       "access": "public",
-      "version": null,
+      "version": "Git blob a68befa36e9bf735c69b60032525afa0f400028d",
       "license": "public GitHub reference; license not independently checked"
     },
     {
@@ -353,8 +353,16 @@
     "source_coverage": "public references and sanitized conversation, historical raw source partially unavailable"
   },
   "verification_status": {
-    "research_write": "pending",
-    "independent_execution": "not_run"
+    "research_write": "verified_by_exact_file_readback_after_initial_commit",
+    "initial_publication_commit": "9331bcfeadc5cd85a03078c4d07b3e7d4c48c586",
+    "readback_paths": [
+      "studies/constraint-driven-experience-learning/README.md",
+      "studies/constraint-driven-experience-learning/record.json",
+      "studies/constraint-driven-experience-learning/journey.md"
+    ],
+    "independent_execution": "not_run",
+    "primary_evidence_validation": "partial",
+    "external_historical_sources": "partly summarized and not all independently inspected"
   },
   "journey": [
     {
