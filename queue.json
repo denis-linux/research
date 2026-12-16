@@ -170,6 +170,26 @@
       "budget": "one bounded pilot",
       "study": "agi-functional-context-switching",
       "owner": "next authorized agent"
+    },
+    {
+      "id": "DCM-T1",
+      "study": "distributed-context-and-minimal-state-change",
+      "priority": 1,
+      "action": "Compare dependency-driven distributed retrieval against RAG and ablations on frozen synthetic multi-shard corpus.",
+      "dependencies": [],
+      "acceptance": "Measure accuracy, evidence recall, false negatives, total tokens, latency and peak memory.",
+      "budget": "bounded pilot",
+      "owner": "next authorized runner"
+    },
+    {
+      "id": "DCM-T2",
+      "study": "distributed-context-and-minimal-state-change",
+      "priority": 2,
+      "action": "Replay minimal state delta gate on rename, migration and archive reuse fixtures.",
+      "dependencies": [],
+      "acceptance": "No lost required changes or invariant violations; measure excess operations.",
+      "budget": "bounded pilot",
+      "owner": "next authorized runner"
     }
   ],
   "additional_studies": {
