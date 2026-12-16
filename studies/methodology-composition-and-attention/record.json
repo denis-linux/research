@@ -1,0 +1,56 @@
+{
+  "id": "methodology-composition-and-attention",
+  "title": "Methodology composition, transition operators and attention",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "qualitative_observations_and_unvalidated_design",
+  "tags": [
+    "hidden-algorithms",
+    "transition-operators",
+    "attention",
+    "methodology-composition",
+    "index-coverage"
+  ],
+  "related_ids": [
+    "ALG-0075",
+    "ALG-0070",
+    "ALG-0034",
+    "EPE",
+    "GDA"
+  ],
+  "objective": "Extract non-obvious transferable mechanisms from the available dialogue without duplicating existing algorithms",
+  "sources": [
+    {
+      "provenance": "sanitized available dialogue and compressed earlier context; no verbatim transcript",
+      "access": "partial"
+    },
+    {
+      "url": "https://github.com/denis-linux/methodology/commit/f918e25bacd5fa3c1ce3f3a6472e786a147b7a0c",
+      "provenance": "observed tool result, direct-link audit"
+    },
+    {
+      "url": "https://github.com/denis-linux/algorithm-factory/blob/main/index.json",
+      "provenance": "78 indexed records inspected by name; selected full records read"
+    }
+  ],
+  "results": {
+    "candidates": 12,
+    "observed_index_audit": {
+      "documents": 224,
+      "missing_direct_links_before": 88,
+      "missing_after": 0,
+      "description_quality": "not independently validated"
+    },
+    "empirical_tests": 0
+  },
+  "deliverables": [
+    "studies/methodology-composition-and-attention/README.md",
+    "studies/methodology-composition-and-attention/record.json"
+  ],
+  "next_action": "T1 compare endpoint-only versus transition-edge extraction on held-out traces",
+  "limitations": [
+    "No exhaustive external literature review",
+    "No independent causal or performance validation",
+    "No full audit of all algorithm bodies"
+  ]
+}
