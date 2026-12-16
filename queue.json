@@ -138,6 +138,48 @@
           "owner": "next agent"
         }
       ]
+    },
+    "algorithm-library-evolution": {
+      "tasks": [
+        {
+          "id": "T1",
+          "priority": 1,
+          "action": "Run deterministic synthetic publication/index concurrency fixtures: stale SHA, occupied ID, orphan study, unchanged replay; compare existence-only baseline with reconciliation.",
+          "dependencies": [],
+          "acceptance": "All injected inconsistencies detected, no lost entries or duplicate writes; report exact fixture outputs.",
+          "budget": "one bounded session",
+          "study": "algorithm-library-evolution"
+        },
+        {
+          "id": "T2",
+          "priority": 2,
+          "action": "Build known-mechanism before/after pairs and ambiguous/noise controls; compare direct inference with competing-hypothesis replay.",
+          "dependencies": [],
+          "acceptance": "Report mechanism accuracy, abstention, false positives and cost on held-out pairs.",
+          "budget": "20 pairs, fixed seed, proposal",
+          "study": "algorithm-library-evolution"
+        },
+        {
+          "id": "T3",
+          "priority": 3,
+          "action": "Compare raw algorithm context, compact skill cards and cards plus practice on held-out tasks using fixed model and token budget.",
+          "dependencies": [],
+          "acceptance": "Report correctness, transfer, refusals, tokens and latency; no claim of weight learning.",
+          "budget": "20 tasks, 3 seeds, proposal",
+          "study": "algorithm-library-evolution"
+        },
+        {
+          "id": "T4",
+          "priority": 4,
+          "action": "Mine 30 distinct licensed mechanisms from NIST DADS, ACM CALGO and TheAlgorithms; test 20 compatible donor-target pairs against no-transfer and random-transfer controls.",
+          "dependencies": [
+            "T2"
+          ],
+          "acceptance": "Report provenance, matched budgets, positive and negative outcomes, prior art and uncertainty.",
+          "budget": "bounded pilot",
+          "study": "algorithm-library-evolution"
+        }
+      ]
     }
   }
 }
