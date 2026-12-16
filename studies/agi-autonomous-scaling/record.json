@@ -1,0 +1,435 @@
+{
+  "id": "agi-autonomous-scaling",
+  "title": "Autonomous local-first agent scaling and adaptive architecture",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "partial_evidence",
+  "tags": [
+    "distributed-agents",
+    "simulation",
+    "research-method"
+  ],
+  "related_ids": [
+    "AU/1",
+    "DUNA/1",
+    "MDI/1",
+    "RAO",
+    "AAC",
+    "ALG-0077"
+  ],
+  "objective": "Scale independent local intelligence horizontally while bounding coordination overhead.",
+  "success_criteria": [
+    "Maximum stable units at fixed workload, resources, quality and latency SLA",
+    "Successful root tasks per second, scaling efficiency, bounded per-controller load"
+  ],
+  "initial_state": "Earlier context replacement and external experience learning specifications; no verified distributed runtime.",
+  "constraints": [
+    "Private local database per unit; local answering LLM; optional peer communication; no mandatory shared knowledge database",
+    "Preserve delegation authorization; multiple units per host only with isolated state and resource reservations"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/denis-linux/AGI/blob/main/AUTONOMOUS-UNIT.md",
+      "version": "a7bb54b69f4f28db5fe1c406775d0e5435ae840d",
+      "provenance": "prior dialogue commit readback reported",
+      "access": "repository reference; not freshly inspected"
+    },
+    {
+      "url": "https://github.com/denis-linux/AGI/blob/e5a5699da72e2f585477f0d7b6a6f1bd2f3338c4/simulation/agi_stress.py",
+      "provenance": "prior dialogue",
+      "access": "reference; raw report unavailable in this execution"
+    },
+    {
+      "url": "https://github.com/denis-linux/AGI/blob/3bcb2244ba6ca9aecce7ebbdce7d0dcc51b589f4/simulation/agi_aac.html",
+      "provenance": "prior dialogue",
+      "access": "reference"
+    }
+  ],
+  "actions": [
+    {
+      "order": 1,
+      "step": "Review context/memory architecture; propose structural experience transfer; reject broad novelty claim pending prior art.",
+      "tool": "dialogue and repository tools",
+      "evidence": "available conversation summary; original tool traces partly unavailable"
+    },
+    {
+      "order": 2,
+      "step": "Define mobile-first units and departmental routing; correct shared-memory assumption; publish AU/1.",
+      "tool": "dialogue and repository tools",
+      "evidence": "available conversation summary; original tool traces partly unavailable"
+    },
+    {
+      "order": 3,
+      "step": "Build HTML visual models, analytic Python stress sweep and adaptive controller prototype; distinguish simulation from deployment.",
+      "tool": "dialogue and repository tools",
+      "evidence": "available conversation summary; original tool traces partly unavailable"
+    },
+    {
+      "order": 4,
+      "step": "Analyze saturation; propose P2P/locality, bounded fanout and RAO; search related literature; frontier remains unverified.",
+      "tool": "dialogue and repository tools",
+      "evidence": "available conversation summary; original tool traces partly unavailable"
+    },
+    {
+      "order": 5,
+      "step": "Audit interaction overhead with ALG-0077; use direct repository writes.",
+      "tool": "dialogue and repository tools",
+      "evidence": "available conversation summary; original tool traces partly unavailable"
+    }
+  ],
+  "environment": {
+    "hardware": null,
+    "software": "Python standard library analytic sweep; HTML/JS visualization",
+    "seed": null,
+    "configuration": {
+      "max_units": 1000000,
+      "growth": 1.25,
+      "router_messages_sec": 100,
+      "network_mbps": 1,
+      "message_bytes": 1024,
+      "external_per_unit_min": 6,
+      "llm_seconds": 1,
+      "rag_seconds": 0.05,
+      "target_utilization": 0.75
+    }
+  },
+  "observations": [
+    "Analytic sweep reportedly executed; raw report not retrieved here.",
+    "HTML browser behavior not tested.",
+    "Shared-memory diagram contradicted intended unit ownership.",
+    "Controller trial reused same deterministic model; not independent validation."
+  ],
+  "results": [
+    {
+      "type": "reported analytic outputs",
+      "rates_per_min": [
+        1,
+        6,
+        30,
+        60,
+        300
+      ],
+      "first_sampled_saturation_units": [
+        3390,
+        568,
+        118,
+        2,
+        2
+      ],
+      "final_router_counts": [
+        400,
+        2395,
+        11971,
+        26667,
+        119706
+      ],
+      "limitations": "summary transcription, not raw data; last two locally unstable"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "relay payload messages/s",
+      "formula": "2*N*r/60",
+      "unit": "messages/s",
+      "baseline": 200000,
+      "sample_size": null,
+      "uncertainty": "conditional arithmetic only",
+      "raw_data_reference": null
+    },
+    {
+      "name": "relay after locality and P2P",
+      "formula": "2*N*r*(1-l)*(1-d)/60",
+      "value": 5000,
+      "assumptions": {
+        "N": 1000000,
+        "r": 6,
+        "l": 0.5,
+        "d": 0.95
+      },
+      "unit": "messages/s",
+      "uncertainty": "excludes discovery, retries and relay fallback"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "At r=1,6,30, theoretical single-router saturation N=3000,500,100 respectively.",
+      "status": "validated",
+      "evidence": "algebra under stated model only",
+      "limitations": "not physical benchmark"
+    },
+    {
+      "statement": "At r=60 and 300, modeled local LLM utilization is 110% and 510%; adding routers cannot resolve it.",
+      "status": "validated",
+      "evidence": "(6+r)/60*1 second",
+      "limitations": "ignores resume and generation variability"
+    },
+    {
+      "statement": "Recursive clusters exposing a unit-like interface can bound coordination per controller.",
+      "status": "hypothesis",
+      "evidence": "architecture proposal",
+      "limitations": "global coordination, skew, discovery, failure and quality untested"
+    }
+  ],
+  "breakthroughs": [
+    "Move ownership boundary from shared memory service to autonomous unit; removes mandatory remote lookup path, not all network cost.",
+    "Separate useful root-task throughput from message throughput; more messages may mean less useful work.",
+    "Treat an architecture correction as a regression invariant across diagrams, simulator and specs.",
+    "Separate visual observability from machine-readable experimental model; use same underlying state."
+  ],
+  "heuristics": [
+    "Local-first before remote delegation; eliminate work before buying capacity; geometric sweep then binary refinement only if monotone.",
+    "Analogies to employees and network routing generate candidates, not evidence.",
+    "Follow limitation chains across papers rather than treating latest publication or largest experiment as field limit."
+  ],
+  "extracted_algorithms": [
+    {
+      "name": "RAO",
+      "inputs": [
+        "workload",
+        "budget",
+        "quality",
+        "architecture"
+      ],
+      "preconditions": [
+        "comparable baseline"
+      ],
+      "steps": [
+        "increase load",
+        "locate saturation",
+        "perturb suspected cause",
+        "compare alternatives under equal resources",
+        "accept or rollback",
+        "checkpoint"
+      ],
+      "outputs": [
+        "candidate",
+        "evidence",
+        "next bottleneck"
+      ],
+      "failure_modes": [
+        "proxy optimization",
+        "unrealistic simulator"
+      ]
+    },
+    {
+      "name": "AU local-first",
+      "inputs": [
+        "task",
+        "private memory"
+      ],
+      "preconditions": [
+        "authorized capability"
+      ],
+      "steps": [
+        "retrieve locally",
+        "execute",
+        "if capability gap route bounded peer question",
+        "verify response",
+        "store private verified experience"
+      ],
+      "outputs": [
+        "answer"
+      ],
+      "failure_modes": [
+        "cycles",
+        "stale experience",
+        "hot specialist"
+      ]
+    },
+    {
+      "name": "Evidence boundary audit",
+      "inputs": [
+        "claim",
+        "artifact manifest"
+      ],
+      "preconditions": [
+        "authorized sources"
+      ],
+      "steps": [
+        "classify source as raw, summary or derived",
+        "recompute checkable claims",
+        "record missing evidence",
+        "prevent promotion across evidence classes"
+      ],
+      "outputs": [
+        "claim ledger"
+      ],
+      "failure_modes": [
+        "summary treated as raw data"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "Central memory in simulator",
+      "reproduction": "compare diagram to AU/1",
+      "expected": "one private DB per unit",
+      "actual": "shared service",
+      "cause": "ownership invariant omitted",
+      "cause_confidence": "high from correction",
+      "attempted_fixes": [
+        "AU/1 canonical spec and dependent notes"
+      ],
+      "verified_fix": "prior readback of eight specs reported; runtime not verified",
+      "prevention": "schema ownership invariant",
+      "regression_test": "two colocated units cannot share mutable DB identity"
+    },
+    {
+      "symptom": "Scaling estimate mistaken for capacity benchmark",
+      "reproduction": "analytic sweep",
+      "expected": "measured throughput",
+      "actual": "formula",
+      "cause": "no event execution or calibration",
+      "cause_confidence": "high",
+      "attempted_fixes": [
+        "explicit evidence labels"
+      ],
+      "verified_fix": null,
+      "prevention": "separate analytic, simulation and hardware evidence",
+      "regression_test": "reject measured label without raw timing samples"
+    },
+    {
+      "symptom": "Adaptive controller accepts own prediction",
+      "reproduction": "same-model trial",
+      "expected": "independent evaluation",
+      "actual": "deterministic recalculation",
+      "cause": "circular evaluator",
+      "cause_confidence": "high",
+      "attempted_fixes": [],
+      "verified_fix": null,
+      "prevention": "held-out discrete-event and real workload tests",
+      "regression_test": "candidate that exploits proxy must fail independent root-task test"
+    },
+    {
+      "symptom": "Manual log transfer and repeated continuation",
+      "reproduction": "local runner workflow",
+      "expected": "direct artifact handoff",
+      "actual": "manual run/upload",
+      "cause": "no authorized persistent runner established",
+      "cause_confidence": "medium",
+      "attempted_fixes": [
+        "one command and automatic report path"
+      ],
+      "verified_fix": "wrapper publication reported; automation efficacy unmeasured",
+      "prevention": "authorized CI/artifact channel",
+      "regression_test": "complete run without intermediate human relay"
+    },
+    {
+      "symptom": "Bulk algorithm retrieval exceeded tool-call limit",
+      "cause": "unbounded batch",
+      "cause_confidence": "high",
+      "prevention": "index-first bounded batches with coverage ledger",
+      "regression_test": "resume after simulated quota failure"
+    }
+  ],
+  "alternatives": [
+    "central relay",
+    "hierarchy",
+    "direct P2P",
+    "cached discovery",
+    "work stealing",
+    "async scheduling",
+    "backpressure",
+    "deduplication"
+  ],
+  "decisions": [
+    "Preserve private memory and local inference",
+    "Use typed transport but LLM-generated peer answers",
+    "Do not claim unlimited scaling or scientific novelty"
+  ],
+  "tradeoffs": [
+    "P2P lowers central relay traffic but not total physical network traffic",
+    "Local execution trades communication for compute",
+    "Replication improves availability but costs resources",
+    "Context switching frees inference slot but incurs KV restoration cost"
+  ],
+  "counterexamples": [
+    "One hot specialist defeats uniform load assumption",
+    "A→B→C→A deadlock",
+    "Fixed local compute saturation cannot be solved by adding routers",
+    "Nonmonotone scaling invalidates binary search"
+  ],
+  "transfer_candidates": [
+    {
+      "domain": "microservices and edge IoT",
+      "mechanism": "ownership invariants, locality and routing",
+      "test": "compare centralized vs local-first at same SLA"
+    },
+    {
+      "domain": "research pipelines",
+      "mechanism": "claim/evidence ledger and resumable coverage",
+      "test": "replay truncated corpus with known missing items"
+    },
+    {
+      "domain": "OS scheduling",
+      "mechanism": "release slot while waiting, priority aging",
+      "test": "measure fairness and context restoration overhead"
+    }
+  ],
+  "approximation_candidates": [
+    {
+      "variables": [
+        "N",
+        "r",
+        "bytes",
+        "local fraction",
+        "direct fraction"
+      ],
+      "domain": "uniform steady-state payload estimates",
+      "assumptions": "one response per request; no recursion",
+      "validation": "compare to event simulator and packet counters",
+      "uncertainty": "unquantified; no extrapolation to physical million-node capacity"
+    }
+  ],
+  "improvement_candidates": [
+    "Shared model schema for Python and HTML",
+    "Root-task DAG discrete-event simulator with bounded fanout, queues and failures",
+    "Independent evaluator and calibrated service distributions",
+    "Literature evidence ledger with primary-source verification"
+  ],
+  "human_interventions": [
+    "Repeated architecture corrections",
+    "Manual local execution and log upload",
+    "Repeated requests to publish or continue"
+  ],
+  "automation_candidates": [
+    "Direct GitHub connector",
+    "Revision-aware source cache",
+    "Authorized CI runner and artifact retrieval",
+    "Checkpointed dependency queue"
+  ],
+  "open_questions": [
+    "Actual scaling frontier and novelty not established; verify AgentNet, PANDA, DecArena and Proxifield primary sources before citing claims.",
+    "No raw report bytes or complete original transcript available in this execution; no fabricated reconstruction.",
+    "No measured mobile runtime, browser validation or independent adaptive-controller benchmark."
+  ],
+  "next_actions": [
+    {
+      "priority": 1,
+      "action": "Retrieve pinned simulator code and authorized raw report; sanitize and hash; reconcile analytic outputs.",
+      "acceptance": "raw or explicitly missing evidence manifest"
+    },
+    {
+      "priority": 2,
+      "action": "Implement bounded discrete-event baseline and independent tests for root tasks, skew, fanout, queues, failure and ownership.",
+      "acceptance": "known-ground-truth fixtures and paired comparison"
+    },
+    {
+      "priority": 3,
+      "action": "Verify primary literature and citation chains; compare hierarchical routing against existing DHT, gossip and MAS mechanisms.",
+      "acceptance": "source spans, tested scale, limitations and unresolved gap"
+    },
+    {
+      "priority": 4,
+      "action": "Calibrate on authorized hardware and compare equal-resource architectures.",
+      "acceptance": "raw timing distributions, quality and SLA"
+    }
+  ],
+  "checkpoint": {
+    "stage": "retrospective captured from available summary and current turns",
+    "next": "retrieve primary artifacts",
+    "budget": "finite per iteration; runner not established",
+    "owner": "next authorized research agent"
+  },
+  "verification_status": "record publication to be checked by readback; scientific claims limited to algebra and reported history"
+}
