@@ -46,3 +46,5 @@ Reported SciMON inventory: 63 files, 986M data, 670M results. Raw report unavail
 [Ten hidden mechanisms, transfer examples, counterexamples and tests](hidden-mechanisms.md). Candidate reconstructions, not validated discoveries.
 
 [Decision mechanisms](decision-mechanisms.md) · [machine-readable supplement](decision-mechanisms.json). Five bounded cases and proposed tests.
+
+[Recursive audit delta: semantic debt, research frontier and privacy-preserving abstraction](recursive-audit-delta.md). Conditional refinements; no independent new experiment.
