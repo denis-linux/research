@@ -314,6 +314,18 @@
         "studies/recursive-improvement-dialogue-mining/hidden-mechanisms.md",
         "studies/recursive-improvement-dialogue-mining/journey.md"
       ]
+    },
+    {
+      "id": "declarative-goals-and-adaptive-opportunity",
+      "path": "studies/declarative-goals-and-adaptive-opportunity/README.md",
+      "record": "studies/declarative-goals-and-adaptive-opportunity/record.json",
+      "status": "hypotheses_unvalidated",
+      "tags": [
+        "goal",
+        "adaptive-planning",
+        "opportunity",
+        "incubation"
+      ]
     }
   ]
 }
