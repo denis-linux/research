@@ -1,0 +1,320 @@
+{
+  "id": "recursive-improvement-dialogue-mining",
+  "title": "Hidden mechanisms of recursive improvement dialogue",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "partial_evidence_design_only",
+  "tags": [
+    "hidden-mechanisms",
+    "recursive-improvement",
+    "constraint-reactivation",
+    "decision-compression",
+    "evaluation"
+  ],
+  "related_ids": [
+    "algorithm-library-evolution",
+    "methodology-recommendation-refinement",
+    "universe-research-evidence-and-workflow",
+    "agi-methodology-evolution-2026-12-17"
+  ],
+  "objective": "Extract non-obvious transferable mechanisms from accessible current dialogue, deduplicate against canonical libraries and preserve actionable experiments.",
+  "success_criteria": [
+    "episode coverage within accessible scope",
+    "12 grounded candidates with counterexamples and tests",
+    "canonical deltas without duplicate IDs",
+    "target branch readback"
+  ],
+  "initial_state": "Early dialogue summarized; later requests and Git receipts visible; no original performance data.",
+  "constraints": [
+    "No private raw transcript or personal data",
+    "No fabricated evidence or scientific novelty claims",
+    "Bounded search; no full corpus semantic proof of uniqueness"
+  ],
+  "sources": [
+    {
+      "url": "journey.md",
+      "version": null,
+      "provenance": "Sanitized source trace with historical blob identifiers",
+      "access": "accessible dialogue and GitHub",
+      "license": null
+    },
+    {
+      "url": "https://github.com/denis-linux/methodology",
+      "version": "031ae104c6a4683b090e4416f5e156a19e5fd85c",
+      "provenance": "source inventory",
+      "access": "repository",
+      "license": null
+    },
+    {
+      "url": "https://github.com/denis-linux/algorithm-factory",
+      "version": "ef6d224e16b0ecf7173c47945136b870b26ac6ea",
+      "provenance": "78 indexed records at inspection",
+      "access": "repository",
+      "license": null
+    }
+  ],
+  "actions": [
+    {
+      "order": 1,
+      "action": "Reconstruct episodes",
+      "artifact": "journey.md"
+    },
+    {
+      "order": 2,
+      "action": "Screen inventories and relevant canonical records"
+    },
+    {
+      "order": 3,
+      "action": "Extract candidates and map canonical donors",
+      "artifact": "hidden-mechanisms.md"
+    }
+  ],
+  "environment": {
+    "hardware": null,
+    "software": "GitHub connector and accessible dialogue",
+    "seed": null
+  },
+  "observations": [
+    "Previous audit detected missing R&D detail and two missing README references; 11 files subsequently read back.",
+    "A/B/C preference explicitly expressed; no choice implemented in that episode.",
+    "RCCR and RASI designs saved, not experimentally tested."
+  ],
+  "results": [
+    "12 candidates and four compositions documented"
+  ],
+  "metrics": {
+    "candidate_count": 12,
+    "composition_count": 4,
+    "independent_experiments": 0,
+    "measured_performance": null
+  },
+  "claims": [
+    {
+      "statement": "Addressable blocked-task dependencies may reduce rediscovery costs",
+      "status": "hypothesis",
+      "evidence": [
+        "journey.md#J9"
+      ],
+      "limitations": "No empirical comparison"
+    },
+    {
+      "statement": "Choice compression may reduce coordination costs",
+      "status": "hypothesis",
+      "evidence": [
+        "journey.md"
+      ],
+      "limitations": "No human-time measurement"
+    },
+    {
+      "statement": "Evaluator investment may improve downstream decisions",
+      "status": "hypothesis",
+      "evidence": [
+        "journey.md"
+      ],
+      "limitations": "Depends on generator and evaluator failure mix"
+    },
+    {
+      "statement": "Prior Git audit found missing references and sections",
+      "status": "observed",
+      "evidence": [
+        "journey.md"
+      ],
+      "limitations": "Not a controlled experiment"
+    }
+  ],
+  "breakthroughs": [
+    "Capability-change-triggered backlog reactivation",
+    "Decision boundary as information interface",
+    "Compile discovered defects into reusable checks"
+  ],
+  "heuristics": [
+    "Prefer causal blocker over age of work",
+    "Evaluate total cost of automation",
+    "Change level only if common cause supported"
+  ],
+  "extracted_algorithms": [
+    {
+      "id": "H01",
+      "specification": "hidden-mechanisms.md",
+      "status": "candidate"
+    },
+    {
+      "id": "H02",
+      "specification": "hidden-mechanisms.md",
+      "status": "candidate"
+    },
+    {
+      "id": "H03",
+      "specification": "hidden-mechanisms.md",
+      "status": "candidate"
+    },
+    {
+      "id": "H04",
+      "specification": "hidden-mechanisms.md",
+      "status": "candidate"
+    },
+    {
+      "id": "H05",
+      "specification": "hidden-mechanisms.md",
+      "status": "candidate"
+    },
+    {
+      "id": "H06",
+      "specification": "hidden-mechanisms.md",
+      "status": "candidate"
+    },
+    {
+      "id": "H07",
+      "specification": "hidden-mechanisms.md",
+      "status": "candidate"
+    },
+    {
+      "id": "H08",
+      "specification": "hidden-mechanisms.md",
+      "status": "candidate"
+    },
+    {
+      "id": "H09",
+      "specification": "hidden-mechanisms.md",
+      "status": "candidate"
+    },
+    {
+      "id": "H10",
+      "specification": "hidden-mechanisms.md",
+      "status": "candidate"
+    },
+    {
+      "id": "H11",
+      "specification": "hidden-mechanisms.md",
+      "status": "candidate"
+    },
+    {
+      "id": "H12",
+      "specification": "hidden-mechanisms.md",
+      "status": "candidate"
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "Some historical details and README links missing after initial publication",
+      "cause": "Incomplete deliverable coverage; exact internal cause not established",
+      "verified_fix": "Later readback checked added sections and all ten document links",
+      "prevention": "Independent requested-manifest reconciliation",
+      "regression_test": "RIDM-T4"
+    },
+    {
+      "symptom": "Large tool-call batch exceeded limit in earlier screening",
+      "cause": "Batch tool-call ceiling",
+      "verified_fix": "Subsequent bounded batches returned results",
+      "prevention": "Bounded batches, checkpoint coverage"
+    },
+    {
+      "symptom": "Git 409 during current publication",
+      "cause": "Concurrent branch change",
+      "verified_fix": "Refetched inventory; retried missing files only",
+      "prevention": "Fresh SHA and semantic merge"
+    }
+  ],
+  "alternatives": [
+    "Reuse existing algorithm IDs rather than new parallel records",
+    "Use qualitative estimates only when justified; otherwise unknown"
+  ],
+  "decisions": [
+    "Preserve original methods",
+    "Add only operational refinements to canonical records"
+  ],
+  "tradeoffs": [
+    "Search breadth vs time",
+    "Automation setup vs repeat cost",
+    "Human decision compression vs missed alternatives"
+  ],
+  "counterexamples": [
+    "Rare tasks",
+    "Physical limits",
+    "Multiple unresolved blockers",
+    "Dominated choices and hidden fourth option"
+  ],
+  "transfer_candidates": [
+    "Education",
+    "Research",
+    "Software engineering",
+    "Household automation",
+    "Decision support"
+  ],
+  "approximation_candidates": [],
+  "improvement_candidates": [
+    "ALG-0037",
+    "ALG-0044",
+    "ALG-0017",
+    "RCCR",
+    "MCIM"
+  ],
+  "human_interventions": [
+    "Repeated requests for readback",
+    "A/B/C preference",
+    "Request to persist example"
+  ],
+  "automation_candidates": [
+    "Resource dependency index",
+    "Decision gating",
+    "Regression check generation"
+  ],
+  "open_questions": [
+    "Does addressable reactivation improve recall/cost?",
+    "When is evaluation investment optimal?",
+    "Does choice compression preserve decision quality?"
+  ],
+  "next_actions": [
+    {
+      "id": "RIDM-T1",
+      "priority": 1,
+      "action": "Build frozen blocked-task/resource-change fixture with multiple blockers, stale evidence and already solved cases; compare full rescan vs dependency-triggered reactivation.",
+      "dependencies": [],
+      "acceptance": "Recall, false activations, total checks, matched outcomes and counterexamples.",
+      "budget": "bounded pilot; not executed",
+      "owner": "next authorized runner",
+      "study": "recursive-improvement-dialogue-mining"
+    },
+    {
+      "id": "RIDM-T2",
+      "priority": 2,
+      "action": "Compare full report, fixed A/B/C and adaptive decision interface on frozen alternatives; include dominant, fourth-best and unknown-effect cases.",
+      "dependencies": [],
+      "acceptance": "Decision quality, avoidable interactions, human time, missed alternatives and mandatory approvals.",
+      "budget": "bounded pilot; not executed",
+      "owner": "next authorized runner",
+      "study": "recursive-improvement-dialogue-mining"
+    },
+    {
+      "id": "RIDM-T3",
+      "priority": 3,
+      "action": "Ablate search, generation and evaluator investment on independent improvement tasks at equal total budgets; freeze evaluator.",
+      "dependencies": [],
+      "acceptance": "Verified improvements per unit cost, false accept/reject, uncertainty; retain baseline on no gain.",
+      "budget": "bounded pilot; not executed",
+      "owner": "next authorized runner",
+      "study": "recursive-improvement-dialogue-mining"
+    },
+    {
+      "id": "RIDM-T4",
+      "priority": 4,
+      "action": "Replay missing-section, false-heading, wrong-version and missing-link cases against compiled publication checks and manual audit.",
+      "dependencies": [],
+      "acceptance": "Detection, false positives, total lifecycle audit cost and mandatory expert checks.",
+      "budget": "bounded pilot; not executed",
+      "owner": "next authorized runner",
+      "study": "recursive-improvement-dialogue-mining"
+    }
+  ],
+  "checkpoint": {
+    "phase": "design_and_evidence_capture",
+    "next": "RIDM-T1",
+    "pending": [
+      "RIDM-T1",
+      "RIDM-T2",
+      "RIDM-T3",
+      "RIDM-T4"
+    ]
+  },
+  "verification_status": "Design records; Git readback checked separately; no empirical validation"
+}
