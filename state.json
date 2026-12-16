@@ -5,12 +5,16 @@
   "completed": [
     "dialogue retrospective",
     "existing-library lookup",
-    "prior publication evidence"
+    "prior publication evidence",
+    "deep mechanism extraction",
+    "journey reconstruction"
   ],
   "pending": [
     "empirical model trials",
     "primary-source revalidation",
-    "independent process replay"
+    "independent process replay",
+    "T5 discriminating-query evaluation",
+    "T6 recursive audit replay"
   ],
   "budget": "bounded per next action",
   "scope": "current visible conversation only",
