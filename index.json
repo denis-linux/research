@@ -234,6 +234,17 @@
         "hidden-mechanisms",
         "coordination"
       ]
+    },
+    {
+      "id": "activity-state-transition",
+      "path": "studies/activity-state-transition/README.md",
+      "record": "studies/activity-state-transition/record.json",
+      "status": "qualitative_observations_and_unvalidated_design",
+      "tags": [
+        "passive-outcomes",
+        "trajectory",
+        "transfer"
+      ]
     }
   ]
 }
