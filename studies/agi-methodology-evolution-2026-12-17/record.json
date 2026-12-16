@@ -3,7 +3,7 @@
   "title": "AGI methodology evolution",
   "created_at": "2026-12-17",
   "updated_at": "2026-12-17",
-  "status": "partial_evidence_audit",
+  "status": "partial_evidence_handoff",
   "tags": [
     "AGI",
     "experience",
@@ -974,63 +974,861 @@
     {
       "priority": "P0",
       "task": "Reproduce historical pilot and save stdout, pinned code, fixture",
-      "dependencies": "Python",
+      "dependencies": [],
       "acceptance": "Reconcile 2/4→4/4, 5/5 or discrepancy",
-      "status": "pending"
+      "status": "pending",
+      "id": "AME-T1",
+      "resource_requirements": "Python",
+      "budget": "one bounded session; no unattended loop"
     },
     {
       "priority": "P0",
       "task": "Audit original scientific citations including 2026 arXiv leads",
-      "dependencies": "Original papers",
+      "dependencies": [],
       "acceptance": "Exact title, date, method, results, limitations",
-      "status": "pending"
+      "status": "pending",
+      "id": "AME-T2",
+      "resource_requirements": "Original papers",
+      "budget": "one bounded session; no unattended loop"
     },
     {
       "priority": "P1",
       "task": "Independent evaluator and full SDIA transitions",
-      "dependencies": "Synthetic fixtures",
+      "dependencies": [
+        "AME-T1"
+      ],
       "acceptance": "Reject failed candidates, resume, enforce global budget",
-      "status": "pending"
+      "status": "pending",
+      "id": "AME-T3",
+      "resource_requirements": "Synthetic fixtures",
+      "budget": "one bounded session; no unattended loop"
     },
     {
       "priority": "P1",
       "task": "Adaptive skill representation benchmark",
-      "dependencies": "Authorized local LLM",
+      "dependencies": [
+        "AME-T2",
+        "AME-T3"
+      ],
       "acceptance": "Held-out transfer, negative transfer, tokens, latency, RAM, total cost",
-      "status": "pending"
+      "status": "pending",
+      "id": "AME-T4",
+      "resource_requirements": "Authorized local LLM",
+      "budget": "one bounded session; no unattended loop"
     },
     {
       "priority": "P1",
       "task": "HWLA DOCX vertical slice",
-      "dependencies": "Synthetic documents",
+      "dependencies": [],
       "acceptance": "Discriminate competing rules; preserve format and invariants",
-      "status": "pending"
+      "status": "pending",
+      "id": "AME-T5",
+      "resource_requirements": "Synthetic documents",
+      "budget": "one bounded session; no unattended loop"
     },
     {
       "priority": "P2",
       "task": "Vision/role benchmark",
-      "dependencies": "Authorized hardware",
+      "dependencies": [],
       "acceptance": "Compare DOM/OCR/VLM/hybrid matched tasks; privacy",
-      "status": "pending"
+      "status": "pending",
+      "id": "AME-T6",
+      "resource_requirements": "Authorized hardware",
+      "budget": "one bounded session; no unattended loop"
     },
     {
       "priority": "P2",
       "task": "Frontier discovery evaluation",
-      "dependencies": "Citation index",
+      "dependencies": [],
       "acceptance": "Recall later solutions, false gap rate, cost",
-      "status": "pending"
+      "status": "pending",
+      "id": "AME-T7",
+      "resource_requirements": "Citation index",
+      "budget": "one bounded session; no unattended loop"
     },
     {
       "priority": "P2",
       "task": "Audit workflow regression",
-      "dependencies": "Sanitized independent fixtures",
+      "dependencies": [],
       "acceptance": "Compare omitted claims, false validation and human interventions",
-      "status": "pending"
+      "status": "pending",
+      "id": "AME-T8",
+      "resource_requirements": "Sanitized independent fixtures",
+      "budget": "one bounded session; no unattended loop"
+    },
+    {
+      "id": "AME-T9",
+      "priority": "P1",
+      "task": "Evaluate four-artifact handoff and concurrent multi-study queue preservation against prior summary-only protocol",
+      "dependencies": [],
+      "resource_requirements": "sanitized synthetic complete/truncated histories",
+      "acceptance": "Every seeded omission detected or marked unknown, no lost other-study tasks, no duplicate record, compare human interventions and accuracy",
+      "status": "pending",
+      "budget": "one bounded session"
     }
   ],
   "checkpoint": {
-    "next": "reproduce pinned Python and audit citations",
-    "resume": "read record; do not repeat unchanged episodes"
+    "next": "AME-T1",
+    "resume": "read record; do not repeat unchanged episodes",
+    "pending": [
+      "AME-T1",
+      "AME-T2",
+      "AME-T3",
+      "AME-T4",
+      "AME-T5",
+      "AME-T6",
+      "AME-T7",
+      "AME-T8",
+      "AME-T9"
+    ],
+    "handoff_files": [
+      "conclusions.md",
+      "journey.md",
+      "roadmap.md",
+      "record.json"
+    ],
+    "scope": "available history only"
   },
-  "verification_status": "partial source coverage; publication readback separate"
+  "verification_status": "canonical prior record reopened; new handoff content checks pending until target-branch readback",
+  "journey": [
+    {
+      "sequence": 1,
+      "episode": "E01",
+      "date_time": null,
+      "objective": "Distinguish sequential token generation from parallel matrix operations; user asked whether stripping architecture leaves attention. Classical ternary arithmetic is not quantum; qutrits are not required for ternary weights.",
+      "starting_state": "Earlier conversation available only as summary",
+      "question_or_hypothesis": "Distinguish sequential token generation from parallel matrix operations; user asked whether stripping architecture leaves attention. Classical ternary arithmetic is not quantum; qutrits are not required for ternary weights.",
+      "action": "Explanations and candidate FFN ablation, no measured result. Early history summary only.",
+      "tool_and_parameters": "Conversation and GitHub; exact call parameters unavailable for some early turns",
+      "rationale": "Avoid interpreting paper title as architectural proof; compare intact model, inference ablation and separately trained alternative.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "Explanations and candidate FFN ablation, no measured result. Early history summary only.",
+      "evidence_refs": [
+        "E01"
+      ],
+      "errors": [],
+      "lessons": "Avoid interpreting paper title as architectural proof; compare intact model, inference ablation and separately trained alternative.",
+      "decision": "Avoid interpreting paper title as architectural proof; compare intact model, inference ablation and separately trained alternative.",
+      "next_step": "E02",
+      "preceding": null,
+      "source_class": "early summary; current canonical document corroboration where available",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    },
+    {
+      "sequence": 2,
+      "episode": "E02",
+      "date_time": null,
+      "objective": "User asked for architecture before research and implementation; existing AFR-A v1 found; updated to v2 rather than duplicate. Separate architecture-by-characteristics deferred.",
+      "starting_state": "Explanations and candidate FFN ablation, no measured result. Early history summary only.",
+      "question_or_hypothesis": "User asked for architecture before research and implementation; existing AFR-A v1 found; updated to v2 rather than duplicate. Separate architecture-by-characteristics deferred.",
+      "action": "Functional V0 → search whole architecture then blocks → V1 → justified implementation. Historical commit ec9cf65d495adc3918fda89512add64365186fab (summary). Current AFR-A has later v3.",
+      "tool_and_parameters": "Conversation and GitHub; exact call parameters unavailable for some early turns",
+      "rationale": "Reuse prior art; small prototypes only for evidence; no claim all architectures exist.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "Functional V0 → search whole architecture then blocks → V1 → justified implementation. Historical commit ec9cf65d495adc3918fda89512add64365186fab (summary). Current AFR-A has later v3.",
+      "evidence_refs": [
+        "E02"
+      ],
+      "errors": [],
+      "lessons": "Reuse prior art; small prototypes only for evidence; no claim all architectures exist.",
+      "decision": "Reuse prior art; small prototypes only for evidence; no claim all architectures exist.",
+      "next_step": "E03",
+      "preceding": "E01",
+      "source_class": "early summary; current canonical document corroboration where available",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    },
+    {
+      "sequence": 3,
+      "episode": "E03",
+      "date_time": null,
+      "objective": "User requested optimization by removing excess; inspected CFM/BDO/AMM; proposed REM, then user had to explicitly request saving separate file.",
+      "starting_state": "Functional V0 → search whole architecture then blocks → V1 → justified implementation. Historical commit ec9cf65d495adc3918fda89512add64365186fab (summary). Current AFR-A has later v3.",
+      "question_or_hypothesis": "User requested optimization by removing excess; inspected CFM/BDO/AMM; proposed REM, then user had to explicitly request saving separate file.",
+      "action": "REM: complete/partial/conditional/merge/replace, grouped ablation, combination effects; commit 21a1afb31d37e1b1110ad06634f2ca10bf1ebaef (summary).",
+      "tool_and_parameters": "Conversation and GitHub; exact call parameters unavailable for some early turns",
+      "rationale": "Preserve function and rare scenarios; measure, rollback, stop; distinguish illustrative FFN numbers from measurements.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "REM: complete/partial/conditional/merge/replace, grouped ablation, combination effects; commit 21a1afb31d37e1b1110ad06634f2ca10bf1ebaef (summary).",
+      "evidence_refs": [
+        "E03"
+      ],
+      "errors": [
+        "F01"
+      ],
+      "lessons": "Preserve function and rare scenarios; measure, rollback, stop; distinguish illustrative FFN numbers from measurements.",
+      "decision": "Preserve function and rare scenarios; measure, rollback, stop; distinguish illustrative FFN numbers from measurements.",
+      "next_step": "E04",
+      "preceding": "E02",
+      "source_class": "early summary; current canonical document corroboration where available",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    },
+    {
+      "sequence": 4,
+      "episode": "E04",
+      "date_time": null,
+      "objective": "User requested mandatory immediate GitHub saving after missed publication.",
+      "starting_state": "REM: complete/partial/conditional/merge/replace, grouped ablation, combination effects; commit 21a1afb31d37e1b1110ad06634f2ca10bf1ebaef (summary).",
+      "question_or_hypothesis": "User requested mandatory immediate GitHub saving after missed publication.",
+      "action": "README rule changed; commit f916177495726927ba006e06d0bd166e5a315a7c (summary), current README confirms mandatory per-module root indexing and readback.",
+      "tool_and_parameters": "Conversation and GitHub; exact call parameters unavailable for some early turns",
+      "rationale": "Artifact acceptance includes file, index and exact branch content. No extra confirmation for authorized routine publication.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "README rule changed; commit f916177495726927ba006e06d0bd166e5a315a7c (summary), current README confirms mandatory per-module root indexing and readback.",
+      "evidence_refs": [
+        "E04"
+      ],
+      "errors": [],
+      "lessons": "Artifact acceptance includes file, index and exact branch content. No extra confirmation for authorized routine publication.",
+      "decision": "Artifact acceptance includes file, index and exact branch content. No extra confirmation for authorized routine publication.",
+      "next_step": "E05",
+      "preceding": "E03",
+      "source_class": "early summary; current canonical document corroboration where available",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    },
+    {
+      "sequence": 5,
+      "episode": "E05",
+      "date_time": null,
+      "objective": "Goal B and actual state A known, middle unknown. Existing BER/RCF reviewed; BGP chosen as planning specialization.",
+      "starting_state": "README rule changed; commit f916177495726927ba006e06d0bd166e5a315a7c (summary), current README confirms mandatory per-module root indexing and readback.",
+      "question_or_hypothesis": "Goal B and actual state A known, middle unknown. Existing BER/RCF reviewed; BGP chosen as planning specialization.",
+      "action": "Forward feasibility + backward prerequisites + join, compare routes and test transitions. Commit 58a3e03bb57cb39d821a89f31e3c474b346b8253 (summary).",
+      "tool_and_parameters": "Conversation and GitHub; exact call parameters unavailable for some early turns",
+      "rationale": "Distinguish desired endpoint from observed history; do not infer unique path.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "Forward feasibility + backward prerequisites + join, compare routes and test transitions. Commit 58a3e03bb57cb39d821a89f31e3c474b346b8253 (summary).",
+      "evidence_refs": [
+        "E05"
+      ],
+      "errors": [],
+      "lessons": "Distinguish desired endpoint from observed history; do not infer unique path.",
+      "decision": "Distinguish desired endpoint from observed history; do not infer unique path.",
+      "next_step": "E06",
+      "preceding": "E04",
+      "source_class": "early summary; current canonical document corroboration where available",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    },
+    {
+      "sequence": 6,
+      "episode": "E06",
+      "date_time": null,
+      "objective": "User described acquiring procedural thinking through experience; LDL extends LEPD/LSI/EFI.",
+      "starting_state": "Forward feasibility + backward prerequisites + join, compare routes and test transitions. Commit 58a3e03bb57cb39d821a89f31e3c474b346b8253 (summary).",
+      "question_or_hypothesis": "User described acquiring procedural thinking through experience; LDL extends LEPD/LSI/EFI.",
+      "action": "Compare before/after capability, abstract principle, transfer, save, choose next stage; commit 0d039a0d3ccc7b7fb20a874d9e23044d2528a320 (summary).",
+      "tool_and_parameters": "Conversation and GitHub; exact call parameters unavailable for some early turns",
+      "rationale": "No proof of external intentional direction. Human autonomy, wellbeing and actual goals constrain decisions.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "Compare before/after capability, abstract principle, transfer, save, choose next stage; commit 0d039a0d3ccc7b7fb20a874d9e23044d2528a320 (summary).",
+      "evidence_refs": [
+        "E06"
+      ],
+      "errors": [],
+      "lessons": "No proof of external intentional direction. Human autonomy, wellbeing and actual goals constrain decisions.",
+      "decision": "No proof of external intentional direction. Human autonomy, wellbeing and actual goals constrain decisions.",
+      "next_step": "E07",
+      "preceding": "E05",
+      "source_class": "early summary; current canonical document corroboration where available",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    },
+    {
+      "sequence": 7,
+      "episode": "E07",
+      "date_time": null,
+      "objective": "Asked missing instructions; assistant listed gaps, initially no files. User asked ordered directory with existing copies and missing drafts; SDIA created; wrong branch argument corrected. Then asked to complete methods.",
+      "starting_state": "Compare before/after capability, abstract principle, transfer, save, choose next stage; commit 0d039a0d3ccc7b7fb20a874d9e23044d2528a320 (summary).",
+      "question_or_hypothesis": "Asked missing instructions; assistant listed gaps, initially no files. User asked ordered directory with existing copies and missing drafts; SDIA created; wrong branch argument corrected. Then asked to complete methods.",
+      "action": "Initial 10 numbered files, 5 reused stages + 5 drafts; commit eff61e81f194033bbb7362912e8c797e518bd9c4 (summary). Later contracts for all 10, protocol, common artifacts, transition gates, independent evaluator, budget and stop. Current files inspected.",
+      "tool_and_parameters": "Conversation and GitHub; exact call parameters unavailable for some early turns",
+      "rationale": "Separate capability diagnosis from gap, curriculum from plan, acquisition from extraction, mastery from storage. Use cross-stage data contracts and recovery rather than only prose. Literature leads not validated here.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "Initial 10 numbered files, 5 reused stages + 5 drafts; commit eff61e81f194033bbb7362912e8c797e518bd9c4 (summary). Later contracts for all 10, protocol, common artifacts, transition gates, independent evaluator, budget and stop. Current files inspected.",
+      "evidence_refs": [
+        "E07"
+      ],
+      "errors": [
+        "F02"
+      ],
+      "lessons": "Separate capability diagnosis from gap, curriculum from plan, acquisition from extraction, mastery from storage. Use cross-stage data contracts and recovery rather than only prose. Literature leads not validated here.",
+      "decision": "Separate capability diagnosis from gap, curriculum from plan, acquisition from extraction, mastery from storage. Use cross-stage data contracts and recovery rather than only prose. Literature leads not validated here.",
+      "next_step": "E08",
+      "preceding": "E06",
+      "source_class": "early summary; current canonical document corroboration where available",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    },
+    {
+      "sequence": 8,
+      "episode": "E08",
+      "date_time": null,
+      "objective": "User requested remaining tasks and execution. Deterministic Python controller created; historical assistant reported 5 unit tests and 2/4→4/4. No original runtime stdout available.",
+      "starting_state": "Initial 10 numbered files, 5 reused stages + 5 drafts; commit eff61e81f194033bbb7362912e8c797e518bd9c4 (summary). Later contracts for all 10, protocol, common artifacts, transition gates, independent evaluator, budget and stop. Current files inspected.",
+      "question_or_hypothesis": "User requested remaining tasks and execution. Deterministic Python controller created; historical assistant reported 5 unit tests and 2/4→4/4. No original runtime stdout available.",
+      "action": "Controller and tests reopened; blobs ad6e65e727807f348441b711bdba623260617bb8 and b63f98af878cf078ffbd5fb611ad65fcb11d8b04. Prior audit ran equivalent JS and found 2 negative cases.",
+      "tool_and_parameters": "Historical Python controller; current source read; original runtime parameters not fully available",
+      "rationale": "Scope is token mapping, not LLM training. Test set public; no global cumulative budget, no crash simulation, no full repair loop. Proceed to isolated reproduction and independent tests.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "Controller and tests reopened; blobs ad6e65e727807f348441b711bdba623260617bb8 and b63f98af878cf078ffbd5fb611ad65fcb11d8b04. Prior audit ran equivalent JS and found 2 negative cases.",
+      "evidence_refs": [
+        "E08"
+      ],
+      "errors": [
+        "F03",
+        "F04",
+        "F05"
+      ],
+      "lessons": "Scope is token mapping, not LLM training. Test set public; no global cumulative budget, no crash simulation, no full repair loop. Proceed to isolated reproduction and independent tests.",
+      "decision": "Scope is token mapping, not LLM training. Test set public; no global cumulative budget, no crash simulation, no full repair loop. Proceed to isolated reproduction and independent tests.",
+      "next_step": "E09",
+      "preceding": "E07",
+      "source_class": "visible conversation and selected repository readback",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    },
+    {
+      "sequence": 9,
+      "episode": "E09",
+      "date_time": null,
+      "objective": "User clarified ultimate goal: autonomous robot using methods/tools, developing methods, solving errors. Inventory led to ASDI above SDIA.",
+      "starting_state": "Controller and tests reopened; blobs ad6e65e727807f348441b711bdba623260617bb8 and b63f98af878cf078ffbd5fb611ad65fcb11d8b04. Prior audit ran equivalent JS and found 2 negative cases.",
+      "question_or_hypothesis": "User clarified ultimate goal: autonomous robot using methods/tools, developing methods, solving errors. Inventory led to ASDI above SDIA.",
+      "action": "Eight gaps: selection, compilation, routing, tool creation, recovery, context, independent verification, controlled modification. Agent Skills, Voyager, ExpeL, DGM, OpenHands, LangGraph, Letta, ReAct are donor leads; compatibility and efficacy untested.",
+      "tool_and_parameters": "Conversation and GitHub; exact call parameters unavailable for some early turns",
+      "rationale": "Build one vertical slice with fixed model and authorized deterministic tools before larger agent stack. DGM reported numbers historical source claims, not independently verified.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "Eight gaps: selection, compilation, routing, tool creation, recovery, context, independent verification, controlled modification. Agent Skills, Voyager, ExpeL, DGM, OpenHands, LangGraph, Letta, ReAct are donor leads; compatibility and efficacy untested.",
+      "evidence_refs": [
+        "E09"
+      ],
+      "errors": [],
+      "lessons": "Build one vertical slice with fixed model and authorized deterministic tools before larger agent stack. DGM reported numbers historical source claims, not independently verified.",
+      "decision": "Build one vertical slice with fixed model and authorized deterministic tools before larger agent stack. DGM reported numbers historical source claims, not independently verified.",
+      "next_step": "E10",
+      "preceding": "E08",
+      "source_class": "visible conversation and selected repository readback",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    },
+    {
+      "sequence": 10,
+      "episode": "E10",
+      "date_time": null,
+      "objective": "User proposed learning from human work using before/after Word documents, optional observed actions. HWLA created with 6 stages and AGI integration.",
+      "starting_state": "Eight gaps: selection, compilation, routing, tool creation, recovery, context, independent verification, controlled modification. Agent Skills, Voyager, ExpeL, DGM, OpenHands, LangGraph, Letta, ReAct are donor leads; compatibility and efficacy untested.",
+      "question_or_hypothesis": "User proposed learning from human work using before/after Word documents, optional observed actions. HWLA created with 6 stages and AGI integration.",
+      "action": "Capture → diff → endpoint reconstruction or trajectory → synthesize skill → validate/register. Commit references preserved in old record; actual DOCX test absent.",
+      "tool_and_parameters": "Conversation and GitHub; exact call parameters unavailable for some early turns",
+      "rationale": "PBE/Flash Fill, imitation/observation, task mining are leads. Prefer DOM/API/scripts when sufficient; preserve document structure, invariants, privacy. Different examples distinguish competing rules.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "Capture → diff → endpoint reconstruction or trajectory → synthesize skill → validate/register. Commit references preserved in old record; actual DOCX test absent.",
+      "evidence_refs": [
+        "E10"
+      ],
+      "errors": [
+        "F07"
+      ],
+      "lessons": "PBE/Flash Fill, imitation/observation, task mining are leads. Prefer DOM/API/scripts when sufficient; preserve document structure, invariants, privacy. Different examples distinguish competing rules.",
+      "decision": "PBE/Flash Fill, imitation/observation, task mining are leads. Prefer DOM/API/scripts when sufficient; preserve document structure, invariants, privacy. Different examples distinguish competing rules.",
+      "next_step": "E11",
+      "preceding": "E09",
+      "source_class": "visible conversation and selected repository readback",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    },
+    {
+      "sequence": 11,
+      "episode": "E11",
+      "date_time": null,
+      "objective": "User asked how to avoid rediscovering known ideas, then specifically requested cheap discovery of research endpoint. KFM frontier-first incubation extension, then RFD-F.",
+      "starting_state": "Capture → diff → endpoint reconstruction or trajectory → synthesize skill → validate/register. Commit references preserved in old record; actual DOCX test absent.",
+      "question_or_hypothesis": "User asked how to avoid rediscovering known ideas, then specifically requested cheap discovery of research endpoint. KFM frontier-first incubation extension, then RFD-F.",
+      "action": "Search open surveys/thesis abstracts and limitations; backward/forward citation snowballing; independent synonyms, Russian/international sources, patents/code; solved/partial/candidate-open/unknown; old barrier + new resource. OpenAlex, Scholar, RSL, CyberLeninka, eLIBRARY, VAK, arXiv, Unpaywall are leads. Proposed pilot limits 60–90 min, 20–30 abstracts, 5–10 full texts; not measured.",
+      "tool_and_parameters": "Conversation and GitHub; exact call parameters unavailable for some early turns",
+      "rationale": "Separate frontier search and creative continuation. Candidate adaptive skill granularity/representation; recent 2026 citation claims require independent source audit. Do not equate absence in search with novelty.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "Search open surveys/thesis abstracts and limitations; backward/forward citation snowballing; independent synonyms, Russian/international sources, patents/code; solved/partial/candidate-open/unknown; old barrier + new resource. OpenAlex, Scholar, RSL, CyberLeninka, eLIBRARY, VAK, arXiv, Unpaywall are leads. Proposed pilot limits 60–90 min, 20–30 abstracts, 5–10 full texts; not measured.",
+      "evidence_refs": [
+        "E11"
+      ],
+      "errors": [
+        "F06",
+        "F09"
+      ],
+      "lessons": "Separate frontier search and creative continuation. Candidate adaptive skill granularity/representation; recent 2026 citation claims require independent source audit. Do not equate absence in search with novelty.",
+      "decision": "Separate frontier search and creative continuation. Candidate adaptive skill granularity/representation; recent 2026 citation claims require independent source audit. Do not equate absence in search with novelty.",
+      "next_step": "E12",
+      "preceding": "E10",
+      "source_class": "visible conversation and selected repository readback",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    },
+    {
+      "sequence": 12,
+      "episode": "E12",
+      "date_time": null,
+      "objective": "User proposed extracting algorithms from historical narrative, example Diogenes cup. HEM created and linked to LEPD/REM/AMM.",
+      "starting_state": "Search open surveys/thesis abstracts and limitations; backward/forward citation snowballing; independent synonyms, Russian/international sources, patents/code; solved/partial/candidate-open/unknown; old barrier + new resource. OpenAlex, Scholar, RSL, CyberLeninka, eLIBRARY, VAK, arXiv, Unpaywall are leads. Proposed pilot limits 60–90 min, 20–30 abstracts, 5–10 full texts; not measured.",
+      "question_or_hypothesis": "User proposed extracting algorithms from historical narrative, example Diogenes cup. HEM created and linked to LEPD/REM/AMM.",
+      "action": "Late anecdote attributed to Diogenes Laertius VI.37, no independent historical proof. Functional mapping cup→water, hands as substitute. Gentner and case-based reasoning source leads.",
+      "tool_and_parameters": "Conversation and GitHub; exact call parameters unavailable for some early turns",
+      "rationale": "Function-preserving substitution; distinguish motives from interpretations, verify transfer; preserve mandatory health/safety constraints.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "Late anecdote attributed to Diogenes Laertius VI.37, no independent historical proof. Functional mapping cup→water, hands as substitute. Gentner and case-based reasoning source leads.",
+      "evidence_refs": [
+        "E12"
+      ],
+      "errors": [],
+      "lessons": "Function-preserving substitution; distinguish motives from interpretations, verify transfer; preserve mandatory health/safety constraints.",
+      "decision": "Function-preserving substitution; distinguish motives from interpretations, verify transfer; preserve mandatory health/safety constraints.",
+      "next_step": "E13",
+      "preceding": "E11",
+      "source_class": "visible conversation and selected repository readback",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    },
+    {
+      "sequence": 13,
+      "episode": "E13",
+      "date_time": null,
+      "objective": "User proposed allocating roles by strengths; architect and M5 vision example. SBRA created.",
+      "starting_state": "Late anecdote attributed to Diogenes Laertius VI.37, no independent historical proof. Functional mapping cup→water, hands as substitute. Gentner and case-based reasoning source leads.",
+      "question_or_hypothesis": "User proposed allocating roles by strengths; architect and M5 vision example. SBRA created.",
+      "action": "Matrix participant×function, measured comparative benefit, role contracts, fallback, targeted SDIA. Vision pipeline screen/camera→change filter→OCR/DOM→VLM if needed→action→verify→local error journal→test.",
+      "tool_and_parameters": "Conversation and GitHub; exact call parameters unavailable for some early turns",
+      "rationale": "M5 Vision advantage unmeasured; compare Apple Vision, ScreenCaptureKit, MLX-VLM, Playwright, AVFoundation; avoid hidden monitoring; use only authorized local data. HEFT is donor, not proof.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "Matrix participant×function, measured comparative benefit, role contracts, fallback, targeted SDIA. Vision pipeline screen/camera→change filter→OCR/DOM→VLM if needed→action→verify→local error journal→test.",
+      "evidence_refs": [
+        "E13"
+      ],
+      "errors": [],
+      "lessons": "M5 Vision advantage unmeasured; compare Apple Vision, ScreenCaptureKit, MLX-VLM, Playwright, AVFoundation; avoid hidden monitoring; use only authorized local data. HEFT is donor, not proof.",
+      "decision": "M5 Vision advantage unmeasured; compare Apple Vision, ScreenCaptureKit, MLX-VLM, Playwright, AVFoundation; avoid hidden monitoring; use only authorized local data. HEFT is donor, not proof.",
+      "next_step": "E14",
+      "preceding": "E12",
+      "source_class": "visible conversation and selected repository readback",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    },
+    {
+      "sequence": 14,
+      "episode": "E14",
+      "date_time": null,
+      "objective": "User asked which complementary methods maximize usefulness. CAP/TRM/FMD/RTI/RCF/MCIM overlap found; OFU created as umbrella instead of six duplicates.",
+      "starting_state": "Matrix participant×function, measured comparative benefit, role contracts, fallback, targeted SDIA. Vision pipeline screen/camera→change filter→OCR/DOM→VLM if needed→action→verify→local error journal→test.",
+      "question_or_hypothesis": "User asked which complementary methods maximize usefulness. CAP/TRM/FMD/RTI/RCF/MCIM overlap found; OFU created as umbrella instead of six duplicates.",
+      "action": "Potential discovery, expansion, synergy, opportunity matching, optimal utilization, specialized evolution. Five files read back; OFU and SBRA have later extensions outside this chat.",
+      "tool_and_parameters": "Conversation and GitHub; exact call parameters unavailable for some early turns",
+      "rationale": "Task-first and object-first complement each other; compare whole-system value, opportunity cost, consent, idle/no-change option.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "Potential discovery, expansion, synergy, opportunity matching, optimal utilization, specialized evolution. Five files read back; OFU and SBRA have later extensions outside this chat.",
+      "evidence_refs": [
+        "E14"
+      ],
+      "errors": [],
+      "lessons": "Task-first and object-first complement each other; compare whole-system value, opportunity cost, consent, idle/no-change option.",
+      "decision": "Task-first and object-first complement each other; compare whole-system value, opportunity cost, consent, idle/no-change option.",
+      "next_step": "E15",
+      "preceding": "E13",
+      "source_class": "visible conversation and selected repository readback",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    },
+    {
+      "sequence": 15,
+      "episode": "E15",
+      "date_time": null,
+      "objective": "Prior audit requested all experience and ALG-0077. Read repo instructions and index, created canonical 14-episode record, first batch failed, concurrent HEAD changes observed; two branch publication attempts failed; fallback sequential file creation and index retry succeeded.",
+      "starting_state": "Potential discovery, expansion, synergy, opportunity matching, optimal utilization, specialized evolution. Five files read back; OFU and SBRA have later extensions outside this chat.",
+      "question_or_hypothesis": "Prior audit requested all experience and ALG-0077. Read repo instructions and index, created canonical 14-episode record, first batch failed, concurrent HEAD changes observed; two branch publication attempts failed; fallback sequential file creation and index retry succeeded.",
+      "action": "Previous audit commits a1d57c9c7dd86878b2df41045f9516ec8146a61f, 31d53a5ec6a0bddce702a17574a206e9f08878dd, 47ef6f33d0a01eda8c19757a63a8762d6e6b47c9, ba0ba4d4149967de7f08163b0505591ecd6175e8; index 487ac7e10959c0c5a76c992ce9461bb60faa0234. Updated ALG-0054 and EDM, not empirically validated.",
+      "tool_and_parameters": "GitHub connector, current branch read/write; see receipt references",
+      "rationale": "Observe write receipts vs target branch readback; use fresh SHA, semantic merge, no force. Previous final counted 9 files. Root queue/state for this study missing; new handoff request exposes journey/conclusions/roadmap omission.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "Previous audit commits a1d57c9c7dd86878b2df41045f9516ec8146a61f, 31d53a5ec6a0bddce702a17574a206e9f08878dd, 47ef6f33d0a01eda8c19757a63a8762d6e6b47c9, ba0ba4d4149967de7f08163b0505591ecd6175e8; index 487ac7e10959c0c5a76c992ce9461bb60faa0234. Updated ALG-0054 and EDM, not empirically validated.",
+      "evidence_refs": [
+        "E15"
+      ],
+      "errors": [
+        "F10"
+      ],
+      "lessons": "Observe write receipts vs target branch readback; use fresh SHA, semantic merge, no force. Previous final counted 9 files. Root queue/state for this study missing; new handoff request exposes journey/conclusions/roadmap omission.",
+      "decision": "Observe write receipts vs target branch readback; use fresh SHA, semantic merge, no force. Previous final counted 9 files. Root queue/state for this study missing; new handoff request exposes journey/conclusions/roadmap omission.",
+      "next_step": "E16",
+      "preceding": "E14",
+      "source_class": "visible audit tool receipts",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    },
+    {
+      "sequence": 16,
+      "episode": "E16",
+      "date_time": null,
+      "objective": "Current audit requests four explicit artifacts and preservation of other studies. Read latest protocol, existing record and actual controller/test source; 3 required Markdown paths absent at preflight.",
+      "starting_state": "Previous audit commits a1d57c9c7dd86878b2df41045f9516ec8146a61f, 31d53a5ec6a0bddce702a17574a206e9f08878dd, 47ef6f33d0a01eda8c19757a63a8762d6e6b47c9, ba0ba4d4149967de7f08163b0505591ecd6175e8; index 487ac7e10959c0c5a76c992ce9461bb60faa0234. Updated ALG-0054 and EDM, not empirically validated.",
+      "question_or_hypothesis": "Current audit requests four explicit artifacts and preservation of other studies. Read latest protocol, existing record and actual controller/test source; 3 required Markdown paths absent at preflight.",
+      "action": "Extend existing canonical study; keep prior observations, add exact chronological steps, optimized/future routes and prompt/protocol defects. No new unrelated method IDs.",
+      "tool_and_parameters": "GitHub connector, current branch read/write; see receipt references",
+      "rationale": "Use completion ledger and source manifest, check every artifact and merge queue/checkpoint by study. Full transcript and historical raw logs unavailable.",
+      "expected_outcome": "Address stated objective; exact historical acceptance criteria not always recorded",
+      "actual_outcome": "Extend existing canonical study; keep prior observations, add exact chronological steps, optimized/future routes and prompt/protocol defects. No new unrelated method IDs.",
+      "evidence_refs": [
+        "E16"
+      ],
+      "errors": [],
+      "lessons": "Use completion ledger and source manifest, check every artifact and merge queue/checkpoint by study. Full transcript and historical raw logs unavailable.",
+      "decision": "Use completion ledger and source manifest, check every artifact and merge queue/checkpoint by study. Full transcript and historical raw logs unavailable.",
+      "next_step": "T1",
+      "preceding": "E15",
+      "source_class": "current tool receipts",
+      "hindsight": "Lessons and optimized alternatives are retrospective; not claimed as historical thoughts"
+    }
+  ],
+  "roadmaps": {
+    "actual": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16"
+    ],
+    "optimized": [
+      "Freeze goal, deliverable manifest, source scope, budget and acceptance criteria (ALG-0077).",
+      "Read existing study/index and canonical instructions; retrieve only relevant originals with coverage manifest (ALG-0054).",
+      "Discover task-first or resource-first route; map functions, dependencies and constraints (OFU/SBRA/BGP).",
+      "Search complete solution and current frontier, then component donors (AFR-A/RFD-F).",
+      "Select cheapest sufficient representation: verified tool, procedure, LLM or specialist; use discriminating examples if ambiguous (HWLA/ALG-0034).",
+      "Freeze baseline and independent tests, run bounded smallest experiment, preserve raw logs and negative cases; reject regressions (REM/SDIA).",
+      "Extract reusable skill, link existing canonical IDs, register only tested scope; keep unvalidated proposals separate.",
+      "Write conclusions, chronological journey, optimized/future roadmap and canonical record; reconcile index/queue/state, read back exact content, report blockers."
+    ],
+    "optimized_status": "proposed; no measured speedup",
+    "future": [
+      {
+        "priority": "P0",
+        "task": "Reproduce historical pilot and save stdout, pinned code, fixture",
+        "dependencies": [],
+        "acceptance": "Reconcile 2/4→4/4, 5/5 or discrepancy",
+        "status": "pending",
+        "id": "AME-T1",
+        "resource_requirements": "Python",
+        "budget": "one bounded session; no unattended loop"
+      },
+      {
+        "priority": "P0",
+        "task": "Audit original scientific citations including 2026 arXiv leads",
+        "dependencies": [],
+        "acceptance": "Exact title, date, method, results, limitations",
+        "status": "pending",
+        "id": "AME-T2",
+        "resource_requirements": "Original papers",
+        "budget": "one bounded session; no unattended loop"
+      },
+      {
+        "priority": "P1",
+        "task": "Independent evaluator and full SDIA transitions",
+        "dependencies": [
+          "AME-T1"
+        ],
+        "acceptance": "Reject failed candidates, resume, enforce global budget",
+        "status": "pending",
+        "id": "AME-T3",
+        "resource_requirements": "Synthetic fixtures",
+        "budget": "one bounded session; no unattended loop"
+      },
+      {
+        "priority": "P1",
+        "task": "Adaptive skill representation benchmark",
+        "dependencies": [
+          "AME-T2",
+          "AME-T3"
+        ],
+        "acceptance": "Held-out transfer, negative transfer, tokens, latency, RAM, total cost",
+        "status": "pending",
+        "id": "AME-T4",
+        "resource_requirements": "Authorized local LLM",
+        "budget": "one bounded session; no unattended loop"
+      },
+      {
+        "priority": "P1",
+        "task": "HWLA DOCX vertical slice",
+        "dependencies": [],
+        "acceptance": "Discriminate competing rules; preserve format and invariants",
+        "status": "pending",
+        "id": "AME-T5",
+        "resource_requirements": "Synthetic documents",
+        "budget": "one bounded session; no unattended loop"
+      },
+      {
+        "priority": "P2",
+        "task": "Vision/role benchmark",
+        "dependencies": [],
+        "acceptance": "Compare DOM/OCR/VLM/hybrid matched tasks; privacy",
+        "status": "pending",
+        "id": "AME-T6",
+        "resource_requirements": "Authorized hardware",
+        "budget": "one bounded session; no unattended loop"
+      },
+      {
+        "priority": "P2",
+        "task": "Frontier discovery evaluation",
+        "dependencies": [],
+        "acceptance": "Recall later solutions, false gap rate, cost",
+        "status": "pending",
+        "id": "AME-T7",
+        "resource_requirements": "Citation index",
+        "budget": "one bounded session; no unattended loop"
+      },
+      {
+        "priority": "P2",
+        "task": "Audit workflow regression",
+        "dependencies": [],
+        "acceptance": "Compare omitted claims, false validation and human interventions",
+        "status": "pending",
+        "id": "AME-T8",
+        "resource_requirements": "Sanitized independent fixtures",
+        "budget": "one bounded session; no unattended loop"
+      },
+      {
+        "id": "AME-T9",
+        "priority": "P1",
+        "task": "Evaluate four-artifact handoff and concurrent multi-study queue preservation against prior summary-only protocol",
+        "dependencies": [],
+        "resource_requirements": "sanitized synthetic complete/truncated histories",
+        "acceptance": "Every seeded omission detected or marked unknown, no lost other-study tasks, no duplicate record, compare human interventions and accuracy",
+        "status": "pending",
+        "budget": "one bounded session"
+      }
+    ]
+  },
+  "prompt_protocol_defects": [
+    {
+      "id": "D1",
+      "issue": "Earlier prompt requested exhaustive experience but not separate chronological, conclusions and roadmap artifacts; prior result collapsed them into overview/record.",
+      "evidence": "Current preflight: all three required Markdown files 404; old record lacks journey.",
+      "proposal": "Explicit artifact manifest and chronological schema; validate every artifact before final.",
+      "test": "Replay missing-file and missing-step fixtures, compare completion gate to existence-only."
+    },
+    {
+      "id": "D2",
+      "issue": "All accessible history does not identify source revision or exact missing span; earlier original turns compressed.",
+      "evidence": "Early context summary only; skipped tool receipts.",
+      "proposal": "Per-episode source class and revision ledger; use null for unknown dates/parameters and retain missing evidence.",
+      "test": "Compare truncated and complete fixture; require no fabricated events."
+    },
+    {
+      "id": "D3",
+      "issue": "Current prompt does not bound empirical follow-up; exhaustive extraction and independent validation differ.",
+      "evidence": "Historical raw run missing; multiple untested methods.",
+      "proposal": "Separate capture acceptance from experiment acceptance; specify finite budget, task dependency, artifact and test.",
+      "test": "Unavailable runner must produce exact blocker not fake result."
+    },
+    {
+      "id": "D4",
+      "issue": "Shared queue/state schema supports multiple forms and prior audit did not register this study.",
+      "evidence": "Current index has study but queue/state lack its entry at preflight.",
+      "proposal": "Merge by stable study/task IDs, preserve legacy fields and other study data, verify no deletion.",
+      "test": "Fixture concurrent unrelated task and repeated same-study update; no lost tasks or duplicates."
+    },
+    {
+      "id": "D5",
+      "issue": "Readback verifies publication, not evidence correctness; historical citations and measurements incompletely recoverable.",
+      "evidence": "Pilot fixture vs missing original stdout; original-source claims not all accessible.",
+      "proposal": "Per-claim evidence gate and separately pinned reproduction; never promote on publication alone.",
+      "test": "Reported benchmark vs independently rerun fixture and unseen test."
+    }
+  ],
+  "algorithm_mapping": [
+    {
+      "episode": "E01",
+      "canonical": "ALG-0021,0043",
+      "mechanism": "Ablate function at fixed quality",
+      "status": "reuse; independent efficacy pending"
+    },
+    {
+      "episode": "E02",
+      "canonical": "ALG-0000,0005,0011",
+      "mechanism": "Describe goal/architecture then retrieve whole and components",
+      "status": "reuse; independent efficacy pending"
+    },
+    {
+      "episode": "E03",
+      "canonical": "ALG-0021,0043",
+      "mechanism": "Conditional elimination and rollback",
+      "status": "reuse; independent efficacy pending"
+    },
+    {
+      "episode": "E04",
+      "canonical": "ALG-0070,0077",
+      "mechanism": "Save manifest and readback",
+      "status": "reuse; independent efficacy pending"
+    },
+    {
+      "episode": "E05",
+      "canonical": "ALG-0005,0034",
+      "mechanism": "Meet in middle of dependency graph",
+      "status": "reuse; independent efficacy pending"
+    },
+    {
+      "episode": "E06",
+      "canonical": "ALG-0012,0024,0062",
+      "mechanism": "Extract capability delta and choose next experience",
+      "status": "reuse; independent efficacy pending"
+    },
+    {
+      "episode": "E07",
+      "canonical": "ALG-0028,0031,0042,0062",
+      "mechanism": "Bounded curriculum and mastery gates",
+      "status": "reuse; independent efficacy pending"
+    },
+    {
+      "episode": "E08",
+      "canonical": "ALG-0008,0022,0064",
+      "mechanism": "Independent fixture and counterexamples",
+      "status": "reuse; independent efficacy pending"
+    },
+    {
+      "episode": "E09",
+      "canonical": "ALG-0006,0025,0026,0038",
+      "mechanism": "Select/compile/execute/verify/recover",
+      "status": "reuse; independent efficacy pending"
+    },
+    {
+      "episode": "E10",
+      "canonical": "ALG-0034,0026",
+      "mechanism": "Inverse ambiguity → discriminating example → skill",
+      "status": "reuse; independent efficacy pending"
+    },
+    {
+      "episode": "E11",
+      "canonical": "ALG-0018,0048,0050",
+      "mechanism": "Find frontier then continue",
+      "status": "reuse; independent efficacy pending"
+    },
+    {
+      "episode": "E12",
+      "canonical": "ALG-0036,0012",
+      "mechanism": "Extract relation, compare analogues, test",
+      "status": "reuse; independent efficacy pending"
+    },
+    {
+      "episode": "E13",
+      "canonical": "ALG-0006,0063",
+      "mechanism": "Comparative allocation and role contracts",
+      "status": "reuse; independent efficacy pending"
+    },
+    {
+      "episode": "E14",
+      "canonical": "ALG-0063,0035,0046",
+      "mechanism": "Resource→capability→opportunity→pilot",
+      "status": "reuse; independent efficacy pending"
+    },
+    {
+      "episode": "E15",
+      "canonical": "ALG-0054,0070,0077",
+      "mechanism": "Evidence classes and conflict-safe persistence",
+      "status": "reuse; independent efficacy pending"
+    },
+    {
+      "episode": "E16",
+      "canonical": "ALG-0054,0070,0077",
+      "mechanism": "Deliverable coverage and resumable handoff",
+      "status": "reuse; independent efficacy pending"
+    }
+  ],
+  "source_manifest": {
+    "scope": "current chat, early summary plus visible later messages and receipts",
+    "missing": [
+      "original early screenshots and turns",
+      "historical raw Python stdout and original environment",
+      "skipped tool responses",
+      "independent primary-paper verification"
+    ],
+    "current_repository_blobs": [
+      {
+        "repository": "denis-linux/methodology",
+        "path": "architecture-first-reuse.md",
+        "sha": "82fa3a33267d7e92caa145a3511b9c2c2e2b67ec"
+      },
+      {
+        "repository": "denis-linux/methodology",
+        "path": "recursive-elimination-methodology.md",
+        "sha": "6e2cb8e0c71d499b429297328c71980364e05548"
+      },
+      {
+        "repository": "denis-linux/methodology",
+        "path": "bidirectional-goal-planning.md",
+        "sha": "ecb80c7fa1455cfd6a37f851a71a1ffe953a5f71"
+      },
+      {
+        "repository": "denis-linux/methodology",
+        "path": "life-driven-learning-methodology.md",
+        "sha": "4d79375ab02804f1f00739e2d0d064ba6358eda4"
+      },
+      {
+        "repository": "denis-linux/methodology",
+        "path": "self-developing-intelligence-architecture/README.md",
+        "sha": "8c9c67d5684770bf1ee964f470c28df19f50936c"
+      },
+      {
+        "repository": "denis-linux/methodology",
+        "path": "self-developing-intelligence-architecture/execution-protocol.md",
+        "sha": "aa60cd3b7875af9ef6134f0d9b9aab21f83482cb"
+      },
+      {
+        "repository": "denis-linux/methodology",
+        "path": "self-developing-intelligence-architecture/prototype/controller.py",
+        "sha": "ad6e65e727807f348441b711bdba623260617bb8"
+      },
+      {
+        "repository": "denis-linux/methodology",
+        "path": "self-developing-intelligence-architecture/prototype/test_controller.py",
+        "sha": "b63f98af878cf078ffbd5fb611ad65fcb11d8b04"
+      },
+      {
+        "repository": "denis-linux/methodology",
+        "path": "autonomous-self-developing-intelligence/README.md",
+        "sha": "83de061ada75e6c869324cbc664491a72f6298fe"
+      },
+      {
+        "repository": "denis-linux/methodology",
+        "path": "human-workflow-learning-architecture/README.md",
+        "sha": "1ac1335c360eeb96118bdeb723f35bd392ef5200"
+      },
+      {
+        "repository": "denis-linux/methodology",
+        "path": "research-frontier-discovery.md",
+        "sha": "fccde62b37040224d4a7b853ff56ebbf70046edc"
+      },
+      {
+        "repository": "denis-linux/methodology",
+        "path": "knowledge-frontier-methodology.md",
+        "sha": "af53b11fa0eb15f511fe75b281081d9050418fdf"
+      },
+      {
+        "repository": "denis-linux/methodology",
+        "path": "historical-experience-mining.md",
+        "sha": "5fbef821465aea842bffe50dbdf748f62a40418f"
+      },
+      {
+        "repository": "denis-linux/methodology",
+        "path": "strength-based-role-allocation.md",
+        "sha": "480f8b6c93b1425e9f7d3f18cafee5ecc717201c"
+      },
+      {
+        "repository": "denis-linux/methodology",
+        "path": "object-first-utilization-methodology.md",
+        "sha": "34ecf47e790cb7285ce388d4c79764f7f173b724"
+      },
+      {
+        "repository": "denis-linux/methodology",
+        "path": "experience-decoding-methodology.md",
+        "sha": "7d66bccbfbcaa0ff3407b99fb54f480dc65269be"
+      }
+    ],
+    "prior_record_blob": "af5a0a966589d80206da6a364059dab0ea06a839",
+    "personal_data_policy": "sanitized technical experience only; no original private messages"
+  }
 }
