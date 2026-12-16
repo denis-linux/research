@@ -58,6 +58,12 @@
         "algorithm-mining",
         "transfer",
         "assimilation"
+      ],
+      "deliverables": [
+        "studies/algorithm-library-evolution/conclusions.md",
+        "studies/algorithm-library-evolution/journey.md",
+        "studies/algorithm-library-evolution/roadmap.md",
+        "studies/algorithm-library-evolution/record.json"
       ]
     }
   ]
