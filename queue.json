@@ -200,6 +200,24 @@
           "acceptance": "Pinned 78-row stage and provenance manifest",
           "budget": "bounded; not executed",
           "owner": "next authorized agent or runner"
+        },
+        {
+          "id": "HM-T1",
+          "priority": 2,
+          "action": "Compare ordered-trace versus endpoint extraction on 20 frozen known-mechanism/noise cases",
+          "dependencies": [],
+          "acceptance": "Independent correctness, false causal claims, transfer and full cost",
+          "budget": "bounded pilot, not run",
+          "owner": "next authorized runner"
+        },
+        {
+          "id": "HM-T2",
+          "priority": 2,
+          "action": "Compare local repair versus generator repair on unseen tasks at matched budget",
+          "dependencies": [],
+          "acceptance": "Independent correctness, false causal claims, transfer and full cost",
+          "budget": "bounded pilot, not run",
+          "owner": "next authorized runner"
         }
       ]
     },
