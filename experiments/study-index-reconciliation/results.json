@@ -1,0 +1,105 @@
+{
+  "experiment": "synthetic study-index reconciliation, pure JS evaluated in current tool runtime",
+  "date": "2026-12-17",
+  "scope": "6 synthetic fixtures only; no live concurrent-write injection, no independent evaluator or model benchmark",
+  "baseline": "file-existence-only check",
+  "candidate": "directory/index plus payload/head checks",
+  "checks": [
+    {
+      "id": "missing_index",
+      "injected_fault": true,
+      "detected": true,
+      "naive_detected": false,
+      "write_needed": true,
+      "details": {
+        "missingIndex": [
+          "b"
+        ],
+        "orphanIndex": [],
+        "wrongPayload": [],
+        "staleHead": false
+      },
+      "pass": true
+    },
+    {
+      "id": "orphan_index",
+      "injected_fault": true,
+      "detected": true,
+      "naive_detected": false,
+      "write_needed": true,
+      "details": {
+        "missingIndex": [],
+        "orphanIndex": [
+          "z"
+        ],
+        "wrongPayload": [],
+        "staleHead": false
+      },
+      "pass": true
+    },
+    {
+      "id": "wrong_payload",
+      "injected_fault": true,
+      "detected": true,
+      "naive_detected": false,
+      "write_needed": true,
+      "details": {
+        "missingIndex": [],
+        "orphanIndex": [],
+        "wrongPayload": [
+          "a"
+        ],
+        "staleHead": false
+      },
+      "pass": true
+    },
+    {
+      "id": "stale_branch",
+      "injected_fault": true,
+      "detected": true,
+      "naive_detected": false,
+      "write_needed": true,
+      "details": {
+        "missingIndex": [],
+        "orphanIndex": [],
+        "wrongPayload": [],
+        "staleHead": true
+      },
+      "pass": true
+    },
+    {
+      "id": "missing_payload",
+      "injected_fault": true,
+      "detected": true,
+      "naive_detected": true,
+      "write_needed": true,
+      "details": {
+        "missingIndex": [],
+        "orphanIndex": [],
+        "wrongPayload": [
+          "a"
+        ],
+        "staleHead": false
+      },
+      "pass": true
+    },
+    {
+      "id": "unchanged",
+      "injected_fault": false,
+      "detected": false,
+      "naive_detected": false,
+      "write_needed": false,
+      "details": {
+        "missingIndex": [],
+        "orphanIndex": [],
+        "wrongPayload": [],
+        "staleHead": false
+      },
+      "pass": true
+    }
+  ],
+  "detected_faults": 5,
+  "seeded_faults": 5,
+  "baseline_detected_faults": 1,
+  "unchanged_write": false
+}
