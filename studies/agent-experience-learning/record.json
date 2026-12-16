@@ -21,7 +21,8 @@
     "OEL",
     "EDAE",
     "ALG-0034",
-    "SDL"
+    "SDL",
+    "ALG-0017"
   ],
   "objective": "Preserve growing role-specific experience outside finite context, let learner propose how to receive data, and deliver verified persistent research artifacts with minimal human effort.",
   "success_criteria": [
@@ -544,7 +545,8 @@
   },
   "verification_status": "Historical public files read back; current publication to be verified after writing.",
   "supplementary_retrospectives": [
-    "studies/agent-experience-learning/dialogue-feedback-retrospective.md"
+    "studies/agent-experience-learning/dialogue-feedback-retrospective.md",
+    "studies/agent-experience-learning/second-order-learning-audit.md"
   ],
   "deep_analysis": {
     "path": "studies/agent-experience-learning/hidden-mechanisms.md",
