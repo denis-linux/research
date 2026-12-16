@@ -13,3 +13,7 @@ Compare single CPU LLM with tools, static specialization and adaptive DAG schedu
 
 ## Reuse
 [Resource inventory ALG-0063](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0063.json), [ALG-0070](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0070.json), [ALG-0077](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0077.json), [NCO](https://github.com/denis-linux/methodology/blob/main/neural-computation-offloading.md), [SBRA](https://github.com/denis-linux/methodology/blob/main/strength-based-role-allocation.md), [BDO](https://github.com/denis-linux/methodology/blob/main/bottleneck-driven-optimization.md). No new duplicate methodology or world-novelty claim.
+
+
+## Deep retrospective
+[Hidden mechanisms, counterexamples and transfer tests](hidden-mechanisms.md): 12 local candidates, four compositions, and a cross-level abstraction ladder. These are qualitative interpretations, not 12 new canonical algorithms or independent experimental findings.
