@@ -326,6 +326,108 @@
       "depends_on": [
         9
       ]
+    },
+    {
+      "sequence": 11,
+      "date": "2026-12-17",
+      "objective": "Previous retrospective publication",
+      "starting_state": "previous study revision",
+      "question": "Does the handoff satisfy the current contract and expose transferable mechanisms?",
+      "action": "Previous retrospective publication",
+      "tool": "GitHub connector / literature search where applicable",
+      "parameters": null,
+      "rationale": "Verify deliverable completeness and extract reusable mechanisms",
+      "expected_outcome": "complete evidence-grounded handoff",
+      "actual_outcome": "Three study files and three registry files were written and read back; ALG-0048 and RCCR updated",
+      "evidence_refs": [
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Verify complete manifest, not just individual writes"
+      ],
+      "decision": "extend canonical study without replacing prior history",
+      "next_step": 12,
+      "depends_on": [
+        10
+      ]
+    },
+    {
+      "sequence": 12,
+      "date": "2026-12-17",
+      "objective": "New contract inspection",
+      "starting_state": "previous study revision",
+      "question": "Does the handoff satisfy the current contract and expose transferable mechanisms?",
+      "action": "New contract inspection",
+      "tool": "GitHub connector / literature search where applicable",
+      "parameters": null,
+      "rationale": "Verify deliverable completeness and extract reusable mechanisms",
+      "expected_outcome": "complete evidence-grounded handoff",
+      "actual_outcome": "Two requested Markdown files absent; existing record and journey preserved",
+      "evidence_refs": [
+        "S6"
+      ],
+      "errors": [
+        "missing mandatory files under new contract"
+      ],
+      "lessons": [
+        "Verify complete manifest, not just individual writes"
+      ],
+      "decision": "extend canonical study without replacing prior history",
+      "next_step": 13,
+      "depends_on": [
+        11
+      ]
+    },
+    {
+      "sequence": 13,
+      "date": "2026-12-17",
+      "objective": "Validation preparation",
+      "starting_state": "previous study revision",
+      "question": "Does the handoff satisfy the current contract and expose transferable mechanisms?",
+      "action": "Validation preparation",
+      "tool": "GitHub connector / literature search where applicable",
+      "parameters": null,
+      "rationale": "Verify deliverable completeness and extract reusable mechanisms",
+      "expected_outcome": "complete evidence-grounded handoff",
+      "actual_outcome": "Reuse existing reconciliation experiment and extend to mandatory artifacts",
+      "evidence_refs": [
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Verify complete manifest, not just individual writes"
+      ],
+      "decision": "extend canonical study without replacing prior history",
+      "next_step": 14,
+      "depends_on": [
+        12
+      ]
+    },
+    {
+      "sequence": 14,
+      "date": "2026-12-17",
+      "objective": "Deep mechanism extraction",
+      "starting_state": "previous study revision",
+      "question": "Does the handoff satisfy the current contract and expose transferable mechanisms?",
+      "action": "Deep mechanism extraction",
+      "tool": "GitHub connector / literature search where applicable",
+      "parameters": null,
+      "rationale": "Verify deliverable completeness and extract reusable mechanisms",
+      "expected_outcome": "complete evidence-grounded handoff",
+      "actual_outcome": "Ten candidates saved and read back; literature donors located",
+      "evidence_refs": [
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Verify complete manifest, not just individual writes"
+      ],
+      "decision": "extend canonical study without replacing prior history",
+      "next_step": null,
+      "depends_on": [
+        13
+      ]
     }
   ],
   "environment": {
@@ -544,6 +646,20 @@
       "verified_fix": null,
       "prevention": "source-span and evidence-class gate",
       "regression_test": "UR-T1"
+    },
+    {
+      "symptom": "Two files absent under expanded handoff contract",
+      "reproduction": "fetch conclusions.md and roadmap.md returned 404",
+      "expected": "four mandatory artifacts",
+      "actual": "two existing, two missing",
+      "cause": "previous contract did not explicitly require separate conclusions and roadmap",
+      "cause_confidence": "high for observed mismatch; not a prior contract violation",
+      "attempted_fixes": [
+        "add missing derived views; check registry"
+      ],
+      "verified_fix": null,
+      "prevention": "manifest-based completion gate",
+      "regression_test": "validation-results.json"
     }
   ],
   "alternatives": [
@@ -604,7 +720,8 @@
   "improvement_candidates": [
     "Link primary evidence coverage to canonical source revision",
     "Use known-ground-truth fixtures for publication checks",
-    "Use existing RCCR with LBD donor matching instead of duplicate HCR"
+    "Use existing RCCR with LBD donor matching instead of duplicate HCR",
+    "Executable four-artifact and registry gate; compare to existence-only baseline; keep prompt candidate separate."
   ],
   "human_interventions": [
     "compression request",
@@ -672,21 +789,25 @@
     }
   ],
   "checkpoint": {
-    "phase": "evidence_capture",
+    "phase": "four_artifact_handoff",
     "next": "UR-T1",
     "completed": [
       "available dialogue audit",
       "source artifact readbacks",
-      "canonical donor mapping"
+      "canonical donor mapping",
+      "previous canonical algorithm/methodology update",
+      "deep mechanism extraction"
     ],
     "pending": [
       "primary source validation",
       "independent experiments",
-      "benchmark"
+      "benchmark",
+      "independent publication gate evaluation",
+      "mechanism transfer tests"
     ],
     "scope": "visible current chat only; no private raw transcript"
   },
-  "verification_status": "source readback verified; study publication to be checked externally; scientific claims not independently tested",
+  "verification_status": "Prior artifacts read back; four-artifact validation receipt stored separately; empirical claims remain unvalidated.",
   "journey": [
     {
       "sequence": 1,
@@ -945,6 +1066,108 @@
       "depends_on": [
         9
       ]
+    },
+    {
+      "sequence": 11,
+      "date": "2026-12-17",
+      "objective": "Previous retrospective publication",
+      "starting_state": "previous study revision",
+      "question": "Does the handoff satisfy the current contract and expose transferable mechanisms?",
+      "action": "Previous retrospective publication",
+      "tool": "GitHub connector / literature search where applicable",
+      "parameters": null,
+      "rationale": "Verify deliverable completeness and extract reusable mechanisms",
+      "expected_outcome": "complete evidence-grounded handoff",
+      "actual_outcome": "Three study files and three registry files were written and read back; ALG-0048 and RCCR updated",
+      "evidence_refs": [
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Verify complete manifest, not just individual writes"
+      ],
+      "decision": "extend canonical study without replacing prior history",
+      "next_step": 12,
+      "depends_on": [
+        10
+      ]
+    },
+    {
+      "sequence": 12,
+      "date": "2026-12-17",
+      "objective": "New contract inspection",
+      "starting_state": "previous study revision",
+      "question": "Does the handoff satisfy the current contract and expose transferable mechanisms?",
+      "action": "New contract inspection",
+      "tool": "GitHub connector / literature search where applicable",
+      "parameters": null,
+      "rationale": "Verify deliverable completeness and extract reusable mechanisms",
+      "expected_outcome": "complete evidence-grounded handoff",
+      "actual_outcome": "Two requested Markdown files absent; existing record and journey preserved",
+      "evidence_refs": [
+        "S6"
+      ],
+      "errors": [
+        "missing mandatory files under new contract"
+      ],
+      "lessons": [
+        "Verify complete manifest, not just individual writes"
+      ],
+      "decision": "extend canonical study without replacing prior history",
+      "next_step": 13,
+      "depends_on": [
+        11
+      ]
+    },
+    {
+      "sequence": 13,
+      "date": "2026-12-17",
+      "objective": "Validation preparation",
+      "starting_state": "previous study revision",
+      "question": "Does the handoff satisfy the current contract and expose transferable mechanisms?",
+      "action": "Validation preparation",
+      "tool": "GitHub connector / literature search where applicable",
+      "parameters": null,
+      "rationale": "Verify deliverable completeness and extract reusable mechanisms",
+      "expected_outcome": "complete evidence-grounded handoff",
+      "actual_outcome": "Reuse existing reconciliation experiment and extend to mandatory artifacts",
+      "evidence_refs": [
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Verify complete manifest, not just individual writes"
+      ],
+      "decision": "extend canonical study without replacing prior history",
+      "next_step": 14,
+      "depends_on": [
+        12
+      ]
+    },
+    {
+      "sequence": 14,
+      "date": "2026-12-17",
+      "objective": "Deep mechanism extraction",
+      "starting_state": "previous study revision",
+      "question": "Does the handoff satisfy the current contract and expose transferable mechanisms?",
+      "action": "Deep mechanism extraction",
+      "tool": "GitHub connector / literature search where applicable",
+      "parameters": null,
+      "rationale": "Verify deliverable completeness and extract reusable mechanisms",
+      "expected_outcome": "complete evidence-grounded handoff",
+      "actual_outcome": "Ten candidates saved and read back; literature donors located",
+      "evidence_refs": [
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Verify complete manifest, not just individual writes"
+      ],
+      "decision": "extend canonical study without replacing prior history",
+      "next_step": null,
+      "depends_on": [
+        13
+      ]
     }
   ],
   "roadmaps": {
@@ -958,7 +1181,11 @@
       7,
       8,
       9,
-      10
+      10,
+      11,
+      12,
+      13,
+      14
     ],
     "optimized": [
       "define answer and artifact contract",
@@ -974,5 +1201,29 @@
       "UR-T4",
       "UR-T5"
     ]
+  },
+  "hidden_mechanisms": {
+    "path": "studies/universe-research-evidence-and-workflow/hidden-mechanisms.md",
+    "blob": "de4e38a5f14c237db69505ca4eb38281958a291b",
+    "count": 10,
+    "status": "candidate_unvalidated",
+    "canonical_operators": [
+      "RCCR",
+      "ALG-0048",
+      "ALG-0034",
+      "ALG-0077",
+      "ALG-0025",
+      "ALG-0070",
+      "ALG-0038",
+      "ALG-0007",
+      "ALG-0015",
+      "ALG-0033",
+      "ALG-0053",
+      "ALG-0044",
+      "ALG-0043",
+      "ALG-0017",
+      "SEE"
+    ],
+    "composition_count": 4
   }
 }
