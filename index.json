@@ -212,6 +212,18 @@
         "multi-criteria",
         "decision-interface"
       ]
+    },
+    {
+      "id": "agi-distributed-pipeline-plasticity",
+      "path": "studies/agi-distributed-pipeline-plasticity/README.md",
+      "record": "studies/agi-distributed-pipeline-plasticity/record.json",
+      "journey": "studies/agi-distributed-pipeline-plasticity/journey.md",
+      "status": "qualitative_observations_and_unvalidated_design",
+      "tags": [
+        "AGI",
+        "pipeline",
+        "plasticity"
+      ]
     }
   ]
 }
