@@ -39,3 +39,6 @@ Canonical donors: [SDLF](https://github.com/denis-linux/methodology/blob/main/se
 
 ## Sequential dialogue feedback retrospective (2026-12-17)
 [Ten grounded candidate mechanisms and test plan](dialogue-feedback-retrospective.md): contract delta, independent evidence gates, prefix replay, regression tests, durable state, adapters, experience yield and meta-learning. Qualitative observations only; no independent benchmark. ALG-0034, ALG-0054 and SDL refined without new duplicate IDs.
+
+## Deep retrospective
+[Eight hidden mechanisms](hidden-mechanisms.md) — observations, mechanisms, procedures, limits and tests; [research journey](journey.md) — actual, optimized and future paths. Canonical refinements: ALG-0024, ALG-0075 and SDLF v0.3. All efficacy tests pending.
