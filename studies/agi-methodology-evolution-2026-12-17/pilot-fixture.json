@@ -1,0 +1,67 @@
+{
+  "status": "reconstructed from visible historical code, not original execution log",
+  "train": [
+    [
+      "memory please",
+      "ram"
+    ],
+    [
+      "disk please",
+      "disk"
+    ],
+    [
+      "no memory",
+      "none"
+    ]
+  ],
+  "test": [
+    [
+      "show memory",
+      "ram"
+    ],
+    [
+      "show disk",
+      "disk"
+    ],
+    [
+      "no disk",
+      "none"
+    ],
+    [
+      "weather",
+      "none"
+    ]
+  ],
+  "baseline_rules": {},
+  "candidate_rules": {
+    "memory": "ram",
+    "disk": "disk"
+  },
+  "hardcoded_negation": "no",
+  "reported": {
+    "baseline_correct": 2,
+    "candidate_correct": 4,
+    "total": 4,
+    "unit_tests_passed": 5
+  },
+  "current_recomputation": {
+    "implementation": "JavaScript equivalent of visible route function, not Python original",
+    "correct": [
+      2,
+      4
+    ],
+    "total": 4,
+    "adversarial": [
+      {
+        "input": "not memory",
+        "expected": "none",
+        "actual": "ram"
+      },
+      {
+        "input": "memory disk",
+        "expected": "ambiguous",
+        "actual": "ram"
+      }
+    ]
+  }
+}
