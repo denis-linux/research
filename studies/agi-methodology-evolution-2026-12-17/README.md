@@ -104,3 +104,13 @@ Recomputed the visible routing function in equivalent JavaScript: 2 → 4/4. Thi
 ALG-0034 differential extraction, ALG-0036 cross-domain mining, ALG-0018 novelty, ALG-0054 corpus coverage, ALG-0062 evolution, ALG-0006 selection, ALG-0063 inventory, ALG-0070 persistence, ALG-0077 human effort. No new IDs needed for these mechanisms.
 
 [Record](record.json) · [Next tasks](next-actions.md). No scientific novelty or real LLM learning demonstrated.
+
+
+## Four-artifact research handoff
+
+- [conclusions.md](conclusions.md)
+- [journey.md](journey.md)
+- [roadmap.md](roadmap.md)
+- [record.json](record.json)
+
+Actual journey is separate from proposed optimization. Evidence and empirical limitations are retained; resume from AME-T1. No new canonical algorithm claimed.
