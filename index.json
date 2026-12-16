@@ -47,7 +47,9 @@
         "context",
         "skills",
         "visualization"
-      ]
+      ],
+      "hidden_mechanisms": "studies/agi-functional-context-switching/hidden-mechanisms.md",
+      "journey": "studies/agi-functional-context-switching/journey.md"
     },
     {
       "id": "agi-methodology-evolution-2026-12-17",
