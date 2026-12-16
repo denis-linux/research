@@ -53,14 +53,17 @@
       "id": "agi-methodology-evolution-2026-12-17",
       "path": "studies/agi-methodology-evolution-2026-12-17/README.md",
       "record": "studies/agi-methodology-evolution-2026-12-17/record.json",
-      "status": "partial_evidence_audit",
+      "status": "partial_evidence_handoff",
       "tags": [
         "AGI",
         "experience",
         "skills",
         "frontier",
         "roles"
-      ]
+      ],
+      "conclusions": "studies/agi-methodology-evolution-2026-12-17/conclusions.md",
+      "journey": "studies/agi-methodology-evolution-2026-12-17/journey.md",
+      "roadmap": "studies/agi-methodology-evolution-2026-12-17/roadmap.md"
     },
     {
       "id": "algorithm-library-evolution",
