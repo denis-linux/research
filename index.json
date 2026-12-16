@@ -13,15 +13,40 @@
       ]
     },
     {
-      "id": "cross-domain-discovery-and-evidence",
-      "path": "studies/cross-domain-discovery-and-evidence/README.md",
-      "record": "studies/cross-domain-discovery-and-evidence/record.json",
-      "status": "partial_evidence_design_only",
+      "id": "agi-asm-runtime",
+      "path": "studies/agi-asm-runtime/README.md",
+      "record": "studies/agi-asm-runtime/record.json",
+      "status": "exploratory_measured_cpu_followups_pending",
       "tags": [
-        "discovery",
-        "transfer",
-        "scimon",
-        "evidence"
+        "AGI",
+        "CPU",
+        "ASM",
+        "benchmark",
+        "provenance"
+      ]
+    },
+    {
+      "id": "agi-autonomous-scaling",
+      "path": "studies/agi-autonomous-scaling/README.md",
+      "record": "studies/agi-autonomous-scaling/record.json",
+      "status": "partial_evidence",
+      "tags": [
+        "distributed-agents",
+        "simulation",
+        "research-method"
+      ]
+    },
+    {
+      "id": "agi-functional-context-switching",
+      "path": "studies/agi-functional-context-switching/README.md",
+      "record": "studies/agi-functional-context-switching/record.json",
+      "status": "qualitative_observations_and_unvalidated_design",
+      "tags": [
+        "AGI",
+        "memory",
+        "context",
+        "skills",
+        "visualization"
       ]
     },
     {
@@ -35,18 +60,6 @@
         "skills",
         "frontier",
         "roles"
-      ]
-    },
-    {
-      "id": "universe-research-evidence-and-workflow",
-      "path": "studies/universe-research-evidence-and-workflow/README.md",
-      "record": "studies/universe-research-evidence-and-workflow/record.json",
-      "status": "partial_evidence_design_only",
-      "tags": [
-        "literature-based-discovery",
-        "research-continuation",
-        "evidence-quality",
-        "workflow-automation"
       ]
     },
     {
@@ -64,6 +77,106 @@
         "studies/algorithm-library-evolution/journey.md",
         "studies/algorithm-library-evolution/roadmap.md",
         "studies/algorithm-library-evolution/record.json"
+      ]
+    },
+    {
+      "id": "architecture-explanation",
+      "path": "studies/architecture-explanation/README.md",
+      "record": "studies/architecture-explanation/record.json",
+      "status": "design_only_not_empirically_validated",
+      "tags": [
+        "architecture",
+        "explainability",
+        "pedagogy",
+        "causal-tracing",
+        "documentation"
+      ]
+    },
+    {
+      "id": "constraint-driven-experience-learning",
+      "path": "studies/constraint-driven-experience-learning/README.md",
+      "record": "studies/constraint-driven-experience-learning/record.json",
+      "status": "hypothesis_design_only",
+      "tags": [
+        "constraint-learning",
+        "ablation",
+        "algorithm-generation",
+        "skill-transfer",
+        "controlled-trials"
+      ]
+    },
+    {
+      "id": "cpu-native-intelligence",
+      "path": "studies/cpu-native-intelligence/README.md",
+      "record": "studies/cpu-native-intelligence/record.json",
+      "status": "hypothesis_and_analytic_checks_only",
+      "tags": [
+        "cpu",
+        "scheduling",
+        "neurosymbolic",
+        "resource-awareness"
+      ]
+    },
+    {
+      "id": "cross-domain-discovery-and-evidence",
+      "path": "studies/cross-domain-discovery-and-evidence/README.md",
+      "record": "studies/cross-domain-discovery-and-evidence/record.json",
+      "status": "partial_evidence_design_only",
+      "tags": [
+        "discovery",
+        "transfer",
+        "scimon",
+        "evidence"
+      ]
+    },
+    {
+      "id": "instruction-first-neuroprocessors-and-recovery",
+      "path": "studies/instruction-first-neuroprocessors-and-recovery/README.md",
+      "record": "studies/instruction-first-neuroprocessors-and-recovery/record.json",
+      "status": "partial_evidence",
+      "tags": [
+        "procedural-memory",
+        "routing",
+        "recovery",
+        "backup",
+        "research-audit"
+      ]
+    },
+    {
+      "id": "local-tool-routing-and-passage-retrieval",
+      "path": "studies/local-tool-routing-and-passage-retrieval/README.md",
+      "record": "studies/local-tool-routing-and-passage-retrieval/record.json",
+      "status": "observational; incomplete retrieval artifact",
+      "tags": [
+        "MCP",
+        "routing",
+        "retrieval",
+        "deployment"
+      ]
+    },
+    {
+      "id": "methodology-recommendation-refinement",
+      "path": "studies/methodology-recommendation-refinement/README.md",
+      "record": "studies/methodology-recommendation-refinement/record.json",
+      "status": "publication_verified_empirical_validation_pending",
+      "tags": [
+        "methodologies",
+        "publication-audit",
+        "human-first",
+        "evaluation",
+        "experience-extraction"
+      ]
+    },
+    {
+      "id": "universe-research-evidence-and-workflow",
+      "path": "studies/universe-research-evidence-and-workflow/README.md",
+      "record": "studies/universe-research-evidence-and-workflow/record.json",
+      "status": "partial_evidence_design_only",
+      "tags": [
+        "literature-based-discovery",
+        "research-continuation",
+        "evidence-quality",
+        "workflow-automation"
       ]
     }
   ]
