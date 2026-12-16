@@ -271,6 +271,19 @@
         "methodology-composition",
         "index-coverage"
       ]
+    },
+    {
+      "id": "distributed-context-and-minimal-state-change",
+      "path": "studies/distributed-context-and-minimal-state-change/README.md",
+      "record": "studies/distributed-context-and-minimal-state-change/record.json",
+      "journey": "studies/distributed-context-and-minimal-state-change/journey.md",
+      "status": "qualitative_observations_and_unvalidated_candidates",
+      "tags": [
+        "distributed-context",
+        "abstraction",
+        "minimal-mutation",
+        "experience"
+      ]
     }
   ]
 }
