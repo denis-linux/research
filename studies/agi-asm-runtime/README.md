@@ -7,3 +7,6 @@ Primary data: [measurements.json](measurements.json). Full retrospective and con
 **Transfer:** evaluate component by workload phase, resource budget and end-to-end benefit; negative results can identify a narrower role. Preserve raw sample precision and provenance, and reconcile copied diagrams against canonical invariants before publishing. Do not equate tool generation with weight learning or thread allocation with actual CPU use.
 
 **Next:** matched CPU concurrency and quality, then real routing, GPU and learning tests. No production architecture replacement. The original archive is not published; measurements are allowlisted derivatives. See record for hypotheses, errors, prevention, alternatives and checkpoint.
+
+## Deep experience analysis
+[12 hidden mechanisms and 3 compositions](deep-mechanisms.json): source observations, reconstructed mechanisms, steps, examples, limits, counterexamples and tests. Conditional routing crossover is illustrative only; independent transfer and system experiments remain pending.
