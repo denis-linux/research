@@ -1,0 +1,368 @@
+{
+  "id": "algorithm-library-evolution",
+  "title": "Algorithm library evolution and evidence-grounded transfer",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "partial_evidence_design_only",
+  "tags": [
+    "algorithm-mining",
+    "transfer",
+    "assimilation",
+    "research-memory"
+  ],
+  "related_ids": [
+    "agent-experience-learning"
+  ],
+  "objective": "Extract reusable experience from algorithm-library design and publication; reduce manual continuation without claiming unmeasured intelligence gains.",
+  "success_criteria": [
+    "Trace each episode to evidence class",
+    "Preserve failures and next experiments",
+    "Read back public artifacts"
+  ],
+  "initial_state": "Existing algorithm library and iterative design conversation",
+  "constraints": [
+    "Partial compressed history; no private transcript publication; finite budget"
+  ],
+  "sources": [
+    {
+      "reference": "available current conversation",
+      "provenance": "compressed historical summary plus visible latest tool receipt",
+      "access": "private; sanitized paraphrases only"
+    },
+    {
+      "reference": "https://github.com/denis-linux/algorithm-factory/commit/4ae2637bb7f526d0fa5b24f87b906ff20ec24f8b",
+      "provenance": "visible write and readback receipt",
+      "access": "public repository"
+    }
+  ],
+  "actions": [
+    {
+      "sequence": 1,
+      "episode": "E1",
+      "action": "Separate creation and improvement; bounded geometric compounding, plateau escape and frozen evaluator.",
+      "output": "Design only; prior commits reported in compressed history.",
+      "reference": "ALGORITHM_CREATOR.md; ALGORITHM_IMPROVER.md"
+    },
+    {
+      "sequence": 2,
+      "episode": "E2",
+      "action": "Read indexed algorithms, normalize contracts, explain step reasons, rehearse traces and counterexamples, retrieve compact cards on demand.",
+      "output": "18 seeds reported inspected; no skill benchmark or weight training.",
+      "reference": "ALGORITHM_ASSIMILATOR.md; ALG-0030"
+    },
+    {
+      "sequence": 3,
+      "episode": "E3",
+      "action": "External experience feeds gap-driven extraction, composition, testing and meta-improvement; separate cognition, execution and research.",
+      "output": "14 operators reported added; count is not capability.",
+      "reference": "OPEN_ENDED_INTELLIGENCE_EVOLUTION.md; ALG-0031"
+    },
+    {
+      "sequence": 4,
+      "episode": "E4",
+      "action": "Compare aligned states, infer competing mechanisms, replay and ablate, generalize conditional invariant; image example is illustrative.",
+      "output": "No actual image experiment; endpoints underdetermine mechanism.",
+      "reference": "ALG-0034"
+    },
+    {
+      "sequence": 5,
+      "episode": "E5",
+      "action": "Reuse authorized material, transform parameters/components/relations/mechanism/function/search rules, evaluate prior art and utility.",
+      "output": "Audio example is illustrative; transformation neither proves novelty nor removes rights.",
+      "reference": "ALG-0035"
+    },
+    {
+      "sequence": 6,
+      "episode": "E6",
+      "action": "Mine computer science, mathematics, optimization and other disciplines; sparse donor-target compatibility matrix; use ready catalogs.",
+      "output": "Mass import and transfer experiments not run; rankings qualitative.",
+      "reference": "ALG-0036"
+    },
+    {
+      "sequence": 7,
+      "episode": "E7",
+      "action": "Select source by capability gap, compare representations and null models; separate physical structure from grounded language; transfer only tested mechanisms.",
+      "output": "Design; no demonstrated universal decoding or intelligence gain.",
+      "reference": "ALG-0062"
+    },
+    {
+      "sequence": 8,
+      "episode": "E8",
+      "action": "Automatically choose authorized sources and next bounded experiment; prioritize executable vertical slice when requested.",
+      "output": "Direct tool evidence: version 1.10 commit 4ae2637bb7f526d0fa5b24f87b906ff20ec24f8b; readback verified; seed_unvalidated.",
+      "reference": "ALG-0077"
+    }
+  ],
+  "environment": {
+    "runtime": null,
+    "seed": null
+  },
+  "observations": [
+    "Design only; prior commits reported in compressed history.",
+    "18 seeds reported inspected; no skill benchmark or weight training.",
+    "14 operators reported added; count is not capability.",
+    "No actual image experiment; endpoints underdetermine mechanism.",
+    "Audio example is illustrative; transformation neither proves novelty nor removes rights.",
+    "Mass import and transfer experiments not run; rankings qualitative.",
+    "Design; no demonstrated universal decoding or intelligence gain.",
+    "Direct tool evidence: version 1.10 commit 4ae2637bb7f526d0fa5b24f87b906ff20ec24f8b; readback verified; seed_unvalidated."
+  ],
+  "results": [
+    "Design artifacts and verified latest ALG-0077 publication; no empirical capability measurement"
+  ],
+  "metrics": [
+    {
+      "name": "reported indexed seed count at early stage",
+      "value": 18,
+      "unit": "records",
+      "baseline": null,
+      "sample_size": null,
+      "uncertainty": "historical summary, not current count"
+    },
+    {
+      "name": "reported new operators in E3",
+      "value": 14,
+      "unit": "records",
+      "uncertainty": "historical summary; not intelligence metric"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "ALG-0077 v1.10 persisted",
+      "status": "observed",
+      "evidence": [
+        "4ae2637bb7f526d0fa5b24f87b906ff20ec24f8b"
+      ],
+      "limitations": "Persistence only"
+    },
+    {
+      "statement": "Cross-domain transfer improves unseen task performance",
+      "status": "hypothesis",
+      "evidence": [
+        "E6",
+        "E7"
+      ],
+      "limitations": "No controlled runs"
+    },
+    {
+      "statement": "Two endpoint states uniquely identify actual transformation",
+      "status": "refuted",
+      "evidence": [
+        "E4"
+      ],
+      "limitations": "Logical counterexample: different sequences can yield identical endpoints; not an experimental result"
+    }
+  ],
+  "breakthroughs": [
+    "Treat improvements as donor mechanisms rather than copying surface artifacts",
+    "Separate evidence of skill acquisition from evidence of publication",
+    "Use external source changes to escape search plateau"
+  ],
+  "heuristics": [
+    "Result first; reuse existing mechanisms; change search representation at plateau; conditional transfer; known-ground-truth and null controls"
+  ],
+  "extracted_algorithms": [
+    {
+      "id": "ALG-0034",
+      "inputs": "aligned before/after states",
+      "preconditions": "comparable context",
+      "steps": "delta, competing hypotheses, replay, ablation, transfer",
+      "outputs": "conditional mechanism",
+      "failure_modes": "nonidentifiability"
+    },
+    {
+      "id": "ALG-0062",
+      "inputs": "authorized source and target gap",
+      "preconditions": "independent evaluation",
+      "steps": "represent, discover, ground, validate, transfer, checkpoint",
+      "outputs": "candidate skill",
+      "failure_modes": "false pattern or ungrounded semantics"
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "Historical creation attempts for IDs 0018/0019 collided",
+      "reproduction": "two writers allocate same free ID",
+      "expected": "unique ID",
+      "actual": "creation rejected; existing IDs preserved; new IDs 0020 onward reported",
+      "cause": "concurrent allocation plausible from summary",
+      "cause_confidence": "reported, raw errors unavailable",
+      "attempted_fixes": [
+        "refresh index and preserve existing IDs"
+      ],
+      "verified_fix": "reported readback only",
+      "prevention": "fresh index, collision retry, reconcile index and actual files",
+      "regression_test": "T1"
+    },
+    {
+      "symptom": "Repeated manual continuation and specification expansion",
+      "cause": "workflow may terminate at design milestone instead of requested execution",
+      "cause_confidence": "qualitative",
+      "verified_fix": "ALG-0077 v1.10 saved, efficacy unknown",
+      "prevention": "next ready action and bounded vertical slice",
+      "regression_test": "T2"
+    }
+  ],
+  "alternatives": [
+    "Raw context vs skill cards vs practice",
+    "Random vs compatibility-guided transfer",
+    "Existence-only vs content and index reconciliation"
+  ],
+  "decisions": [
+    "Reuse canonical algorithms rather than duplicate",
+    "Publish sanitized paraphrases not raw dialogue"
+  ],
+  "tradeoffs": [
+    "Coverage vs token cost",
+    "Autonomy vs permission and verification",
+    "Novelty vs reproducibility"
+  ],
+  "counterexamples": [
+    "Nonmonotone predicate invalidates binary search",
+    "Identical endpoints can arise from different operations",
+    "Random noise can appear patterned"
+  ],
+  "transfer_candidates": [
+    "Image delta to code optimization; database indexing to retrieval; cache keys to benchmark reuse; control feedback to search budget"
+  ],
+  "approximation_candidates": [
+    {
+      "variables": "Q0 and per-step relative gain r_i",
+      "domain": "positive comparable metric",
+      "assumptions": "each gain measured against previous version",
+      "validation": "independent matched tests",
+      "uncertainty": "no observed gain series; geometric formula is conditional"
+    }
+  ],
+  "improvement_candidates": [
+    "Reconcile actual directory inventory with index; preserve unrelated study checkpoints",
+    "Run minimal fixtures before adding more specifications"
+  ],
+  "human_interventions": [
+    "Repeated requests to continue, supply examples and save results; exact counts unavailable"
+  ],
+  "automation_candidates": [
+    "GitHub connector, revision-aware retrieval, bounded next-action selection, collision retry"
+  ],
+  "open_questions": [
+    "Does assimilation improve held-out performance?",
+    "Does donor compatibility outperform random transfer?",
+    "Can publication reconciliation prevent lost index entries?"
+  ],
+  "next_actions": [
+    {
+      "id": "T1",
+      "priority": 1,
+      "action": "Run deterministic synthetic publication/index concurrency fixtures: stale SHA, occupied ID, orphan study, unchanged replay; compare existence-only baseline with reconciliation.",
+      "dependencies": [],
+      "acceptance": "All injected inconsistencies detected, no lost entries or duplicate writes; report exact fixture outputs.",
+      "budget": "one bounded session"
+    },
+    {
+      "id": "T2",
+      "priority": 2,
+      "action": "Build known-mechanism before/after pairs and ambiguous/noise controls; compare direct inference with competing-hypothesis replay.",
+      "dependencies": [],
+      "acceptance": "Report mechanism accuracy, abstention, false positives and cost on held-out pairs.",
+      "budget": "20 pairs, fixed seed, proposal"
+    },
+    {
+      "id": "T3",
+      "priority": 3,
+      "action": "Compare raw algorithm context, compact skill cards and cards plus practice on held-out tasks using fixed model and token budget.",
+      "dependencies": [],
+      "acceptance": "Report correctness, transfer, refusals, tokens and latency; no claim of weight learning.",
+      "budget": "20 tasks, 3 seeds, proposal"
+    },
+    {
+      "id": "T4",
+      "priority": 4,
+      "action": "Mine 30 distinct licensed mechanisms from NIST DADS, ACM CALGO and TheAlgorithms; test 20 compatible donor-target pairs against no-transfer and random-transfer controls.",
+      "dependencies": [
+        "T2"
+      ],
+      "acceptance": "Report provenance, matched budgets, positive and negative outcomes, prior art and uncertainty.",
+      "budget": "bounded pilot"
+    }
+  ],
+  "checkpoint": {
+    "next": "T1",
+    "completed": "qualitative extraction",
+    "pending": "empirical tests and raw historical source recovery if authorized"
+  },
+  "verification_status": "historical evidence partial; current publication to be checked by fresh readback",
+  "journey": [
+    {
+      "sequence": 1,
+      "id": "E1",
+      "objective": "Creator/improver",
+      "action": "Separate creation and improvement; bounded geometric compounding, plateau escape and frozen evaluator.",
+      "actual_outcome": "Design only; prior commits reported in compressed history.",
+      "evidence": "ALGORITHM_CREATOR.md; ALGORITHM_IMPROVER.md",
+      "next": "E2"
+    },
+    {
+      "sequence": 2,
+      "id": "E2",
+      "objective": "Assimilation",
+      "action": "Read indexed algorithms, normalize contracts, explain step reasons, rehearse traces and counterexamples, retrieve compact cards on demand.",
+      "actual_outcome": "18 seeds reported inspected; no skill benchmark or weight training.",
+      "evidence": "ALGORITHM_ASSIMILATOR.md; ALG-0030",
+      "next": "E3"
+    },
+    {
+      "sequence": 3,
+      "id": "E3",
+      "objective": "Open-ended intelligence",
+      "action": "External experience feeds gap-driven extraction, composition, testing and meta-improvement; separate cognition, execution and research.",
+      "actual_outcome": "14 operators reported added; count is not capability.",
+      "evidence": "OPEN_ENDED_INTELLIGENCE_EVOLUTION.md; ALG-0031",
+      "next": "E4"
+    },
+    {
+      "sequence": 4,
+      "id": "E4",
+      "objective": "Before/after",
+      "action": "Compare aligned states, infer competing mechanisms, replay and ablate, generalize conditional invariant; image example is illustrative.",
+      "actual_outcome": "No actual image experiment; endpoints underdetermine mechanism.",
+      "evidence": "ALG-0034",
+      "next": "E5"
+    },
+    {
+      "sequence": 5,
+      "id": "E5",
+      "objective": "Transformational novelty",
+      "action": "Reuse authorized material, transform parameters/components/relations/mechanism/function/search rules, evaluate prior art and utility.",
+      "actual_outcome": "Audio example is illustrative; transformation neither proves novelty nor removes rights.",
+      "evidence": "ALG-0035",
+      "next": "E6"
+    },
+    {
+      "sequence": 6,
+      "id": "E6",
+      "objective": "Cross-domain mining",
+      "action": "Mine computer science, mathematics, optimization and other disciplines; sparse donor-target compatibility matrix; use ready catalogs.",
+      "actual_outcome": "Mass import and transfer experiments not run; rankings qualitative.",
+      "evidence": "ALG-0036",
+      "next": "E7"
+    },
+    {
+      "sequence": 7,
+      "id": "E7",
+      "objective": "Universal experience",
+      "action": "Select source by capability gap, compare representations and null models; separate physical structure from grounded language; transfer only tested mechanisms.",
+      "actual_outcome": "Design; no demonstrated universal decoding or intelligence gain.",
+      "evidence": "ALG-0062",
+      "next": "E8"
+    },
+    {
+      "sequence": 8,
+      "id": "E8",
+      "objective": "Interaction minimization",
+      "action": "Automatically choose authorized sources and next bounded experiment; prioritize executable vertical slice when requested.",
+      "actual_outcome": "Direct tool evidence: version 1.10 commit 4ae2637bb7f526d0fa5b24f87b906ff20ec24f8b; readback verified; seed_unvalidated.",
+      "evidence": "ALG-0077",
+      "next": "T1"
+    }
+  ]
+}
