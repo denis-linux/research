@@ -1,0 +1,112 @@
+[
+  {
+    "id": "missing_index",
+    "actualDirs": [
+      "a",
+      "b"
+    ],
+    "indexIds": [
+      "a"
+    ],
+    "expectedPayload": {
+      "a": "ok",
+      "b": "ok"
+    },
+    "readback": {
+      "a": "ok",
+      "b": "ok"
+    },
+    "expectedHead": "H1",
+    "currentHead": "H1",
+    "fault": true
+  },
+  {
+    "id": "orphan_index",
+    "actualDirs": [
+      "a"
+    ],
+    "indexIds": [
+      "a",
+      "z"
+    ],
+    "expectedPayload": {
+      "a": "ok"
+    },
+    "readback": {
+      "a": "ok"
+    },
+    "expectedHead": "H1",
+    "currentHead": "H1",
+    "fault": true
+  },
+  {
+    "id": "wrong_payload",
+    "actualDirs": [
+      "a"
+    ],
+    "indexIds": [
+      "a"
+    ],
+    "expectedPayload": {
+      "a": "ok"
+    },
+    "readback": {
+      "a": "wrong"
+    },
+    "expectedHead": "H1",
+    "currentHead": "H1",
+    "fault": true
+  },
+  {
+    "id": "stale_branch",
+    "actualDirs": [
+      "a"
+    ],
+    "indexIds": [
+      "a"
+    ],
+    "expectedPayload": {
+      "a": "ok"
+    },
+    "readback": {
+      "a": "ok"
+    },
+    "expectedHead": "H1",
+    "currentHead": "H2",
+    "fault": true
+  },
+  {
+    "id": "missing_payload",
+    "actualDirs": [
+      "a"
+    ],
+    "indexIds": [
+      "a"
+    ],
+    "expectedPayload": {
+      "a": "ok"
+    },
+    "readback": {},
+    "expectedHead": "H1",
+    "currentHead": "H1",
+    "fault": true
+  },
+  {
+    "id": "unchanged",
+    "actualDirs": [
+      "a"
+    ],
+    "indexIds": [
+      "a"
+    ],
+    "expectedPayload": {
+      "a": "ok"
+    },
+    "readback": {
+      "a": "ok"
+    },
+    "expectedHead": "H1",
+    "currentHead": "H1",
+    "fault": false
+  }
+]
