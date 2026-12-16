@@ -668,5 +668,223 @@
       }
     ],
     "validation": "No independent efficacy measurements; existing algorithms reused; T1–T4 remain pending"
+  },
+  "second_order_audit": {
+    "scope": "Second-order audit; synthetic examples only, no private source text",
+    "status": "logical candidates and executed synthetic fixtures, no independent efficacy benchmark",
+    "candidates": [
+      {
+        "id": "M1",
+        "observation": "A repeated audit may have unchanged evidence but changed requirements.",
+        "mechanism": "Separate evidence delta from contract delta and derived interpretations.",
+        "principle": "Recompute only invalidated conclusions.",
+        "steps": [
+          "Freeze source and contract",
+          "Compare both with previous audit",
+          "Recheck affected conclusions",
+          "Do not increment independent evidence count"
+        ],
+        "application": "Incremental learning, build systems, compliance",
+        "counterexample": "A new constraint can invalidate an unchanged result.",
+        "test": "Four combinations of source and contract changes",
+        "existing": "ALG-0075"
+      },
+      {
+        "id": "M2",
+        "observation": "Concurrent changes can invalidate a previously valid write.",
+        "mechanism": "Three-way semantic merge distinguishes independent changes, identical changes and conflicting intent.",
+        "principle": "Preserve concurrent progress without silently resolving incompatible goals.",
+        "steps": [
+          "Keep base",
+          "Read latest",
+          "Compare intended delta per key",
+          "Merge disjoint or identical changes",
+          "Stop on incompatible same-key changes",
+          "Verify"
+        ],
+        "application": "Shared plans, knowledge graphs, distributed agents",
+        "counterexample": "Different keys can still violate a cross-key invariant.",
+        "test": "Four executed synthetic fixtures; cross-key invariant remains untested",
+        "existing": "ALG-0070"
+      },
+      {
+        "id": "M3",
+        "observation": "An audit can itself create work and duplicate interpretations.",
+        "mechanism": "Audit has marginal cost and diminishing informational return.",
+        "principle": "Optimize net verified value rather than number of reviews.",
+        "steps": [
+          "Define marginal gain and cost",
+          "Compare with existing record",
+          "Prioritize new evidence",
+          "Stop when no actionable delta"
+        ],
+        "application": "Learning, code review, research",
+        "counterexample": "Mandatory safety review may be required despite low expected gain.",
+        "test": "Matched repeated audits with and without stopping rule",
+        "existing": "ALG-0077, EEA"
+      },
+      {
+        "id": "M4",
+        "observation": "Individual checks can pass without joint consistency.",
+        "mechanism": "Composition requires cross-component invariants at a compatible revision.",
+        "principle": "Verify relationships, not merely objects.",
+        "steps": [
+          "List dependencies",
+          "Freeze revision",
+          "Check each object",
+          "Check joint invariants",
+          "Record remaining uncertainty"
+        ],
+        "application": "Software releases, budgets, scientific synthesis",
+        "counterexample": "Independent checks suffice for genuinely independent components.",
+        "test": "Mixed-revision and conflicting-dependency fixtures",
+        "existing": "ALG-0070,0075"
+      },
+      {
+        "id": "M5",
+        "observation": "A derived explanation can be mistaken for a new observation.",
+        "mechanism": "Evidence lineage prevents recursive amplification of confidence.",
+        "principle": "Count independent sources, not repeated descriptions.",
+        "steps": [
+          "Assign source lineage",
+          "Mark derivations",
+          "Group dependent claims",
+          "Seek independent tests",
+          "Update confidence only on new evidence"
+        ],
+        "application": "Literature review, decision-making, AI memory",
+        "counterexample": "Independent replication is genuinely new evidence.",
+        "test": "Repeated paraphrases versus independent observations",
+        "existing": "ALG-0075, EEA"
+      }
+    ],
+    "fixture": {
+      "method": "Executed JavaScript in-memory three-way scalar-key merge versus stale-base overwrite; four authored cases, not independent holdout",
+      "cases": [
+        {
+          "id": "F1",
+          "base": {
+            "a": 1,
+            "b": 1
+          },
+          "latest": {
+            "a": 1,
+            "b": 2
+          },
+          "delta": {
+            "a": 2
+          },
+          "expect": {
+            "a": 2,
+            "b": 2
+          }
+        },
+        {
+          "id": "F2",
+          "base": {
+            "a": 1
+          },
+          "latest": {
+            "a": 2
+          },
+          "delta": {
+            "a": 3
+          },
+          "conflict": true
+        },
+        {
+          "id": "F3",
+          "base": {
+            "a": 1
+          },
+          "latest": {
+            "a": 2
+          },
+          "delta": {
+            "a": 2
+          },
+          "expect": {
+            "a": 2
+          }
+        },
+        {
+          "id": "F4",
+          "base": {
+            "a": 1
+          },
+          "latest": {
+            "a": 1,
+            "b": 2
+          },
+          "delta": {
+            "c": 3
+          },
+          "expect": {
+            "a": 1,
+            "b": 2,
+            "c": 3
+          }
+        }
+      ],
+      "results": [
+        {
+          "id": "F1",
+          "expected": {
+            "a": 2,
+            "b": 2
+          },
+          "actual": {
+            "out": {
+              "a": 2,
+              "b": 2
+            }
+          },
+          "pass": true,
+          "naive_pass": false
+        },
+        {
+          "id": "F2",
+          "expected": "conflict",
+          "actual": {
+            "conflict": true
+          },
+          "pass": true,
+          "naive_pass": false
+        },
+        {
+          "id": "F3",
+          "expected": {
+            "a": 2
+          },
+          "actual": {
+            "out": {
+              "a": 2
+            }
+          },
+          "pass": true,
+          "naive_pass": true
+        },
+        {
+          "id": "F4",
+          "expected": {
+            "a": 1,
+            "b": 2,
+            "c": 3
+          },
+          "actual": {
+            "out": {
+              "a": 1,
+              "b": 2,
+              "c": 3
+            }
+          },
+          "pass": true,
+          "naive_pass": false
+        }
+      ],
+      "pass": 4,
+      "baseline_pass": 1,
+      "limitations": "No actual concurrent Git operation, nested objects, deletion, cross-key constraints or runtime integration tested."
+    }
   }
 }
