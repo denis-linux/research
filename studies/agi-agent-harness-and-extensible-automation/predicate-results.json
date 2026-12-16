@@ -1,0 +1,52 @@
+{
+  "scope": "Executed synthetic empty-file Bash predicate fixture only; not full dispatcher or deployment",
+  "cases": [
+    {
+      "scenario": "empty",
+      "names": [],
+      "broad": 0,
+      "strict": 0,
+      "mismatch": false
+    },
+    {
+      "scenario": "malformed",
+      "names": [
+        "1junk-install-example.sh"
+      ],
+      "broad": 1,
+      "strict": 0,
+      "mismatch": true
+    },
+    {
+      "scenario": "valid",
+      "names": [
+        "1-install-example.sh",
+        "10-install-example.sh",
+        "2-install-example.sh"
+      ],
+      "broad": 3,
+      "strict": 3,
+      "mismatch": false,
+      "order": [
+        "1-install-example.sh",
+        "2-install-example.sh",
+        "10-install-example.sh"
+      ]
+    },
+    {
+      "scenario": "mixed",
+      "names": [
+        "1junk-install-example.sh",
+        "2-install-example.sh"
+      ],
+      "excludedSymlink": "3-install-example.sh",
+      "broad": 2,
+      "strict": 1,
+      "mismatch": false,
+      "order": [
+        "2-install-example.sh"
+      ]
+    }
+  ],
+  "observed_counterexamples": 1
+}
