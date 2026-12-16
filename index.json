@@ -11,6 +11,18 @@
         "representation-selection",
         "publication-verification"
       ]
+    },
+    {
+      "id": "cross-domain-discovery-and-evidence",
+      "path": "studies/cross-domain-discovery-and-evidence/README.md",
+      "record": "studies/cross-domain-discovery-and-evidence/record.json",
+      "status": "partial_evidence_design_only",
+      "tags": [
+        "discovery",
+        "transfer",
+        "scimon",
+        "evidence"
+      ]
     }
   ]
 }
