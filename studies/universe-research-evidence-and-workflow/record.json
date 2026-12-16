@@ -1,0 +1,978 @@
+{
+  "id": "universe-research-evidence-and-workflow",
+  "title": "Universe Research: evidence boundaries, historical constraint removal and workflow audit",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "partial_evidence_design_only",
+  "tags": [
+    "literature-based-discovery",
+    "research-continuation",
+    "evidence-quality",
+    "workflow-automation"
+  ],
+  "related_ids": [
+    "ALG-0077",
+    "ALG-0048",
+    "ALG-0034",
+    "RCCR",
+    "SEE"
+  ],
+  "objective": "Preserve transferable public research and workflow experience without copying sensitive dialogue; distinguish actual repository outcomes from proposals.",
+  "success_criteria": [
+    "canonical source links and evidence classes",
+    "available chronology and three roadmaps",
+    "negative outcomes and unknowns retained",
+    "deduplication and verified persistence",
+    "resumable tasks"
+  ],
+  "initial_state": "Existing Universe Research documents and prior audit versions; no experimental datasets or independent evaluation provided.",
+  "constraints": [
+    "No private raw dialogue or personal data",
+    "No invented metrics",
+    "No claims of hidden intentional messages or survival after death",
+    "No claim of exhaustive literature coverage"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://github.com/denis-linux/universe-research/blob/bf6a3f51d88f309397bbcf45150afd94239a5183/research-evidence-atlas.md",
+      "blob": "bdc4861c1f4c3aab02d71f8787bae085fbb3ae20",
+      "class": "repository artifact, readback; bibliography not independently revalidated"
+    },
+    {
+      "id": "S2",
+      "url": "https://github.com/denis-linux/universe-research/blob/26acf33394163291ba31421a1b700b1ae2948c6d/universe-navigator-research.md",
+      "blob": "099fc5acfebfe26a8097067fed533b38308312af",
+      "class": "repository artifact, readback; proposed design"
+    },
+    {
+      "id": "S3",
+      "url": "https://github.com/denis-linux/universe-research/blob/a8b34210fd882825a21e84d60d51407309371185/research-results-2026-12-15.md",
+      "blob": "e16b0d915db061d39578d94944e776bba0f6db99",
+      "class": "repository artifact, readback; historical dated summary"
+    },
+    {
+      "id": "S4",
+      "url": "https://github.com/denis-linux/algorithm-factory/blob/4a88fc513538a7af168b8948c0c29214da83ffa1/algorithms/ALG-0077.json",
+      "class": "prior exact readback in visible tool trace"
+    },
+    {
+      "id": "S5",
+      "url": "https://github.com/denis-linux/methodology/blob/main/research-continuation-constraint-removal.md",
+      "blob": "5be1d16afbaf46d1840f8fa01cd4ee0d8e8c189d",
+      "class": "existing methodology; not empirical validation"
+    },
+    {
+      "id": "S6",
+      "url": null,
+      "class": "available conversation; sanitized derived trace only; private original not published; no other chats inspected"
+    }
+  ],
+  "actions": [
+    {
+      "sequence": 1,
+      "date": null,
+      "objective": "Frame",
+      "starting_state": "existing research corpus",
+      "question": "Frame",
+      "action": "Review Plato and related philosophical/empirical literature",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Avoid treating philosophical analogies as empirical confirmation",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Conceptual map and bibliography; no new measurements",
+      "evidence_refs": [
+        "S1",
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Avoid treating philosophical analogies as empirical confirmation"
+      ],
+      "decision": "Avoid treating philosophical analogies as empirical confirmation",
+      "next_step": 2,
+      "depends_on": []
+    },
+    {
+      "sequence": 2,
+      "date": null,
+      "objective": "Operationalize",
+      "starting_state": "Conceptual map and bibliography; no new measurements",
+      "question": "Operationalize",
+      "action": "Convert broad questions into a practical decision-support objective",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Observable feedback does not imply intentional communication",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Multiple criteria and proposed navigator; no executable system",
+      "evidence_refs": [
+        "S2",
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Observable feedback does not imply intentional communication"
+      ],
+      "decision": "Observable feedback does not imply intentional communication",
+      "next_step": 3,
+      "depends_on": [
+        1
+      ]
+    },
+    {
+      "sequence": 3,
+      "date": null,
+      "objective": "Persist",
+      "starting_state": "Multiple criteria and proposed navigator; no executable system",
+      "question": "Persist",
+      "action": "Create navigator document and update project README through GitHub",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Direct connector avoids manual git",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Commit 26acf33394163291ba31421a1b700b1ae2948c6d; readback observed",
+      "evidence_refs": [
+        "S2"
+      ],
+      "errors": [],
+      "lessons": [
+        "Direct connector avoids manual git"
+      ],
+      "decision": "Direct connector avoids manual git",
+      "next_step": 4,
+      "depends_on": [
+        2
+      ]
+    },
+    {
+      "sequence": 4,
+      "date": null,
+      "objective": "Discover",
+      "starting_state": "Commit 26acf33394163291ba31421a1b700b1ae2948c6d; readback observed",
+      "question": "Discover",
+      "action": "Propose historical constraint removal and search for existing analogues",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Check later work and reproduce baseline before novelty claim",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "LBD, literature resurrection, citation graphs, RCCR; existing code candidates untested",
+      "evidence_refs": [
+        "S1",
+        "S5"
+      ],
+      "errors": [],
+      "lessons": [
+        "Check later work and reproduce baseline before novelty claim"
+      ],
+      "decision": "Check later work and reproduce baseline before novelty claim",
+      "next_step": 5,
+      "depends_on": [
+        3
+      ]
+    },
+    {
+      "sequence": 5,
+      "date": null,
+      "objective": "Persist atlas",
+      "starting_state": "LBD, literature resurrection, citation graphs, RCCR; existing code candidates untested",
+      "question": "Persist atlas",
+      "action": "Create atlas and link it from README",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Do not conflate source inventory with full literature coverage",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Commit bf6a3f51d88f309397bbcf45150afd94239a5183; readback observed",
+      "evidence_refs": [
+        "S1"
+      ],
+      "errors": [],
+      "lessons": [
+        "Do not conflate source inventory with full literature coverage"
+      ],
+      "decision": "Do not conflate source inventory with full literature coverage",
+      "next_step": 6,
+      "depends_on": [
+        4
+      ]
+    },
+    {
+      "sequence": 6,
+      "date": null,
+      "objective": "Compress",
+      "starting_state": "Commit bf6a3f51d88f309397bbcf45150afd94239a5183; readback observed",
+      "question": "Compress",
+      "action": "Long synthesis prompted a shorter synthesis request",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Separate evidence store from concise answer view",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Question/answer table delivered; reading time not measured",
+      "evidence_refs": [
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Separate evidence store from concise answer view"
+      ],
+      "decision": "Separate evidence store from concise answer view",
+      "next_step": 7,
+      "depends_on": [
+        5
+      ]
+    },
+    {
+      "sequence": 7,
+      "date": null,
+      "objective": "Snapshot",
+      "starting_state": "Question/answer table delivered; reading time not measured",
+      "question": "Snapshot",
+      "action": "Separate request to save concise result",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Resolve authoritative current date before new snapshot; preserve original history",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Commit a8b34210fd882825a21e84d60d51407309371185; date used 15 Dec despite system date 17 Dec; current readback confirmed",
+      "evidence_refs": [
+        "S3",
+        "S6"
+      ],
+      "errors": [
+        "stale snapshot date"
+      ],
+      "lessons": [
+        "Resolve authoritative current date before new snapshot; preserve original history"
+      ],
+      "decision": "Resolve authoritative current date before new snapshot; preserve original history",
+      "next_step": 8,
+      "depends_on": [
+        6
+      ]
+    },
+    {
+      "sequence": 8,
+      "date": null,
+      "objective": "Audit",
+      "starting_state": "Commit a8b34210fd882825a21e84d60d51407309371185; date used 15 Dec despite system date 17 Dec; current readback confirmed",
+      "question": "Audit",
+      "action": "Read algorithm rules and update ALG-0077",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Candidate changes only, no independent efficacy benchmark",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "v1.3 commit 4a88fc513538a7af168b8948c0c29214da83ffa1 with exact readback",
+      "evidence_refs": [
+        "S4",
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Candidate changes only, no independent efficacy benchmark"
+      ],
+      "decision": "Candidate changes only, no independent efficacy benchmark",
+      "next_step": 9,
+      "depends_on": [
+        7
+      ]
+    },
+    {
+      "sequence": 9,
+      "date": null,
+      "objective": "Repeat audit",
+      "starting_state": "v1.3 commit 4a88fc513538a7af168b8948c0c29214da83ffa1 with exact readback",
+      "question": "Repeat audit",
+      "action": "Attempt another update after reading v1.4",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Concurrent update is not a failure of data integrity; reconcile missing intent rather than stop prematurely",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Fresh read found v1.5; stopped before write; no merge or verification of proposed delta",
+      "evidence_refs": [
+        "S6"
+      ],
+      "errors": [
+        "unreconciled concurrent revision"
+      ],
+      "lessons": [
+        "Concurrent update is not a failure of data integrity; reconcile missing intent rather than stop prematurely"
+      ],
+      "decision": "Concurrent update is not a failure of data integrity; reconcile missing intent rather than stop prematurely",
+      "next_step": 10,
+      "depends_on": [
+        8
+      ]
+    },
+    {
+      "sequence": 10,
+      "date": null,
+      "objective": "Extract",
+      "starting_state": "Fresh read found v1.5; stopped before write; no merge or verification of proposed delta",
+      "question": "Extract",
+      "action": "Read research protocol, index, relevant existing algorithm and methodology records; inspect current artifact versions",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Reuse canonical records; improve only distinct evidence gate",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Existing RCCR and ALG-0077 v1.12 already cover most proposed rules",
+      "evidence_refs": [
+        "S5",
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Reuse canonical records; improve only distinct evidence gate"
+      ],
+      "decision": "Reuse canonical records; improve only distinct evidence gate",
+      "next_step": null,
+      "depends_on": [
+        9
+      ]
+    }
+  ],
+  "environment": {
+    "hardware": null,
+    "software": "GitHub connector; conversational synthesis",
+    "seed": null,
+    "configuration": null
+  },
+  "observations": [
+    "Separate compression and save requests occurred",
+    "Fresh revision check prevented stale overwrite",
+    "Existing RCCR is semantic equivalent of proposed HCR"
+  ],
+  "results": [
+    "Three source documents exist and were read back",
+    "ALG-0077 v1.3 exact readback observed in prior trace",
+    "No new physics, psychology or ML experiment executed"
+  ],
+  "metrics": {
+    "sample_size": null,
+    "baseline": null,
+    "uncertainty": "qualitative single-dialogue audit; no timing or controlled comparisons",
+    "raw_data_refs": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "units": null
+  },
+  "claims": [
+    {
+      "statement": "LBD and RCCR provide candidate mechanisms for continuing documented research",
+      "evidence_refs": [
+        "S1",
+        "S5"
+      ],
+      "status": "hypothesis",
+      "limitations": "original literature and implementations not revalidated here"
+    },
+    {
+      "statement": "Repository artifact creation and readback occurred",
+      "evidence_refs": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "status": "observed",
+      "limitations": "persistence not scientific validity"
+    },
+    {
+      "statement": "Observable outcome feedback can inform decision support; intentional external messages and postmortem transfer are not established",
+      "evidence_refs": [
+        "S1",
+        "S2"
+      ],
+      "status": "hypothesis",
+      "limitations": "engineering design boundary; no test of metaphysical claims"
+    },
+    {
+      "statement": "A separate concise summary request followed long output",
+      "evidence_refs": [
+        "S6"
+      ],
+      "status": "observed",
+      "limitations": "no reading-time measurement"
+    }
+  ],
+  "breakthroughs": [
+    "Find existing research operators before naming a new methodology; HCR maps to RCCR",
+    "Distinguish artifact persistence, source verification and independent scientific reproduction",
+    "Optimize user reading and coordination, not only tool execution"
+  ],
+  "heuristics": [
+    "Start from documented limitations and check forward citations",
+    "Use a canonical evidence store and concise derived view",
+    "Treat repeated requests as potential workflow defects, not evidence of user fault",
+    "Separate observable feedback from inferred intent"
+  ],
+  "extracted_algorithms": [
+    {
+      "name": "constraint-to-capability matching",
+      "canonical": "RCCR",
+      "inputs": [
+        "documented limitation",
+        "current capabilities",
+        "later literature"
+      ],
+      "preconditions": [
+        "authorized sources",
+        "reproducible baseline"
+      ],
+      "steps": [
+        "extract exact constraint",
+        "check later work",
+        "match capability",
+        "reproduce",
+        "test"
+      ],
+      "outputs": [
+        "candidate experiment or no-go"
+      ],
+      "failure_modes": [
+        "already solved",
+        "unknown cause",
+        "physical or ethical limit",
+        "unverified baseline"
+      ]
+    },
+    {
+      "name": "publication reconciliation",
+      "canonical": "ALG-0077 / ALG-0070",
+      "inputs": [
+        "expected artifact",
+        "current SHA",
+        "authorized scope"
+      ],
+      "preconditions": [
+        "write permission"
+      ],
+      "steps": [
+        "read current",
+        "merge semantic delta",
+        "write conditionally",
+        "read back",
+        "report actual status"
+      ],
+      "outputs": [
+        "verified receipt or blocker"
+      ],
+      "failure_modes": [
+        "concurrent update",
+        "missing payload",
+        "wrong date"
+      ]
+    },
+    {
+      "name": "evidence-tiered synthesis",
+      "canonical": "SEE / ALG-0025",
+      "inputs": [
+        "questions",
+        "claims",
+        "source registry"
+      ],
+      "preconditions": [
+        "known source coverage"
+      ],
+      "steps": [
+        "classify evidence",
+        "answer each question",
+        "compress view",
+        "link canonical details"
+      ],
+      "outputs": [
+        "concise answer matrix"
+      ],
+      "failure_modes": [
+        "lost caveats",
+        "unsupported citations",
+        "omitted questions"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "Overlong synthesis required another request",
+      "reproduction": "long answer followed by explicit compression request",
+      "expected": "concise decision-ready synthesis",
+      "actual": "extra turn",
+      "cause": "output granularity mismatch",
+      "cause_confidence": "medium",
+      "attempted_fixes": [
+        "short matrix"
+      ],
+      "verified_fix": "matrix delivered; benefit not measured",
+      "prevention": "retain output contract",
+      "regression_test": "UR-T4 plus compare answer coverage"
+    },
+    {
+      "symptom": "Snapshot dated 15 Dec instead of current system date 17 Dec",
+      "reproduction": "historical date reused in new filename",
+      "expected": "current authoritative date",
+      "actual": "historical snapshot date",
+      "cause": "likely stale context selection",
+      "cause_confidence": "medium",
+      "attempted_fixes": [],
+      "verified_fix": null,
+      "prevention": "clock and date preflight; preserve historical artifact",
+      "regression_test": "UR-T4"
+    },
+    {
+      "symptom": "Repeated audit stopped at concurrent version change",
+      "reproduction": "initial v1.4, fresh v1.5",
+      "expected": "reconcile missing semantic delta",
+      "actual": "safe stop without checking delta",
+      "cause": "revision conflict handling incomplete at that time",
+      "cause_confidence": "high for observed behavior; inferred cause",
+      "attempted_fixes": [
+        "fresh read"
+      ],
+      "verified_fix": "later ALG-0077 includes semantic rebase rule; efficacy untested",
+      "prevention": "bounded re-read and merge or verified no-change",
+      "regression_test": "UR-T4"
+    },
+    {
+      "symptom": "Prior bibliography presented as broad research coverage",
+      "reproduction": "source lists without independently reproduced retrieval logs",
+      "expected": "claim-specific source verification",
+      "actual": "bibliography candidates with partial coverage",
+      "cause": "missing evidence manifest",
+      "cause_confidence": "medium",
+      "attempted_fixes": [
+        "explicit caveats"
+      ],
+      "verified_fix": null,
+      "prevention": "source-span and evidence-class gate",
+      "regression_test": "UR-T1"
+    }
+  ],
+  "alternatives": [
+    "manual review versus LBD-assisted retrieval",
+    "new methodology versus reuse RCCR",
+    "full repeated audit versus delta audit"
+  ],
+  "decisions": [
+    "reuse existing RCCR and SEE",
+    "preserve historical snapshot rather than silently rename",
+    "no raw private transcript"
+  ],
+  "tradeoffs": [
+    "compression versus completeness",
+    "automation versus verification cost",
+    "broad search versus bounded coverage"
+  ],
+  "counterexamples": [
+    "more iterations do not establish novelty",
+    "more income does not establish universal value",
+    "same observed outcome may have different causes",
+    "file existence does not prove correct content"
+  ],
+  "transfer_candidates": [
+    {
+      "domain": "software optimization",
+      "mechanism": "historical constraint removal",
+      "limit": "reproduce old baseline and hardware conditions"
+    },
+    {
+      "domain": "scientific literature",
+      "mechanism": "citation graph and limitation extraction",
+      "limit": "publication bias and access gaps"
+    },
+    {
+      "domain": "agent orchestration",
+      "mechanism": "semantic merge and no-op",
+      "limit": "authorization and concurrent edits"
+    },
+    {
+      "domain": "decision support",
+      "mechanism": "prospective multi-criteria forecasts",
+      "limit": "uncertain causal effects and user autonomy"
+    }
+  ],
+  "approximation_candidates": [
+    {
+      "variables": [
+        "predicted probability p",
+        "binary outcome y"
+      ],
+      "domain": "prospective ordinary decisions",
+      "assumptions": "predefined outcome and time horizon",
+      "validation": "Brier score mean squared error against base rate",
+      "uncertainty": "no dataset or measured performance"
+    }
+  ],
+  "improvement_candidates": [
+    "Link primary evidence coverage to canonical source revision",
+    "Use known-ground-truth fixtures for publication checks",
+    "Use existing RCCR with LBD donor matching instead of duplicate HCR"
+  ],
+  "human_interventions": [
+    "compression request",
+    "separate save request",
+    "repeat audit request"
+  ],
+  "automation_candidates": [
+    "GitHub connector and SHA compare",
+    "OpenAlex citation graph",
+    "existing ALG-0077 task ledger and semantic rebase",
+    "existing SEE source registry"
+  ],
+  "open_questions": [
+    "Which cited papers actually support each claim?",
+    "Which historical constraints remain unresolved?",
+    "Can LBD improve held-out discovery?",
+    "Can workflow safeguards reduce turns without degrading accuracy?"
+  ],
+  "next_actions": [
+    {
+      "id": "UR-T1",
+      "priority": 1,
+      "action": "Audit every bibliography entry in S1 against DOI/PMID and original title, abstract/full text, retraction status and evidence class; record exact spans and invalid links.",
+      "dependencies": [],
+      "acceptance": "Every included claim has matching primary evidence or explicit unresolved status; no fabricated citation.",
+      "budget": "one bounded literature pass"
+    },
+    {
+      "id": "UR-T2",
+      "priority": 2,
+      "action": "Compare RCCR and ordinary gap search on a frozen set of 30 public papers; independently label documented constraints, later solutions and feasibility.",
+      "dependencies": [
+        "UR-T1"
+      ],
+      "acceptance": "Report precision, coverage, cost and uncertainty; no novelty claim without current prior art and experimental result.",
+      "budget": "pilot, not executed"
+    },
+    {
+      "id": "UR-T3",
+      "priority": 3,
+      "action": "Run a small reproducible LBD benchmark using a pinned public implementation and time-split corpus; compare lexical baseline and graph method.",
+      "dependencies": [
+        "UR-T1"
+      ],
+      "acceptance": "Record source license, environment, held-out metrics, failed runs, cost and reproducibility.",
+      "budget": "one pilot session"
+    },
+    {
+      "id": "UR-T4",
+      "priority": 4,
+      "action": "Test research publication gate on synthetic stale-date, incomplete citation, wrong-content, concurrent-write and no-change fixtures; compare existence-only baseline.",
+      "dependencies": [],
+      "acceptance": "Detect seeded defects without publishing private text or duplicate writes; report false positives and manual interactions.",
+      "budget": "one bounded session"
+    },
+    {
+      "id": "UR-T5",
+      "priority": 5,
+      "action": "Prototype evidence-based decision support using synthetic ordinary decisions, fixed user-defined goals and prospective probabilistic forecasts; compare Brier score against base-rate model.",
+      "dependencies": [
+        "UR-T1"
+      ],
+      "acceptance": "No hidden-message inference; compare calibrated predictions, safety and human effort on untouched cases.",
+      "budget": "design then bounded pilot"
+    }
+  ],
+  "checkpoint": {
+    "phase": "evidence_capture",
+    "next": "UR-T1",
+    "completed": [
+      "available dialogue audit",
+      "source artifact readbacks",
+      "canonical donor mapping"
+    ],
+    "pending": [
+      "primary source validation",
+      "independent experiments",
+      "benchmark"
+    ],
+    "scope": "visible current chat only; no private raw transcript"
+  },
+  "verification_status": "source readback verified; study publication to be checked externally; scientific claims not independently tested",
+  "journey": [
+    {
+      "sequence": 1,
+      "date": null,
+      "objective": "Frame",
+      "starting_state": "existing research corpus",
+      "question": "Frame",
+      "action": "Review Plato and related philosophical/empirical literature",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Avoid treating philosophical analogies as empirical confirmation",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Conceptual map and bibliography; no new measurements",
+      "evidence_refs": [
+        "S1",
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Avoid treating philosophical analogies as empirical confirmation"
+      ],
+      "decision": "Avoid treating philosophical analogies as empirical confirmation",
+      "next_step": 2,
+      "depends_on": []
+    },
+    {
+      "sequence": 2,
+      "date": null,
+      "objective": "Operationalize",
+      "starting_state": "Conceptual map and bibliography; no new measurements",
+      "question": "Operationalize",
+      "action": "Convert broad questions into a practical decision-support objective",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Observable feedback does not imply intentional communication",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Multiple criteria and proposed navigator; no executable system",
+      "evidence_refs": [
+        "S2",
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Observable feedback does not imply intentional communication"
+      ],
+      "decision": "Observable feedback does not imply intentional communication",
+      "next_step": 3,
+      "depends_on": [
+        1
+      ]
+    },
+    {
+      "sequence": 3,
+      "date": null,
+      "objective": "Persist",
+      "starting_state": "Multiple criteria and proposed navigator; no executable system",
+      "question": "Persist",
+      "action": "Create navigator document and update project README through GitHub",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Direct connector avoids manual git",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Commit 26acf33394163291ba31421a1b700b1ae2948c6d; readback observed",
+      "evidence_refs": [
+        "S2"
+      ],
+      "errors": [],
+      "lessons": [
+        "Direct connector avoids manual git"
+      ],
+      "decision": "Direct connector avoids manual git",
+      "next_step": 4,
+      "depends_on": [
+        2
+      ]
+    },
+    {
+      "sequence": 4,
+      "date": null,
+      "objective": "Discover",
+      "starting_state": "Commit 26acf33394163291ba31421a1b700b1ae2948c6d; readback observed",
+      "question": "Discover",
+      "action": "Propose historical constraint removal and search for existing analogues",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Check later work and reproduce baseline before novelty claim",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "LBD, literature resurrection, citation graphs, RCCR; existing code candidates untested",
+      "evidence_refs": [
+        "S1",
+        "S5"
+      ],
+      "errors": [],
+      "lessons": [
+        "Check later work and reproduce baseline before novelty claim"
+      ],
+      "decision": "Check later work and reproduce baseline before novelty claim",
+      "next_step": 5,
+      "depends_on": [
+        3
+      ]
+    },
+    {
+      "sequence": 5,
+      "date": null,
+      "objective": "Persist atlas",
+      "starting_state": "LBD, literature resurrection, citation graphs, RCCR; existing code candidates untested",
+      "question": "Persist atlas",
+      "action": "Create atlas and link it from README",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Do not conflate source inventory with full literature coverage",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Commit bf6a3f51d88f309397bbcf45150afd94239a5183; readback observed",
+      "evidence_refs": [
+        "S1"
+      ],
+      "errors": [],
+      "lessons": [
+        "Do not conflate source inventory with full literature coverage"
+      ],
+      "decision": "Do not conflate source inventory with full literature coverage",
+      "next_step": 6,
+      "depends_on": [
+        4
+      ]
+    },
+    {
+      "sequence": 6,
+      "date": null,
+      "objective": "Compress",
+      "starting_state": "Commit bf6a3f51d88f309397bbcf45150afd94239a5183; readback observed",
+      "question": "Compress",
+      "action": "Long synthesis prompted a shorter synthesis request",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Separate evidence store from concise answer view",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Question/answer table delivered; reading time not measured",
+      "evidence_refs": [
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Separate evidence store from concise answer view"
+      ],
+      "decision": "Separate evidence store from concise answer view",
+      "next_step": 7,
+      "depends_on": [
+        5
+      ]
+    },
+    {
+      "sequence": 7,
+      "date": null,
+      "objective": "Snapshot",
+      "starting_state": "Question/answer table delivered; reading time not measured",
+      "question": "Snapshot",
+      "action": "Separate request to save concise result",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Resolve authoritative current date before new snapshot; preserve original history",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Commit a8b34210fd882825a21e84d60d51407309371185; date used 15 Dec despite system date 17 Dec; current readback confirmed",
+      "evidence_refs": [
+        "S3",
+        "S6"
+      ],
+      "errors": [
+        "stale snapshot date"
+      ],
+      "lessons": [
+        "Resolve authoritative current date before new snapshot; preserve original history"
+      ],
+      "decision": "Resolve authoritative current date before new snapshot; preserve original history",
+      "next_step": 8,
+      "depends_on": [
+        6
+      ]
+    },
+    {
+      "sequence": 8,
+      "date": null,
+      "objective": "Audit",
+      "starting_state": "Commit a8b34210fd882825a21e84d60d51407309371185; date used 15 Dec despite system date 17 Dec; current readback confirmed",
+      "question": "Audit",
+      "action": "Read algorithm rules and update ALG-0077",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Candidate changes only, no independent efficacy benchmark",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "v1.3 commit 4a88fc513538a7af168b8948c0c29214da83ffa1 with exact readback",
+      "evidence_refs": [
+        "S4",
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Candidate changes only, no independent efficacy benchmark"
+      ],
+      "decision": "Candidate changes only, no independent efficacy benchmark",
+      "next_step": 9,
+      "depends_on": [
+        7
+      ]
+    },
+    {
+      "sequence": 9,
+      "date": null,
+      "objective": "Repeat audit",
+      "starting_state": "v1.3 commit 4a88fc513538a7af168b8948c0c29214da83ffa1 with exact readback",
+      "question": "Repeat audit",
+      "action": "Attempt another update after reading v1.4",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Concurrent update is not a failure of data integrity; reconcile missing intent rather than stop prematurely",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Fresh read found v1.5; stopped before write; no merge or verification of proposed delta",
+      "evidence_refs": [
+        "S6"
+      ],
+      "errors": [
+        "unreconciled concurrent revision"
+      ],
+      "lessons": [
+        "Concurrent update is not a failure of data integrity; reconcile missing intent rather than stop prematurely"
+      ],
+      "decision": "Concurrent update is not a failure of data integrity; reconcile missing intent rather than stop prematurely",
+      "next_step": 10,
+      "depends_on": [
+        8
+      ]
+    },
+    {
+      "sequence": 10,
+      "date": null,
+      "objective": "Extract",
+      "starting_state": "Fresh read found v1.5; stopped before write; no merge or verification of proposed delta",
+      "question": "Extract",
+      "action": "Read research protocol, index, relevant existing algorithm and methodology records; inspect current artifact versions",
+      "tool": "conversation / GitHub connector where indicated",
+      "parameters": null,
+      "rationale": "Reuse canonical records; improve only distinct evidence gate",
+      "expected_outcome": "advance stated deliverable without unsupported claims",
+      "actual_outcome": "Existing RCCR and ALG-0077 v1.12 already cover most proposed rules",
+      "evidence_refs": [
+        "S5",
+        "S6"
+      ],
+      "errors": [],
+      "lessons": [
+        "Reuse canonical records; improve only distinct evidence gate"
+      ],
+      "decision": "Reuse canonical records; improve only distinct evidence gate",
+      "next_step": null,
+      "depends_on": [
+        9
+      ]
+    }
+  ],
+  "roadmaps": {
+    "actual": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "optimized": [
+      "define answer and artifact contract",
+      "retrieve canonical sources and evidence registry",
+      "map to existing RCCR/SEE",
+      "produce concise view and preserve full evidence",
+      "commit and verify with conflict reconciliation"
+    ],
+    "future": [
+      "UR-T1",
+      "UR-T2",
+      "UR-T3",
+      "UR-T4",
+      "UR-T5"
+    ]
+  }
+}
