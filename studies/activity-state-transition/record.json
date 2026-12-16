@@ -1,0 +1,502 @@
+{
+  "id": "activity-state-transition",
+  "title": "Activity state transitions and passive outcomes",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "qualitative_observations_and_unvalidated_design",
+  "tags": [
+    "passive-outcomes",
+    "trajectory",
+    "transfer"
+  ],
+  "related_ids": [
+    "ALG-0042",
+    "ALG-0046",
+    "ALG-0044",
+    "ALG-0004",
+    "ALG-0003",
+    "ALG-0036",
+    "ALG-0061",
+    "ALG-0002",
+    "ALG-0070",
+    "ALG-0062"
+  ],
+  "objective": "Extract hidden algorithms and improve canonical methods without duplicates",
+  "success_criteria": [
+    "12 grounded candidates with counterexamples and tests",
+    "verified repository persistence"
+  ],
+  "initial_state": "Existing EAM, POM v0.1 and algorithm library",
+  "constraints": [
+    "sanitized paraphrases only",
+    "no empirical claim without experiment"
+  ],
+  "sources": [
+    {
+      "type": "visible current conversation",
+      "coverage": "available turns only; no raw private transcript published"
+    },
+    {
+      "url": "https://github.com/denis-linux/methodology/blob/main/passive-outcome-methodology.md",
+      "coverage": "full file read"
+    },
+    {
+      "url": "https://github.com/denis-linux/algorithm-factory/blob/main/index.json",
+      "coverage": "78 indexed names; selected records read, not all full texts"
+    }
+  ],
+  "actions": [
+    {
+      "id": "E1",
+      "action": "Separate independent research from formal employment",
+      "result": "Conceptual alternative; collaboration not demonstrated"
+    },
+    {
+      "id": "E2",
+      "action": "Inspect AGI README",
+      "result": "Architecture specification, not validated AGI"
+    },
+    {
+      "id": "E3",
+      "action": "Generalize existing mechanism search",
+      "result": "EAM created and README updated; prior write receipts"
+    },
+    {
+      "id": "E4",
+      "action": "Compare transport and AI research side effects",
+      "result": "POM hypothesis; no measured income or skill change"
+    },
+    {
+      "id": "E5",
+      "action": "Save draft POM",
+      "result": "v0.1 and README write receipts"
+    },
+    {
+      "id": "E6",
+      "action": "Retrospective and semantic donor review",
+      "result": "12 candidates mapped to existing IDs; POM and ALG-0046 extended, not new IDs"
+    }
+  ],
+  "environment": null,
+  "observations": [
+    {
+      "id": "E1",
+      "action": "Separate independent research from formal employment",
+      "result": "Conceptual alternative; collaboration not demonstrated"
+    },
+    {
+      "id": "E2",
+      "action": "Inspect AGI README",
+      "result": "Architecture specification, not validated AGI"
+    },
+    {
+      "id": "E3",
+      "action": "Generalize existing mechanism search",
+      "result": "EAM created and README updated; prior write receipts"
+    },
+    {
+      "id": "E4",
+      "action": "Compare transport and AI research side effects",
+      "result": "POM hypothesis; no measured income or skill change"
+    },
+    {
+      "id": "E5",
+      "action": "Save draft POM",
+      "result": "v0.1 and README write receipts"
+    },
+    {
+      "id": "E6",
+      "action": "Retrospective and semantic donor review",
+      "result": "12 candidates mapped to existing IDs; POM and ALG-0046 extended, not new IDs"
+    }
+  ],
+  "results": [
+    "12 candidate mechanisms",
+    "POM v0.2 and ALG-0046 extension"
+  ],
+  "metrics": null,
+  "claims": [
+    {
+      "statement": "Action selection can include executor state transitions",
+      "status": "hypothesis",
+      "limitations": "No longitudinal measurements"
+    },
+    {
+      "statement": "Drafts were committed in prior turns",
+      "status": "observed",
+      "evidence": "GitHub write receipts"
+    }
+  ],
+  "breakthroughs": [
+    "Optimize future executor as well as current output"
+  ],
+  "heuristics": [
+    "Separate goals from routes",
+    "Search by function"
+  ],
+  "extracted_algorithms": [
+    {
+      "id": "C1",
+      "title": "Self-improving activity",
+      "observation": "AI research suggests human thinking improvements",
+      "mechanism": "Executor capability feedback",
+      "principle": "Executor capability feedback",
+      "steps": [
+        "Define task",
+        "measure skill",
+        "execute",
+        "retest novel tasks"
+      ],
+      "application": "Learning through work",
+      "limitations": "Practice without transfer",
+      "counterexample": "Practice without transfer",
+      "test": "Matched practice and holdout",
+      "canonical": "ALG-0042",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C2",
+      "title": "Passive outcomes",
+      "observation": "Delivery alternatives have different side effects",
+      "mechanism": "Multiobjective cumulative effects",
+      "principle": "Multiobjective cumulative effects",
+      "steps": [
+        "Define output",
+        "inventory effects",
+        "fix horizon",
+        "compare",
+        "measure"
+      ],
+      "application": "Career and transport",
+      "limitations": "Excessive strain",
+      "counterexample": "Excessive strain",
+      "test": "Net income/time/health measures",
+      "canonical": "ALG-0046",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C3",
+      "title": "Goal-route separation",
+      "observation": "Research goal need not require employment",
+      "mechanism": "Separate ends and means",
+      "principle": "Separate ends and means",
+      "steps": [
+        "Split goal",
+        "remove route",
+        "generate alternatives",
+        "test retained goal"
+      ],
+      "application": "Education and careers",
+      "limitations": "Salary from named employer requires employment",
+      "counterexample": "Salary from named employer requires employment",
+      "test": "Goal component coverage",
+      "canonical": "ALG-0044",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C4",
+      "title": "Prerequisite ablation",
+      "observation": "Independent research can precede hiring",
+      "mechanism": "Dependency graph restructuring",
+      "principle": "Dependency graph restructuring",
+      "steps": [
+        "Map prerequisites",
+        "classify mandatory",
+        "ablate optional",
+        "test"
+      ],
+      "application": "Prototype before funding",
+      "limitations": "Licensing and access constraints",
+      "counterexample": "Licensing and access constraints",
+      "test": "Time to valid output",
+      "canonical": "ALG-0004",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C5",
+      "title": "Research alignment",
+      "observation": "Public research permits parallel contribution",
+      "mechanism": "Compatibility through shared interfaces",
+      "principle": "Compatibility through shared interfaces",
+      "steps": [
+        "Inspect public work",
+        "reproduce",
+        "extend",
+        "offer result"
+      ],
+      "application": "Open source",
+      "limitations": "Parallel work is not collaboration",
+      "counterexample": "Parallel work is not collaboration",
+      "test": "Reproduction and actual feedback",
+      "canonical": "ALG-0003",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C6",
+      "title": "Functional twins",
+      "observation": "Router and AI dispatch analogy",
+      "mechanism": "Structural functional mapping",
+      "principle": "Structural functional mapping",
+      "steps": [
+        "Abstract inputs outputs",
+        "retrieve donors",
+        "map",
+        "adapt",
+        "test"
+      ],
+      "application": "OS scheduling for agents",
+      "limitations": "Semantic ambiguity differs from packet address",
+      "counterexample": "Semantic ambiguity differs from packet address",
+      "test": "Equal-budget routing quality",
+      "canonical": "ALG-0036",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C7",
+      "title": "Reverse transfer",
+      "observation": "AI improvement may inform human practice",
+      "mechanism": "Bidirectional transfer",
+      "principle": "Bidirectional transfer",
+      "steps": [
+        "Extract invariant",
+        "adapt to second system",
+        "test",
+        "return evidence"
+      ],
+      "application": "Attention and memory",
+      "limitations": "Context window not biological memory",
+      "counterexample": "Context window not biological memory",
+      "test": "Independent tests both directions",
+      "canonical": "ALG-0061",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C8",
+      "title": "Hidden depreciation",
+      "observation": "Vehicle wear can offset receipts",
+      "mechanism": "Stock depletion hidden by flow metric",
+      "principle": "Stock depletion hidden by flow metric",
+      "steps": [
+        "Inventory resources",
+        "estimate wear",
+        "subtract actual costs",
+        "compare"
+      ],
+      "application": "Equipment and work",
+      "limitations": "Intended wear may be worthwhile",
+      "counterexample": "Intended wear may be worthwhile",
+      "test": "Full lifecycle cost",
+      "canonical": "ALG-0046",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C9",
+      "title": "Goal bundling",
+      "observation": "Cycling can combine delivery and activity",
+      "mechanism": "Shared action costs",
+      "principle": "Shared action costs",
+      "steps": [
+        "List goals",
+        "find shared actions",
+        "check conflicts",
+        "compare"
+      ],
+      "application": "Learning through projects",
+      "limitations": "Multitasking interference",
+      "counterexample": "Multitasking interference",
+      "test": "Quality and total time per goal",
+      "canonical": "ALG-0002",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C10",
+      "title": "Experience asset",
+      "observation": "Ideas committed to GitHub",
+      "mechanism": "External reusable procedural memory",
+      "principle": "External reusable procedural memory",
+      "steps": [
+        "Extract",
+        "qualify",
+        "store",
+        "index",
+        "retrieve",
+        "retest"
+      ],
+      "application": "Engineering knowledge",
+      "limitations": "Retrieval overhead and stale skills",
+      "counterexample": "Retrieval overhead and stale skills",
+      "test": "Repeated task cost and correctness",
+      "canonical": "ALG-0070",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C11",
+      "title": "Draft accumulation",
+      "observation": "POM v0.1 saved before validation",
+      "mechanism": "Separate capture and promotion",
+      "principle": "Separate capture and promotion",
+      "steps": [
+        "Capture",
+        "label hypothesis",
+        "checkpoint test",
+        "promote only on evidence"
+      ],
+      "application": "Research notebook",
+      "limitations": "Draft used as verified skill",
+      "counterexample": "Draft used as verified skill",
+      "test": "Conversion to validated results and misuse rate",
+      "canonical": "ALG-0062",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C12",
+      "title": "Future executor optimization",
+      "observation": "Action changes future capacity",
+      "mechanism": "State transition and trajectory selection",
+      "principle": "State transition and trajectory selection",
+      "steps": [
+        "Measure state",
+        "predict transition",
+        "compare feasible trajectories",
+        "execute",
+        "update"
+      ],
+      "application": "Human and agent development",
+      "limitations": "Sacrificing mandatory output or rest",
+      "counterexample": "Sacrificing mandatory output or rest",
+      "test": "Longitudinal matched-budget comparison",
+      "canonical": "ALG-0046",
+      "status": "hypothesis"
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "Prior assistant conflated parallel research and collaboration risk; no actual collaboration shown",
+      "cause_confidence": "interpretive",
+      "prevention": "Separate independent research from mutual participation"
+    },
+    {
+      "symptom": "Earlier publication receipt not followed by explicit readback",
+      "prevention": "Re-read target files and index; ALG-0070"
+    }
+  ],
+  "alternatives": [
+    "Immediate-only selection",
+    "Static multiobjective selection",
+    "Trajectory-aware selection"
+  ],
+  "decisions": [
+    "Extend POM and ALG-0046 instead of creating duplicates"
+  ],
+  "tradeoffs": [
+    "Search and measurement overhead",
+    "Delayed benefits uncertain"
+  ],
+  "counterexamples": [
+    "Practice without transfer",
+    "Excessive strain",
+    "Salary from named employer requires employment",
+    "Licensing and access constraints",
+    "Parallel work is not collaboration",
+    "Semantic ambiguity differs from packet address",
+    "Context window not biological memory",
+    "Intended wear may be worthwhile",
+    "Multitasking interference",
+    "Retrieval overhead and stale skills",
+    "Draft used as verified skill",
+    "Sacrificing mandatory output or rest"
+  ],
+  "transfer_candidates": [
+    "Learning through work",
+    "Career and transport",
+    "Education and careers",
+    "Prototype before funding",
+    "Open source",
+    "OS scheduling for agents",
+    "Attention and memory",
+    "Equipment and work",
+    "Learning through projects",
+    "Engineering knowledge",
+    "Research notebook",
+    "Human and agent development"
+  ],
+  "approximation_candidates": [
+    {
+      "variables": [
+        "net income",
+        "time",
+        "wear",
+        "skill transfer"
+      ],
+      "assumptions": "common horizon; avoid double counting",
+      "validation": "measure actual values"
+    }
+  ],
+  "improvement_candidates": [
+    "Add state-transition vector to lifehack evaluation"
+  ],
+  "human_interventions": [
+    "Earlier explicit request to publish draft"
+  ],
+  "automation_candidates": [
+    "Reuse authorized direct GitHub connector and canonical index"
+  ],
+  "open_questions": [
+    "Does trajectory-aware selection outperform static multiobjective selection?",
+    "Does AI-to-human transfer generalize?"
+  ],
+  "next_actions": [
+    {
+      "id": "AST-T1",
+      "action": "Build deterministic synthetic trajectory fixture: equal immediate output, delayed wear, conflicting goals, uncertain effect, mandatory constraint and null case. Compare immediate-only versus trajectory-aware selection.",
+      "acceptance": "Frozen oracle; report violations, regret and overhead; no invented empirical human effect",
+      "dependencies": [],
+      "budget": "one bounded session",
+      "owner": "next authorized agent"
+    },
+    {
+      "id": "AST-T2",
+      "action": "Run matched-budget repeated task experiment with and without validated experience reuse; test held-out transfer and account for capture/retrieval overhead.",
+      "acceptance": "Report quality, total time, transfer and uncertainty; retain baseline on regression",
+      "dependencies": [
+        "AST-T1"
+      ],
+      "budget": "bounded pilot",
+      "owner": "next authorized runner"
+    }
+  ],
+  "checkpoint": "AST-T1",
+  "verification_status": "Study publication readback to be performed after commit; empirical tests pending",
+  "journey": [
+    {
+      "id": "E1",
+      "action": "Separate independent research from formal employment",
+      "result": "Conceptual alternative; collaboration not demonstrated"
+    },
+    {
+      "id": "E2",
+      "action": "Inspect AGI README",
+      "result": "Architecture specification, not validated AGI"
+    },
+    {
+      "id": "E3",
+      "action": "Generalize existing mechanism search",
+      "result": "EAM created and README updated; prior write receipts"
+    },
+    {
+      "id": "E4",
+      "action": "Compare transport and AI research side effects",
+      "result": "POM hypothesis; no measured income or skill change"
+    },
+    {
+      "id": "E5",
+      "action": "Save draft POM",
+      "result": "v0.1 and README write receipts"
+    },
+    {
+      "id": "E6",
+      "action": "Retrospective and semantic donor review",
+      "result": "12 candidates mapped to existing IDs; POM and ALG-0046 extended, not new IDs"
+    }
+  ]
+}
