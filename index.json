@@ -326,6 +326,17 @@
         "opportunity",
         "incubation"
       ]
+    },
+    {
+      "id": "function-first-design-space-expansion",
+      "path": "studies/function-first-design-space-expansion/README.md",
+      "record": "studies/function-first-design-space-expansion/record.json",
+      "status": "qualitative_observations_unvalidated_candidates",
+      "tags": [
+        "functional-decomposition",
+        "design-space",
+        "resource-inventory"
+      ]
     }
   ]
 }
