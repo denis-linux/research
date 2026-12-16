@@ -11,3 +11,6 @@ Shared-memory diagrams violated ownership; correct specifications and test owner
 
 ## Resume
 Follow prioritized next_actions in record.json. Retrieve primary artifacts and literature before claiming novelty. No empirical improvement or unlimited scaling is established. Reuse existing RAO and ALG-0077 rather than duplicating their procedures.
+
+## Hidden mechanisms
+[H1–H12: grounded candidate mechanisms](hidden-mechanisms.md), including task-environment co-design, ownership, correction propagation, proxy divergence and conserved delegation budgets. Next tests: model-size × environment factorial and held-out correction replay. All candidates remain unvalidated.
