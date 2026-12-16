@@ -172,6 +172,19 @@
       ],
       "record": "studies/distributed-context-and-minimal-state-change/record.json",
       "status": "independent_tests_pending"
+    },
+    "recursive-improvement-dialogue-mining": {
+      "phase": "study_records_committed",
+      "next": "RIDM-T1",
+      "pending": [
+        "RIDM-T1",
+        "RIDM-T2",
+        "RIDM-T3",
+        "RIDM-T4"
+      ],
+      "scope": "sanitized accessible dialogue",
+      "status": "independent_tests_pending",
+      "record": "studies/recursive-improvement-dialogue-mining/record.json"
     }
   },
   "reconciliation": {
