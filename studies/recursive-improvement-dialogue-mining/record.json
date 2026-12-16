@@ -120,6 +120,14 @@
         "journey.md"
       ],
       "limitations": "Not a controlled experiment"
+    },
+    {
+      "statement": "Adaptive planning depth, decision-relevant abstraction descent, transformation ordering and anomaly triage may improve procedural efficiency and correctness.",
+      "status": "hypothesis",
+      "evidence": [
+        "goal-operator-feedback.md"
+      ],
+      "limitations": "No empirical benchmark; synthetic examples only."
     }
   ],
   "breakthroughs": [
@@ -304,6 +312,14 @@
       "budget": "bounded pilot; not executed",
       "owner": "next authorized runner",
       "study": "recursive-improvement-dialogue-mining"
+    },
+    {
+      "id": "RIDM-T5-goal-operator",
+      "priority": 3,
+      "action": "Compare adaptive plan/depth/order/triage against fixed baseline on independent synthetic and held-out tasks.",
+      "acceptance": "Equal end-to-end budget, frozen invariants, accuracy and cost reported.",
+      "budget": "bounded pilot; not executed",
+      "dependencies": []
     }
   ],
   "checkpoint": {
@@ -342,6 +358,17 @@
         "automatic-experience-mining.md"
       ],
       "next_test": "Independent synthetic corpus with paraphrases, collisions, omitted predicates and release constraints"
+    },
+    {
+      "path": "goal-operator-feedback.md",
+      "title": "Adaptive planning depth, selective abstraction, goal ordering and anomaly classification",
+      "status": "qualitative_unvalidated",
+      "algorithms": [
+        "ALG-0039",
+        "ALG-0043",
+        "ALG-0044",
+        "ALG-0040"
+      ]
     }
   ]
 }
