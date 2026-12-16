@@ -224,6 +224,16 @@
         "pipeline",
         "plasticity"
       ]
+    },
+    {
+      "id": "hidden-value-research-coordination",
+      "path": "studies/hidden-value-research-coordination/README.md",
+      "record": "studies/hidden-value-research-coordination/record.json",
+      "status": "partial_evidence_design_only",
+      "tags": [
+        "hidden-mechanisms",
+        "coordination"
+      ]
     }
   ]
 }
