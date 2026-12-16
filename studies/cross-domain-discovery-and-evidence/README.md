@@ -41,3 +41,6 @@ Compare donor mechanism and target operation by contract, license, constraints a
 Reported SciMON inventory: 63 files, 986M data, 670M results. Raw report unavailable; do not treat historical lexical scores as verified or as novelty. No controlled random-context, memory, simulation or donor-transfer experiment established. See record for failures, counterexamples and continuation.
 
 [Journey](journey.md) · [Machine record](record.json)
+
+## Second-pass structural analysis
+[Ten hidden mechanisms, transfer examples, counterexamples and tests](hidden-mechanisms.md). Candidate reconstructions, not validated discoveries.
