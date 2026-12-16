@@ -164,3 +164,13 @@ Compare actual study directory inventory with index; classify unindexed records 
 - [Complete study index](index.json), [research task queue](queue.json), [resumable checkpoints](state.json).
 
 Observed process defect: the research directory contained 11 studies, while the initial index in this audit listed only 2 (then 5 after other updates). Reconciled index now contains the 14 extant study directories. GitHub source presence, exact-content readback, algorithm execution and independent scientific validation are separate states. This is a source-coverage audit, not a model benchmark. Source dialogue was not republished.
+
+
+## Four-artifact research handoff
+
+- [conclusions.md](studies/agi-methodology-evolution-2026-12-17/conclusions.md)
+- [journey.md](studies/agi-methodology-evolution-2026-12-17/journey.md)
+- [roadmap.md](studies/agi-methodology-evolution-2026-12-17/roadmap.md)
+- [record.json](studies/agi-methodology-evolution-2026-12-17/record.json)
+
+Actual journey is separate from proposed optimization. Evidence and empirical limitations are retained; resume from AME-T1. No new canonical algorithm claimed.
