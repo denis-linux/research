@@ -31,3 +31,9 @@
 
 ## Comparison
 Observed extra synthesis/save/audit requests; no controlled time or cost measurements. Optimized route is a hypothesis, not a measured improvement. Preserve original dated snapshot and append corrections rather than rewrite history.
+
+## Дополнение фактического дневника — 17.12.2026
+11. Предыдущая ретроспектива: созданы README, record.json, journey.md; индекс, очередь и состояние обновлены, получено точное чтение. ALG-0048 и RCCR дополнены связью с документированными ограничениями и LBD. Независимые тесты не проводились.
+12. Новый запрос предъявил обязательный комплект из четырёх файлов. Проверка актуального репозитория обнаружила отсутствие conclusions.md и roadmap.md (404); исходные journey и record присутствовали. Это конкретное несоответствие новому контракту, а не нарушение прежнего.
+13. Найден существующий эксперимент study-index-reconciliation; повторно использованы его принцип проверки манифеста и ALG-0070/0077, без нового канонического алгоритма.
+14. Углублённый аудит выделил десять кандидатов и четыре композиции; файл hidden-mechanisms.md записан и точно прочитан. Найдены доноры Swanson/LBD, SRE postmortem и Workflow Run RO-Crate. Перенос не проверен экспериментально.
