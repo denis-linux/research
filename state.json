@@ -144,6 +144,20 @@
       ],
       "record": "studies/activity-state-transition/record.json",
       "status": "independent_tests_pending"
+    },
+    "agi-functional-context-switching": {
+      "phase": "deep_audit_candidates_saved",
+      "next": "FNA-H1",
+      "pending": [
+        "FNA-H1",
+        "FNA-H2",
+        "FNA-H3",
+        "FNA-H4",
+        "FNA-H5"
+      ],
+      "scope": "available dialogue, partial early history, no private transcript",
+      "record": "studies/agi-functional-context-switching/record.json",
+      "status": "independent_tests_pending"
     }
   },
   "reconciliation": {
