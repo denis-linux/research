@@ -13,5 +13,17 @@
     "independent process replay"
   ],
   "budget": "bounded per next action",
-  "scope": "current visible conversation only"
+  "scope": "current visible conversation only",
+  "additional_studies": {
+    "cross-domain-discovery-and-evidence": {
+      "phase": "partial retrospective",
+      "next": "CD1",
+      "pending": [
+        "CD1",
+        "CD2",
+        "CD3",
+        "CD4"
+      ]
+    }
+  }
 }
