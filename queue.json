@@ -1,0 +1,43 @@
+{
+  "study": "agent-experience-learning",
+  "tasks": [
+    {
+      "id": "T1",
+      "priority": 1,
+      "action": "Build synthetic versioned correction corpus with two conflicting versions, a rare exception and held-out tasks; freeze gold labels and test split.",
+      "dependencies": [],
+      "acceptance": "No leakage; manifest with source offsets and deterministic tests.",
+      "budget": "one bounded session",
+      "owner": "next authorized agent"
+    },
+    {
+      "id": "T2",
+      "priority": 2,
+      "action": "Run same fixed model and 8192-token budget on no-memory, raw retrieved dialogue, fixed procedural representation and learner-proposed representation; paired seeds, fresh sessions; separately compare Letta/RLM if compatible.",
+      "dependencies": [
+        "T1"
+      ],
+      "acceptance": "Report accuracy, exception recall, repeated errors, total tokens including conversion, latency, RAM, human actions and uncertainty; retain baseline if no gain.",
+      "budget": "pilot 20 held-out cases, 3 seeds; proposal not run",
+      "owner": "next authorized runner"
+    },
+    {
+      "id": "T3",
+      "priority": 3,
+      "action": "Validate source links and original publications for MemGPT, RLM, Reflexion, ExpeL, StreamingLLM, Infini-attention, Mem0 and EM-LLM; record revisions, limits and compatibility.",
+      "dependencies": [],
+      "acceptance": "Primary source evidence per claim; mark unresolved links.",
+      "budget": "bounded literature pass",
+      "owner": "next agent"
+    },
+    {
+      "id": "T4",
+      "priority": 4,
+      "action": "Replay publication audit on synthetic missing-file, wrong-content, missing-index and unchanged-state fixtures, compare receipt gate vs simple existence check.",
+      "dependencies": [],
+      "acceptance": "Detect all seeded errors, no duplicate write on unchanged replay; report human actions and false positives.",
+      "budget": "one bounded session",
+      "owner": "next agent"
+    }
+  ]
+}
