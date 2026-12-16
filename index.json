@@ -337,6 +337,21 @@
         "design-space",
         "resource-inventory"
       ]
+    },
+    {
+      "id": "chat-experience-to-capability-2026-12-17",
+      "path": "studies/chat-experience-to-capability-2026-12-17/README.md",
+      "record": "studies/chat-experience-to-capability-2026-12-17/record.json",
+      "status": "qualitative_observations_and_unvalidated_design",
+      "tags": [
+        "experience",
+        "capability",
+        "routing",
+        "feedback"
+      ],
+      "conclusions": "studies/chat-experience-to-capability-2026-12-17/conclusions.md",
+      "journey": "studies/chat-experience-to-capability-2026-12-17/journey.md",
+      "roadmap": "studies/chat-experience-to-capability-2026-12-17/roadmap.md"
     }
   ]
 }
