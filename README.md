@@ -148,3 +148,7 @@ Before claiming source verification, reopen primary artifacts when available and
 
 ## Multi-study continuation safeguard (candidate)
 Reconcile index against actual study directories; preserve pending tasks and checkpoints by stable study ID instead of replacing the global queue with the latest study. Test missing and duplicate entries and stale state; do not mark unrelated studies complete. [Cross-domain retrospective](studies/cross-domain-discovery-and-evidence/README.md).
+
+
+## AGI methodology evolution audit
+[Study](studies/agi-methodology-evolution-2026-12-17/README.md) — 14 episodes, 10 error cases, 10 transfer hypotheses, reconstructed test fixture and resume tasks. For conversation audits distinguish source summaries, original messages, tool receipts, runtime logs and inferences; publication is not empirical validation. Record inaccessible spans; reconcile concurrent changes. Independent process evaluation pending.
