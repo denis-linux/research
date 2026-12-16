@@ -158,6 +158,16 @@
       "scope": "available dialogue, partial early history, no private transcript",
       "record": "studies/agi-functional-context-switching/record.json",
       "status": "independent_tests_pending"
+    },
+    "distributed-context-and-minimal-state-change": {
+      "phase": "qualitative_audit_saved",
+      "next": "DCM-T1",
+      "pending": [
+        "DCM-T1",
+        "DCM-T2"
+      ],
+      "record": "studies/distributed-context-and-minimal-state-change/record.json",
+      "status": "independent_tests_pending"
     }
   },
   "reconciliation": {
