@@ -94,3 +94,6 @@ Read this README. Retrieve relevant prior experience. Analyze the available rese
 
 # research
 Open research repository for continuous knowledge accumulation, reproducible experiments, scientific discovery, algorithm development, and iterative intelligence improvement through accumulated experience.Open research repository for continuous knowledge accumulation, reproducible experiments, scientific discovery, algorithm development
+
+## Evidence coverage safeguard (candidate)
+For compressed or partial histories, maintain an explicit source manifest distinguishing original bytes, summaries and derived calculations. Never reconstruct missing raw data as observations. Reconcile each claim against its evidence class; checkpoint missing source retrieval separately. Test on a truncated corpus and a complete control corpus before claiming improvement. See [AGI scaling retrospective](studies/agi-autonomous-scaling/README.md).
