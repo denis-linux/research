@@ -183,3 +183,5 @@ Actual journey is separate from proposed optimization. Evidence and empirical li
 
 ## Distributed context and minimal state change retrospective
 [Study](studies/distributed-context-and-minimal-state-change/README.md) · [Record](studies/distributed-context-and-minimal-state-change/record.json) · [Journey](studies/distributed-context-and-minimal-state-change/journey.md). Eleven grounded candidate mechanisms; qualitative evidence, no runtime benchmark.
+
+- [Declarative goals and adaptive opportunity](studies/declarative-goals-and-adaptive-opportunity/README.md) — ten sanitized candidate mechanisms, counterexamples and prospective tests; no independent empirical validation. [Record](studies/declarative-goals-and-adaptive-opportunity/record.json).
