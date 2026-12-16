@@ -297,6 +297,23 @@
         "automation",
         "experience"
       ]
+    },
+    {
+      "id": "recursive-improvement-dialogue-mining",
+      "path": "studies/recursive-improvement-dialogue-mining/README.md",
+      "record": "studies/recursive-improvement-dialogue-mining/record.json",
+      "status": "partial_evidence_design_only",
+      "tags": [
+        "hidden-mechanisms",
+        "recursive-improvement",
+        "constraint-reactivation",
+        "decision-compression",
+        "evaluation"
+      ],
+      "deliverables": [
+        "studies/recursive-improvement-dialogue-mining/hidden-mechanisms.md",
+        "studies/recursive-improvement-dialogue-mining/journey.md"
+      ]
     }
   ]
 }
