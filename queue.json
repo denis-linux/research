@@ -208,6 +208,46 @@
       "acceptance": "No duplicates, correct evidence counts, original chronology unchanged; no false no-change on independent event.",
       "owner": "next authorized agent",
       "budget": "bounded synthetic pilot"
+    },
+    {
+      "id": "RIDM-T1",
+      "priority": 1,
+      "action": "Build frozen blocked-task/resource-change fixture with multiple blockers, stale evidence and already solved cases; compare full rescan vs dependency-triggered reactivation.",
+      "dependencies": [],
+      "acceptance": "Recall, false activations, total checks, matched outcomes and counterexamples.",
+      "budget": "bounded pilot; not executed",
+      "owner": "next authorized runner",
+      "study": "recursive-improvement-dialogue-mining"
+    },
+    {
+      "id": "RIDM-T2",
+      "priority": 2,
+      "action": "Compare full report, fixed A/B/C and adaptive decision interface on frozen alternatives; include dominant, fourth-best and unknown-effect cases.",
+      "dependencies": [],
+      "acceptance": "Decision quality, avoidable interactions, human time, missed alternatives and mandatory approvals.",
+      "budget": "bounded pilot; not executed",
+      "owner": "next authorized runner",
+      "study": "recursive-improvement-dialogue-mining"
+    },
+    {
+      "id": "RIDM-T3",
+      "priority": 3,
+      "action": "Ablate search, generation and evaluator investment on independent improvement tasks at equal total budgets; freeze evaluator.",
+      "dependencies": [],
+      "acceptance": "Verified improvements per unit cost, false accept/reject, uncertainty; retain baseline on no gain.",
+      "budget": "bounded pilot; not executed",
+      "owner": "next authorized runner",
+      "study": "recursive-improvement-dialogue-mining"
+    },
+    {
+      "id": "RIDM-T4",
+      "priority": 4,
+      "action": "Replay missing-section, false-heading, wrong-version and missing-link cases against compiled publication checks and manual audit.",
+      "dependencies": [],
+      "acceptance": "Detection, false positives, total lifecycle audit cost and mandatory expert checks.",
+      "budget": "bounded pilot; not executed",
+      "owner": "next authorized runner",
+      "study": "recursive-improvement-dialogue-mining"
     }
   ],
   "additional_studies": {
