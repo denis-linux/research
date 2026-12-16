@@ -1,8 +1,8 @@
-# Study-index reconciliation: deterministic synthetic fixture
+# Study-index reconciliation: reproducible synthetic fixture
 
-Executed using pure JavaScript in the current connector orchestration runtime (not a local CPU/LLM experiment). Frozen inputs and observed outputs: [results](results.json). Minimal replay logic: [audit.js](audit.js).
+Six fixtures were evaluated with pure JavaScript in the current orchestration session. The [exact inputs](fixtures.json), [runnable Node.js validator](audit.js), and [recorded outputs](results.json) are separate files. Reproduce using `node audit.js`; compare its rows with the recorded result. The published Node.js script has not been separately run in a clean environment.
 
-- Candidate detected 5/5 injected mismatches; existence-only baseline detected 1/5.
-- Unchanged case proposed 0 writes. This is a deterministic check of control logic, **not** a live GitHub write replay or independent evidence of operational reliability.
-- Real repository observation: before reconciliation the research directory had 11 studies but index had 2 initially (later 5 due to other writes); index was subsequently extended to cover 14 directories. Verify on fresh GitHub readback separately.
-- Next: inject stale SHA, missing index, wrong contents and no-op on a disposable test repository with concurrency and API errors. Record raw actual tool responses and compare with baseline. Do not modify real production data destructively.
+- Candidate detected 5/5 synthetic faults; file-existence-only baseline detected 1/5; unchanged control produced zero proposed writes.
+- These are deterministic **synthetic test outputs**, not independent empirical proof of a reliable GitHub publication tool or an LLM-skill gain.
+- Real GitHub inventory observation: 11 pre-existing study directories versus 2 initial indexed entries (intermediate index 5); after reconciliation 14 directories and 14 index entries.
+- Next: use a disposable repo to inject stale SHA, missing index, wrong contents and no-op under concurrent updates; compare readback receipts and total human interventions. Keep this experiment distinct from physical model benchmarks.
