@@ -180,6 +180,89 @@
           "study": "algorithm-library-evolution"
         }
       ]
+    },
+    "methodology-recommendation-refinement": {
+      "tasks": [
+        {
+          "id": "MR-T1",
+          "priority": 1,
+          "action": "Compare SDMR 2.1 to original/ordinary rewriting on eight frozen unseen tasks",
+          "dependencies": [],
+          "acceptance": "Quality, edge cases, clarifications and total token/time cost",
+          "budget": "bounded; not executed",
+          "owner": "next authorized agent or runner"
+        },
+        {
+          "id": "MR-T2",
+          "priority": 2,
+          "action": "Audit all 78 recommendation files for exact source-review and empirical stages",
+          "dependencies": [],
+          "acceptance": "Pinned 78-row stage and provenance manifest",
+          "budget": "bounded; not executed",
+          "owner": "next authorized agent or runner"
+        }
+      ]
+    },
+    "architecture-explanation": {
+      "tasks": [
+        {
+          "id": "AE-T1",
+          "priority": 1,
+          "action": "Pilot UAE against one public official CPU document with diagram coverage and novice quiz",
+          "dependencies": [],
+          "acceptance": "Expert-checked typed edges, source anchors, held-out comprehension",
+          "budget": "bounded; not executed",
+          "owner": "next authorized agent or runner"
+        },
+        {
+          "id": "AE-T2",
+          "priority": 2,
+          "action": "Compare UAE and narrative-only baseline on independent questions",
+          "dependencies": [
+            "AE-T1"
+          ],
+          "acceptance": "Correctness, omitted blocks, hallucination and full cost",
+          "budget": "bounded; not executed",
+          "owner": "next authorized agent or runner"
+        }
+      ]
+    },
+    "constraint-driven-experience-learning": {
+      "tasks": [
+        {
+          "id": "CDEL-T1",
+          "priority": 1,
+          "action": "Pilot restricted and unrestricted algorithm-practice arms with/without verified memory",
+          "dependencies": [],
+          "acceptance": "Held-out correctness, transfer, total compute, unrelated skill regressions",
+          "budget": "bounded; not executed",
+          "owner": "next authorized agent or runner"
+        },
+        {
+          "id": "CDEL-T2",
+          "priority": 2,
+          "action": "Run matched weight training only if authorized controlled runner exists",
+          "dependencies": [
+            "CDEL-T1"
+          ],
+          "acceptance": "Frozen evaluator, training curves and rollback",
+          "budget": "bounded; not executed",
+          "owner": "next authorized agent or runner"
+        }
+      ]
+    },
+    "research-index-audit": {
+      "tasks": [
+        {
+          "id": "IDX-T1",
+          "priority": 1,
+          "action": "Replay missing-index, wrong-content, stale-version and no-change synthetic fixtures",
+          "dependencies": [],
+          "acceptance": "Detect injected errors, zero duplicate write on unchanged replay",
+          "budget": "bounded; not executed",
+          "owner": "next authorized agent or runner"
+        }
+      ]
     }
   }
 }
