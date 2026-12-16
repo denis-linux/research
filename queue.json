@@ -39,5 +39,49 @@
       "budget": "one bounded session",
       "owner": "next agent"
     }
-  ]
+  ],
+  "additional_studies": {
+    "cross-domain-discovery-and-evidence": {
+      "tasks": [
+        {
+          "id": "CD1",
+          "priority": 1,
+          "action": "Recover authorized SciMON report and archive manifest; pin upstream revision and verify license; recompute metrics from raw outputs",
+          "dependencies": [],
+          "acceptance": "Per-file counts, hashes, paired metrics and missing evidence explicitly reconciled",
+          "budget": "one bounded session",
+          "owner": "next authorized agent"
+        },
+        {
+          "id": "CD2",
+          "priority": 2,
+          "action": "Compare direct, random and mixed retrieval on frozen questions and corpus, equal total budget, blind evaluation",
+          "dependencies": [
+            "CD1"
+          ],
+          "acceptance": "Report useful verified hypotheses per hour, precision, cost and uncertainty including null results",
+          "budget": "pilot 20 questions, 3 seeds",
+          "owner": "next authorized runner"
+        },
+        {
+          "id": "CD3",
+          "priority": 3,
+          "action": "Mine public algorithm catalog by operation contract; test one donor against existing baseline and counterexamples",
+          "dependencies": [],
+          "acceptance": "License and revision recorded; independent correctness and performance tests; reject regressions",
+          "budget": "one bounded pilot",
+          "owner": "next authorized agent"
+        },
+        {
+          "id": "CD4",
+          "priority": 4,
+          "action": "Replay source coverage and multi-study queue reconciliation on synthetic missing/duplicate/stale fixtures",
+          "dependencies": [],
+          "acceptance": "No lost pending tasks or duplicate IDs; distinguish summary from raw evidence",
+          "budget": "one bounded session",
+          "owner": "next agent"
+        }
+      ]
+    }
+  }
 }
