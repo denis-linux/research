@@ -1,0 +1,419 @@
+{
+  "id": "instruction-first-neuroprocessors-and-recovery",
+  "title": "Instruction-first neuroprocessors, executable experience and recovery",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "partial_evidence",
+  "tags": [
+    "procedural-memory",
+    "routing",
+    "recovery",
+    "backup",
+    "research-audit"
+  ],
+  "related_ids": [
+    "agi-autonomous-scaling",
+    "ALG-0026",
+    "ALG-0070",
+    "ALG-0077",
+    "RASI",
+    "EEA"
+  ],
+  "objective": "Extract transferable mechanisms from the visible dialogue: functional cognitive specialization, executable skill acquisition, repository backup and verified publication.",
+  "success_criteria": [
+    "Evidence-linked chronology; distinguish design from execution",
+    "Canonical updates rather than duplicate algorithms",
+    "Reproducible next tests and checkpoint"
+  ],
+  "initial_state": "Existing tiered AGI and Linux Agent procedural-memory prototype; backup requested; no local runtime accessible.",
+  "constraints": [
+    "No personal or confidential content; no private repository links or raw chat publication",
+    "No invented measurements; retain permission boundaries and frozen evaluation"
+  ],
+  "sources": [
+    {
+      "title": "AGI architecture file",
+      "url": "https://github.com/denis-linux/AGI/commit/54e0614fa27e1646c6f7126d7314a862d27bfbf4",
+      "provenance": "successful commit response in visible dialogue",
+      "access": "public-reference; historical commit response, not fresh readback"
+    },
+    {
+      "title": "AGI index",
+      "url": "https://github.com/denis-linux/AGI/commit/525f79071263a0e9e7987ace869d818c8eb72c58",
+      "provenance": "successful commit response in visible dialogue",
+      "access": "public-reference; historical commit response, not fresh readback"
+    },
+    {
+      "title": "backup script",
+      "url": "https://github.com/denis-linux/denis-linux/commit/435e4f24e103993ba0fef145d5beb822942ca262",
+      "provenance": "successful commit response in visible dialogue",
+      "access": "public-reference; historical commit response, not fresh readback"
+    },
+    {
+      "title": "backup instructions",
+      "url": "https://github.com/denis-linux/denis-linux/commit/b3a350b4296a2ca3ecd4cf1f7658be5360df6",
+      "provenance": "successful commit response in visible dialogue",
+      "access": "public-reference; historical commit response, not fresh readback"
+    },
+    {
+      "title": "backup index",
+      "url": "https://github.com/denis-linux/denis-linux/commit/63ba0baf9e13ecc6fb2d97da073b1d3ae73c7c46",
+      "provenance": "successful commit response in visible dialogue",
+      "access": "public-reference; historical commit response, not fresh readback"
+    },
+    {
+      "title": "Sanitized current dialogue episodes",
+      "version": "visible prefix through audit request",
+      "provenance": "user requirements and observed tool responses",
+      "access": "derived paraphrase only; raw chat not published"
+    },
+    {
+      "title": "Linux Agent README and specification",
+      "provenance": "connector read and successful writes in dialogue; private project details omitted",
+      "access": "restricted; sanitized design only"
+    }
+  ],
+  "actions": [
+    {
+      "order": 1,
+      "step": "Propose functional registry of 25 logical processors, methodology before experience retrieval, preserve Mini-AI/Assist/Advisor restrictions",
+      "evidence": "AGI commit responses"
+    },
+    {
+      "order": 2,
+      "step": "Generate mirror backup script and installation procedure; user separately requests publication; publish script, instructions and index",
+      "evidence": "three backup commit responses"
+    },
+    {
+      "order": 3,
+      "step": "Read existing Linux Agent README; specify instruction-first routing, independent tools fallback, teacher API for missing skills, validation and atomic publication, reread normal path",
+      "evidence": "historical successful write responses; restricted references withheld"
+    },
+    {
+      "order": 4,
+      "step": "Read research protocol and existing study; inspect algorithm index and relevant methodology; select existing records for delta updates",
+      "evidence": "current connector reads"
+    }
+  ],
+  "environment": {
+    "hardware": null,
+    "software": "GitHub connector, Git/gh/Git LFS and Python proposed",
+    "seed": null,
+    "configuration": null
+  },
+  "observations": [
+    "25 functions proposed, not 25 resident models; 5-component starter pipeline proposed.",
+    "Current Linux Agent README reports direct disk/RAM tools and predecessor temperature reuse: three tests about 3 s, second request no model; raw logs absent, no independent reproduction.",
+    "Backup script generated and published, not executed on target. Wiki detection best effort; Git metadata not full platform backup.",
+    "All historical writes returned commit SHAs; prior user-facing messages did not perform explicit post-write readback. A separate request was needed to publish backup.",
+    "Earlier research citations in dialogue not backed by retrieved web results in visible history; sources are leads only."
+  ],
+  "results": [
+    {
+      "type": "document publication",
+      "count": 7,
+      "scope": "2 AGI, 3 backup, 2 Linux Agent historical write responses",
+      "limitation": "not runtime evidence; historical write acknowledgement only"
+    },
+    {
+      "type": "reported predecessor experiment",
+      "tests": 3,
+      "elapsed_seconds_approx": 3,
+      "repeat_external_model_calls_reported": 0,
+      "limitation": "README assertion only"
+    }
+  ],
+  "metrics": {
+    "baseline": null,
+    "sample_size": null,
+    "uncertainty": "No raw runtime data; no measured improvement",
+    "planned": [
+      "external API calls per task",
+      "routing accuracy",
+      "freshness",
+      "recovery success",
+      "latency",
+      "manual turns",
+      "restore completeness"
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Instruction and executable are distinct representations of a skill; independent lookup enables repair of one missing representation.",
+      "status": "hypothesis",
+      "evidence": [
+        "dialogue design"
+      ],
+      "limitations": "requires trusted metadata and verification"
+    },
+    {
+      "statement": "Cache procedure rather than dynamic output; repeat task must collect fresh input.",
+      "status": "hypothesis",
+      "evidence": [
+        "memory-check example"
+      ],
+      "limitations": "only safe if preconditions remain valid"
+    },
+    {
+      "statement": "Logical cognitive specialization can share physical model weights while enforcing tier-specific delegation.",
+      "status": "hypothesis",
+      "evidence": [
+        "AGI architecture file"
+      ],
+      "limitations": "no measured quality or resource gain"
+    },
+    {
+      "statement": "Mirror backup does not include full GitHub service metadata and moving refs may overwrite prior history.",
+      "status": "observed",
+      "evidence": [
+        "backup instructions"
+      ],
+      "limitations": "documented limitation; restoration not tested"
+    },
+    {
+      "statement": "Publication and implementation are different completion states.",
+      "status": "observed",
+      "evidence": [
+        "historical write responses and explicit untested status"
+      ],
+      "limitations": "readback still needed"
+    }
+  ],
+  "breakthroughs": [
+    "Re-enter normal execution path after learning; avoid special first-run behavior.",
+    "Dual representation repair: recipe references executable, executable metadata can regenerate recipe; repair minimal missing part.",
+    "Backup and skill memory share a recovery invariant: preserving bytes is insufficient without successful reconstruction.",
+    "Separate function, experience, and execution backend; specialization need not imply model residency."
+  ],
+  "heuristics": [
+    "Instructions first for composed tasks; exact verified route may bypass inference while preserving checks.",
+    "Prefer existing tool over regeneration; call expensive teacher only for unresolved capability.",
+    "Use fresh observation for volatile state; cache procedures not values.",
+    "Use independent evidence checks for artifact and runtime."
+  ],
+  "extracted_algorithms": [
+    {
+      "name": "instruction-first skill acquisition and repair",
+      "inputs": [
+        "intent",
+        "recipe index",
+        "tool registry",
+        "permissions"
+      ],
+      "preconditions": [
+        "bounded teacher and validator"
+      ],
+      "steps": [
+        "retrieve recipe",
+        "check applicability and references",
+        "fallback independent tool search",
+        "repair minimal missing artifact",
+        "validate and publish version",
+        "reread recipe",
+        "execute and verify fresh output"
+      ],
+      "outputs": [
+        "result",
+        "versioned skill or exact blocker"
+      ],
+      "failure_modes": [
+        "stale recipe",
+        "missing script",
+        "unsafe candidate",
+        "repeat failure",
+        "API unavailable"
+      ],
+      "canonical": "ALG-0026"
+    },
+    {
+      "name": "restore-oriented persistence",
+      "inputs": [
+        "authorized manifest",
+        "source refs",
+        "destination"
+      ],
+      "preconditions": [
+        "read access",
+        "storage"
+      ],
+      "steps": [
+        "inventory",
+        "copy",
+        "verify payload and links",
+        "retain historical versions",
+        "restore sample",
+        "report gaps"
+      ],
+      "outputs": [
+        "verified manifest",
+        "recovery evidence"
+      ],
+      "failure_modes": [
+        "force push",
+        "missing wiki",
+        "LFS incomplete",
+        "unavailable private resources"
+      ],
+      "canonical": "ALG-0070"
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "extra request to publish backup",
+      "cause": "publication not included in initial explicit request; avoidable only where standing authorization applies",
+      "cause_confidence": "observed sequence; intent inference uncertain",
+      "attempted_fixes": [
+        "publish after explicit request"
+      ],
+      "verified_fix": "write responses only",
+      "prevention": "record requested artifact/destination and verify when authorized",
+      "regression_test": "replay explicit publication vs script-only request"
+    },
+    {
+      "symptom": "backup may lose earlier moved refs despite no-prune",
+      "cause": "no-prune prevents deletion, not forced ref replacement",
+      "cause_confidence": "design-level inference",
+      "verified_fix": null,
+      "prevention": "immutable snapshots and restore test",
+      "regression_test": "local bare repository force-push and restore old commit"
+    },
+    {
+      "symptom": "Wiki probe conflates absence and access/network failure",
+      "cause": "stderr discarded and boolean pipeline",
+      "cause_confidence": "static inspection of script in dialogue",
+      "verified_fix": null,
+      "prevention": "classify absent vs inaccessible; manifest per resource",
+      "regression_test": "mock 404/403/network failure"
+    },
+    {
+      "symptom": "historical publication success not independently read back",
+      "cause": "write acknowledgment treated as sufficient",
+      "cause_confidence": "visible tool sequence",
+      "verified_fix": null,
+      "prevention": "read target branch and compare content plus links",
+      "regression_test": "simulate accepted write with wrong target or concurrent edit"
+    },
+    {
+      "symptom": "unverified scientific citations",
+      "cause": "visible source retrieval missing",
+      "cause_confidence": "visible trace only",
+      "verified_fix": null,
+      "prevention": "verify original sources before publication; otherwise label leads",
+      "regression_test": "missing source fixture"
+    }
+  ],
+  "alternatives": [
+    "tool-first fast path vs instruction-first vs direct LLM",
+    "single shared model vs independent specialists",
+    "mirror vs immutable snapshots plus service metadata export"
+  ],
+  "decisions": [
+    "Extend existing RASI, EEA, ALG-0026 and ALG-0070 rather than create duplicates",
+    "Do not publish private project identifiers or raw dialogue"
+  ],
+  "tradeoffs": [
+    "recipe retrieval overhead vs recovery and composability",
+    "teacher cost vs repeated inference",
+    "snapshot space vs recovery guarantees",
+    "more roles vs orchestration overhead"
+  ],
+  "counterexamples": [
+    "semantic match with incompatible permission or platform",
+    "cached RAM value becomes stale",
+    "valid Git objects but missing LFS payload",
+    "two agents sharing weights still need separate KV state"
+  ],
+  "transfer_candidates": [
+    {
+      "domain": "CI, support automation, research runners",
+      "mechanism": "instruction + independently discoverable tool + repair",
+      "validation": "inject missing recipe/tool and changed environment"
+    },
+    {
+      "domain": "research memory and disaster recovery",
+      "mechanism": "manifest and restore-oriented verification",
+      "validation": "reconstruct state from clean checkout"
+    },
+    {
+      "domain": "agent orchestration",
+      "mechanism": "lazy activation of logical roles",
+      "validation": "matched-budget ablation"
+    }
+  ],
+  "approximation_candidates": [
+    {
+      "variables": [
+        "task repeat count n",
+        "teacher cost C",
+        "reuse cost r",
+        "direct cost d",
+        "verification overhead v"
+      ],
+      "domain": "repeated comparable tasks",
+      "assumptions": "stationary costs and matched correctness",
+      "model": "reuse advantageous when C+n*(r+v)<n*d",
+      "validation": "measure costs across held-out tasks",
+      "uncertainty": "no estimates yet"
+    }
+  ],
+  "improvement_candidates": [
+    "dual lookup with atomic versioned manifest",
+    "separate write acknowledgement, branch readback, runtime and restoration evidence",
+    "audit source coverage ledger with privacy-preserving source identifiers"
+  ],
+  "human_interventions": [
+    "requests for publication and architecture definition; no local execution observed"
+  ],
+  "automation_candidates": [
+    "direct connector publication/readback",
+    "fault-injection fixtures",
+    "manifest comparison",
+    "revision-based audit deduplication"
+  ],
+  "open_questions": [
+    "Does instruction-first improve end-to-end success vs tool-first at matched budget?",
+    "Can minimal teacher repair outperform regeneration?",
+    "Can backup restore all refs/LFS and distinguish missing vs inaccessible Wiki?",
+    "What independent source evidence supports cognitive architecture analogy?"
+  ],
+  "next_actions": [
+    {
+      "priority": 1,
+      "action": "Implement isolated mock recipe/tool/teacher fixture with missing recipe, missing tool, API unavailable, stale values and unsafe candidate",
+      "acceptance": "correct fresh outputs, zero teacher calls on healthy repeat, no unsafe activation",
+      "dependency": "local or CI runner"
+    },
+    {
+      "priority": 2,
+      "action": "Test local Git mirror force-push and immutable snapshot restoration; mock Wiki statuses",
+      "acceptance": "old and current refs recoverable; no silent failure",
+      "dependency": "Git sandbox"
+    },
+    {
+      "priority": 3,
+      "action": "Benchmark direct LLM, tool-first, instruction-first and specialization with frozen tasks and equal budgets",
+      "acceptance": "report accuracy, latency, calls and regressions",
+      "dependency": "authorized model runner"
+    },
+    {
+      "priority": 4,
+      "action": "Verify cited primary literature and compare cognitive architecture mechanisms",
+      "acceptance": "source-specific evidence and no novelty overclaim",
+      "dependency": "source access"
+    }
+  ],
+  "checkpoint": {
+    "scope": "visible current conversation only; other chat summaries excluded",
+    "completed": [
+      "capture",
+      "deduplicate against research tree and algorithm index",
+      "candidate specification"
+    ],
+    "pending": [
+      "independent runtime tests",
+      "full source verification"
+    ],
+    "resume": "start with fault-injection fixtures; do not repeat already recorded architecture design"
+  },
+  "verification_status": "Historical commits observed; current study readback to be performed; no independent runtime validation"
+}
