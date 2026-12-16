@@ -174,3 +174,5 @@ Observed process defect: the research directory contained 11 studies, while the 
 - [record.json](studies/agi-methodology-evolution-2026-12-17/record.json)
 
 Actual journey is separate from proposed optimization. Evidence and empirical limitations are retained; resume from AME-T1. No new canonical algorithm claimed.
+
+- [Executed synthetic study-index reconciliation fixture](experiments/study-index-reconciliation/README.md) — 5/5 seeded faults detected in deterministic runtime, existence-only baseline 1/5; no independent end-to-end reliability proof.
