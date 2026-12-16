@@ -1,0 +1,389 @@
+{
+  "id": "architecture-explanation",
+  "title": "Causal and novice-oriented architecture explanation from source material",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "design_only_not_empirically_validated",
+  "tags": [
+    "architecture",
+    "explainability",
+    "pedagogy",
+    "causal-tracing",
+    "documentation"
+  ],
+  "related_ids": [
+    "ALG-0075",
+    "UAE"
+  ],
+  "objective": "Design an explanation method that converts a technical source into typed block diagrams, an end-to-end execution trace and a novice glossary without inventing undocumented connections.",
+  "success_criteria": [
+    "Novice can recount system purpose and at least one real data path",
+    "Each diagram node/edge has source or uncertainty status",
+    "Differentiate functional, physical and software layers"
+  ],
+  "initial_state": "User had understandable conceptual architecture in a separate AG project and wanted a universal method for CPU manuals, PDFs, source code and diagrams.",
+  "constraints": [
+    "Only sanitized non-personal technical summary may be published",
+    "Do not conflate documents or synthetic examples with physical experimental results",
+    "Earlier conversation sections may be compressed"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://github.com/denis-linux/methodology/blob/main/universal-architecture-explanation.md",
+      "provenance": "full file read in current audit; proposal with CPU illustration",
+      "access": "public",
+      "version": null,
+      "license": "public GitHub reference; license not independently checked"
+    },
+    {
+      "id": "S2",
+      "url": "https://github.com/denis-linux/methodology/commit/32bd3f8d6f9c9518b2eb2f23d07a726cb566dca3",
+      "provenance": "previous RTI causal-step example, summary only",
+      "access": "public link not reread",
+      "version": null,
+      "license": "public GitHub reference; license not independently checked"
+    },
+    {
+      "id": "S3",
+      "provenance": "sanitized user request in current conversation",
+      "access": "private source abstracted",
+      "version": null,
+      "license": null
+    }
+  ],
+  "actions": [
+    {
+      "sequence": 1,
+      "date": null,
+      "objective": "Explain a complete architecture",
+      "starting_state": "User had understandable conceptual architecture in a separate AG project and wanted a universal method for CPU manuals, PDFs, source code and diagrams.",
+      "question": "Explain a complete architecture",
+      "action": "User proposes reusable explanation from arbitrary technical artifact, why each block exists and how all connect",
+      "tool": "dialogue or GitHub; exact historical parameter availability varies",
+      "rationale": "Explain a complete architecture",
+      "expected_outcome": "traceable applicable experience",
+      "actual_outcome": "Requirement includes schemes, causality, term expansion and newbie comprehension",
+      "evidence_refs": [
+        "S3"
+      ],
+      "errors": [],
+      "lessons": [],
+      "decision": "retain only stated evidence class",
+      "next_step": "Produce method"
+    },
+    {
+      "sequence": 2,
+      "date": null,
+      "objective": "Produce method",
+      "starting_state": "Requirement includes schemes, causality, term expansion and newbie comprehension",
+      "question": "Produce method",
+      "action": "Create Universal Architecture Explanation with inventory, typed edges, trace, glossary and Mermaid",
+      "tool": "dialogue or GitHub; exact historical parameter availability varies",
+      "rationale": "Produce method",
+      "expected_outcome": "traceable applicable experience",
+      "actual_outcome": "UAE v1 exists and includes synthetic CPU pathway",
+      "evidence_refs": [
+        "S1"
+      ],
+      "errors": [],
+      "lessons": [],
+      "decision": "retain only stated evidence class",
+      "next_step": "Ground and limit examples"
+    },
+    {
+      "sequence": 3,
+      "date": null,
+      "objective": "Ground and limit examples",
+      "starting_state": "UAE v1 exists and includes synthetic CPU pathway",
+      "question": "Ground and limit examples",
+      "action": "Distinguish CPU/ALU/FPU from Unix/OS and mark diagram logical simplification",
+      "tool": "dialogue or GitHub; exact historical parameter availability varies",
+      "rationale": "Ground and limit examples",
+      "expected_outcome": "traceable applicable experience",
+      "actual_outcome": "No real CPU manual or AG diagram validated against; no novice study",
+      "evidence_refs": [
+        "S1"
+      ],
+      "errors": [],
+      "lessons": [],
+      "decision": "retain only stated evidence class",
+      "next_step": "AE-T1"
+    }
+  ],
+  "environment": {
+    "model": null,
+    "hardware": null,
+    "software": "ChatGPT conversation and GitHub connector, no local runtime benchmark in this audit",
+    "seed": null
+  },
+  "observations": [
+    "An explanation needs two linked representations: global hierarchy and step-level causal trace.",
+    "A labeled arrow without payload, condition and source invites hidden assumptions.",
+    "A word like Unix must be classified as an OS rather than fabricated into an internal CPU hardware block.",
+    "Replacing unexplained acronym with another unexplained acronym defeats novice explanation."
+  ],
+  "results": [
+    {
+      "result": "UAE is a published explanatory methodology with documented input/output contract.",
+      "status": "observed",
+      "evidence_refs": [
+        "S1"
+      ],
+      "limitations": "Document publication, not evidence of educational effect."
+    },
+    {
+      "result": "The illustrated CPU execution chain reproduces any specific real processor.",
+      "status": "refuted",
+      "evidence_refs": [
+        "S1"
+      ],
+      "limitations": "Diagram explicitly educational and omits actual pipeline details."
+    },
+    {
+      "result": "Typed causal traces and progressive disclosure improve novice transfer to unseen diagrams.",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S1",
+        "S3"
+      ],
+      "limitations": "No novices, real manual, or independent test."
+    }
+  ],
+  "metrics": [],
+  "claims": [
+    {
+      "statement": "UAE is a published explanatory methodology with documented input/output contract.",
+      "status": "observed",
+      "evidence_refs": [
+        "S1"
+      ],
+      "limitations": "Document publication, not evidence of educational effect."
+    },
+    {
+      "statement": "The illustrated CPU execution chain reproduces any specific real processor.",
+      "status": "refuted",
+      "evidence_refs": [
+        "S1"
+      ],
+      "limitations": "Diagram explicitly educational and omits actual pipeline details."
+    },
+    {
+      "statement": "Typed causal traces and progressive disclosure improve novice transfer to unseen diagrams.",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S1",
+        "S3"
+      ],
+      "limitations": "No novices, real manual, or independent test."
+    }
+  ],
+  "breakthroughs": [
+    "An explanation needs two linked representations: global hierarchy and step-level causal trace.",
+    "A labeled arrow without payload, condition and source invites hidden assumptions.",
+    "A word like Unix must be classified as an OS rather than fabricated into an internal CPU hardware block."
+  ],
+  "heuristics": [
+    "UAE+ALG-0075: Inventory all source figures and blocks"
+  ],
+  "extracted_algorithms": [
+    {
+      "id": "UAE+ALG-0075",
+      "inputs": [
+        "source manifest",
+        "version",
+        "reader level"
+      ],
+      "preconditions": [
+        "primary diagram/source accessible"
+      ],
+      "steps": [
+        "Inventory all source figures and blocks",
+        "construct typed relation graph with confidence and locators",
+        "trace one observable input through states to result and failure path",
+        "explain why each block and arrow exists in progressively simple language",
+        "validate comprehension on held-out question and expert source audit"
+      ],
+      "outputs": [
+        "novice guide",
+        "graph",
+        "glossary",
+        "coverage report"
+      ],
+      "failure_modes": [
+        "invented arrows",
+        "unexplained acronyms",
+        "confused topology",
+        "not enough source"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "Potential confusion of software and hardware in novice questions",
+      "expected": "Correct level classification",
+      "actual": "Question conflated Unix and FPU in one CPU explanatory context",
+      "cause": "Category boundary ambiguity, not user error",
+      "cause_confidence": "moderate",
+      "fix": "Define every term and its layer; include OS/hardware boundary",
+      "verified_fix": "documented, not tested with novice",
+      "prevention": "Layer-classifier and cross-layer edge annotation",
+      "regression": "AE-T1",
+      "reproduction": null,
+      "attempted_fixes": [
+        "Define every term and its layer; include OS/hardware boundary"
+      ],
+      "regression_test": "AE-T1"
+    },
+    {
+      "symptom": "Simplified flowchart could be mistaken for physical hardware",
+      "expected": "Diagram version and abstraction disclosed",
+      "actual": "Method explicitly marks sketch as logical not chip-specific",
+      "cause": "Visualization can hide parallelism and topology",
+      "cause_confidence": "design risk",
+      "fix": "Separate physical topology versus execution flow and provenance",
+      "verified_fix": "specification only",
+      "prevention": "Compare node and edge inventory against original drawing",
+      "regression": "AE-T1",
+      "reproduction": null,
+      "attempted_fixes": [
+        "Separate physical topology versus execution flow and provenance"
+      ],
+      "regression_test": "AE-T1"
+    }
+  ],
+  "alternatives": [
+    "Retain baseline and reject any proposal without independent evidence",
+    "Reuse known canonical algorithms instead of allocating duplicate IDs"
+  ],
+  "decisions": [
+    "Preserve distinct evidence types",
+    "Use canonical existing knowledge with links"
+  ],
+  "tradeoffs": [
+    "Compact procedures improve inspectability but may hide exceptional branches",
+    "More comprehensive evaluation requires more compute and original evidence"
+  ],
+  "counterexamples": [
+    "Potential confusion of software and hardware in novice questions",
+    "Simplified flowchart could be mistaken for physical hardware"
+  ],
+  "transfer_candidates": [
+    {
+      "candidate": "OS kernel module explanations: file or interrupt path annotated by stages.",
+      "validation": "not performed"
+    },
+    {
+      "candidate": "Neural architecture: distinguish weight operations from routing and training.",
+      "validation": "not performed"
+    },
+    {
+      "candidate": "Enterprise workflows: separate decision, data movement and authorization edges.",
+      "validation": "not performed"
+    }
+  ],
+  "approximation_candidates": [],
+  "improvement_candidates": [
+    {
+      "id": "AE-T1",
+      "priority": 1,
+      "action": "Select one permissively available official CPU manual with diagrams; inventory pages and draw typed-edge graph with source anchors.",
+      "acceptance": "Expert correctness, all chosen diagram blocks accounted for, beginner quiz on unseen input paths.",
+      "dependencies": []
+    },
+    {
+      "id": "AE-T2",
+      "priority": 2,
+      "action": "Compare narrative summary versus UAE on same source with fresh novices or independent evaluators.",
+      "acceptance": "Report understanding, omissions, hallucinated edges, generation cost and evaluation limitations.",
+      "dependencies": [
+        "AE-T1"
+      ]
+    }
+  ],
+  "human_interventions": [
+    "User previously had to explicitly prompt batch continuation; this is a workflow cost, not a measured time delta"
+  ],
+  "automation_candidates": [
+    "Authorized GitHub content update + readback + manifest reconciliation without human copy/paste"
+  ],
+  "open_questions": [
+    "Can UAE explain a pinned CPU ISA or microarchitecture manual without undocumented connections?",
+    "Can an unfamiliar beginner predict which block receives a given input?",
+    "Does a typed-edge graph find errors that a narrative-only description misses?"
+  ],
+  "next_actions": [
+    {
+      "id": "AE-T1",
+      "priority": 1,
+      "action": "Select one permissively available official CPU manual with diagrams; inventory pages and draw typed-edge graph with source anchors.",
+      "acceptance": "Expert correctness, all chosen diagram blocks accounted for, beginner quiz on unseen input paths.",
+      "dependencies": []
+    },
+    {
+      "id": "AE-T2",
+      "priority": 2,
+      "action": "Compare narrative summary versus UAE on same source with fresh novices or independent evaluators.",
+      "acceptance": "Report understanding, omissions, hallucinated edges, generation cost and evaluation limitations.",
+      "dependencies": [
+        "AE-T1"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "phase": "design_and_evidence_capture",
+    "next": "AE-T1",
+    "pending": [
+      "AE-T1",
+      "AE-T2"
+    ],
+    "source_coverage": "public references and sanitized conversation, historical raw source partially unavailable"
+  },
+  "verification_status": {
+    "research_write": "pending",
+    "independent_execution": "not_run"
+  },
+  "journey": [
+    {
+      "sequence": 1,
+      "date": null,
+      "question": "Explain a complete architecture",
+      "action": "User proposes reusable explanation from arbitrary technical artifact, why each block exists and how all connect",
+      "actual_outcome": "Requirement includes schemes, causality, term expansion and newbie comprehension",
+      "evidence_refs": [
+        "S3"
+      ],
+      "confidence": "direct_dialogue"
+    },
+    {
+      "sequence": 2,
+      "date": null,
+      "question": "Produce method",
+      "action": "Create Universal Architecture Explanation with inventory, typed edges, trace, glossary and Mermaid",
+      "actual_outcome": "UAE v1 exists and includes synthetic CPU pathway",
+      "evidence_refs": [
+        "S1"
+      ],
+      "confidence": "direct_file_readback"
+    },
+    {
+      "sequence": 3,
+      "date": null,
+      "question": "Ground and limit examples",
+      "action": "Distinguish CPU/ALU/FPU from Unix/OS and mark diagram logical simplification",
+      "actual_outcome": "No real CPU manual or AG diagram validated against; no novice study",
+      "evidence_refs": [
+        "S1"
+      ],
+      "confidence": "direct_file_readback"
+    }
+  ],
+  "roadmaps": {
+    "actual": "journey.md",
+    "optimized": "journey.md (untested)",
+    "future": [
+      "AE-T1",
+      "AE-T2"
+    ]
+  }
+}

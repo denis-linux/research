@@ -1,0 +1,555 @@
+{
+  "id": "methodology-recommendation-refinement",
+  "title": "Mass methodology refinement: 78 recommendations, evidence debt and human-first execution",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "publication_verified_empirical_validation_pending",
+  "tags": [
+    "methodologies",
+    "publication-audit",
+    "human-first",
+    "evaluation",
+    "experience-extraction"
+  ],
+  "related_ids": [
+    "ALG-0034",
+    "ALG-0070",
+    "ALG-0077",
+    "SDMR"
+  ],
+  "objective": "Extract evidence and failure modes from SDMR 2.0→2.1 and ten bounded recommendation batches, and convert publication into an honest quality-gated research programme.",
+  "success_criteria": [
+    "Confirm 78 recommendation artifacts and index coverage",
+    "Separate published instructions from independently evaluated scientific methods",
+    "Define reproducible pilot comparing original drafts and revised procedures"
+  ],
+  "initial_state": "A catalog of 63 proposed methods and 15 project concepts existed as short drafts, with eight P1 items selected first.",
+  "constraints": [
+    "Only sanitized non-personal technical summary may be published",
+    "Do not conflate documents or synthetic examples with physical experimental results",
+    "Earlier conversation sections may be compressed"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://github.com/denis-linux/methodology/blob/main/source-driven-methodology-refinement.md",
+      "provenance": "current GitHub file read in this audit; version 2.1",
+      "access": "public; full primary methodology",
+      "version": null,
+      "license": "public GitHub reference; license not independently checked"
+    },
+    {
+      "id": "S2",
+      "url": "https://github.com/denis-linux/methodology/tree/main/recommendations",
+      "provenance": "GitHub recommendation catalog; individual file updates reported across visible dialogue and earlier compressed context",
+      "access": "public",
+      "version": null,
+      "license": "public GitHub reference; license not independently checked"
+    },
+    {
+      "id": "S3",
+      "url": "https://github.com/denis-linux/methodology/commit/32eda1b50a212030804565ee0c6f67aa5d9d92fa",
+      "provenance": "visible successful GitHub write of sixth final project entries; exact per-file readback in dialogue",
+      "access": "public",
+      "version": null,
+      "license": "public GitHub reference; license not independently checked"
+    },
+    {
+      "id": "S4",
+      "url": "https://github.com/denis-linux/methodology/commit/806e49f6e81e649a90fd1299012a142527dd0138",
+      "provenance": "visible batch-9 GitHub write and exact readback in dialogue",
+      "access": "public",
+      "version": null,
+      "license": "public GitHub reference; license not independently checked"
+    },
+    {
+      "id": "S5",
+      "url": "https://github.com/denis-linux/methodology/commit/d4b3782f8896b30e6893eef8f986beeba34085b3",
+      "provenance": "visible batch-8 GitHub write and exact readback in dialogue",
+      "access": "public",
+      "version": null,
+      "license": "public GitHub reference; license not independently checked"
+    },
+    {
+      "id": "S6",
+      "url": "https://github.com/denis-linux/methodology/commit/33ef9953da3c8ca1b4d086b113987536a3b37b8c",
+      "provenance": "visible batch-7 GitHub write and exact readback in dialogue",
+      "access": "public",
+      "version": null,
+      "license": "public GitHub reference; license not independently checked"
+    },
+    {
+      "id": "S7",
+      "url": "https://github.com/denis-linux/methodology/commit/07e7dc27daefa5d99eef1134c58396a2827d5d7c",
+      "provenance": "visible batch-6 GitHub write and exact readback in dialogue",
+      "access": "public",
+      "version": null,
+      "license": "public GitHub reference; license not independently checked"
+    },
+    {
+      "id": "S8",
+      "url": "https://github.com/denis-linux/methodology/commit/ea55ca17518e608d1103dc72fca17aab670ca32a",
+      "provenance": "SDMR 2.1 update reported in earlier compressed context; not independently rechecked at historical revision this turn",
+      "access": "public link; historical summary",
+      "version": null,
+      "license": "public GitHub reference; license not independently checked"
+    },
+    {
+      "id": "S9",
+      "provenance": "sanitized current conversation and earlier compressed conversation summary",
+      "access": "private contextual evidence; not published verbatim",
+      "version": null,
+      "license": null
+    }
+  ],
+  "actions": [
+    {
+      "sequence": 1,
+      "date": null,
+      "objective": "Build systematic recommendation library",
+      "starting_state": "A catalog of 63 proposed methods and 15 project concepts existed as short drafts, with eight P1 items selected first.",
+      "question": "Build systematic recommendation library",
+      "action": "Create 63 methodology suggestions + 15 projects, each own file",
+      "tool": "dialogue or GitHub; exact historical parameter availability varies",
+      "rationale": "Build systematic recommendation library",
+      "expected_outcome": "traceable applicable experience",
+      "actual_outcome": "Previously reported 78 recommendation files",
+      "evidence_refs": [
+        "S2",
+        "S9"
+      ],
+      "errors": [],
+      "lessons": [],
+      "decision": "retain only stated evidence class",
+      "next_step": "Make improvement evidence-grounded"
+    },
+    {
+      "sequence": 2,
+      "date": null,
+      "objective": "Make improvement evidence-grounded",
+      "starting_state": "Previously reported 78 recommendation files",
+      "question": "Make improvement evidence-grounded",
+      "action": "Publish SDMR; then extend SDMR to source/claim, independent evaluation and human-readable contracts",
+      "tool": "dialogue or GitHub; exact historical parameter availability varies",
+      "rationale": "Make improvement evidence-grounded",
+      "expected_outcome": "traceable applicable experience",
+      "actual_outcome": "SDMR 2.1 file directly read",
+      "evidence_refs": [
+        "S1",
+        "S8"
+      ],
+      "errors": [],
+      "lessons": [],
+      "decision": "retain only stated evidence class",
+      "next_step": "Check first eight"
+    },
+    {
+      "sequence": 3,
+      "date": null,
+      "objective": "Check first eight",
+      "starting_state": "SDMR 2.1 file directly read",
+      "question": "Check first eight",
+      "action": "Review first eight outputs and collect user correction about vague steps and metaphor-decoding cost",
+      "tool": "dialogue or GitHub; exact historical parameter availability varies",
+      "rationale": "Check first eight",
+      "expected_outcome": "traceable applicable experience",
+      "actual_outcome": "Decision to separate human-oriented teaching and structured AI execution; no resource savings measured",
+      "evidence_refs": [
+        "S1",
+        "S9"
+      ],
+      "errors": [],
+      "lessons": [],
+      "decision": "retain only stated evidence class",
+      "next_step": "Refine all suggestions"
+    },
+    {
+      "sequence": 4,
+      "date": null,
+      "objective": "Refine all suggestions",
+      "starting_state": "Decision to separate human-oriented teaching and structured AI execution; no resource savings measured",
+      "question": "Refine all suggestions",
+      "action": "Publish bounded batches with 8/8/8/8/8/8/8/8/8/6 entries, commit and read back",
+      "tool": "dialogue or GitHub; exact historical parameter availability varies",
+      "rationale": "Refine all suggestions",
+      "expected_outcome": "traceable applicable experience",
+      "actual_outcome": "Reported 78/78 published; visible GitHub readbacks for batches 6–10, earlier batches only compressed history",
+      "evidence_refs": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S9"
+      ],
+      "errors": [],
+      "lessons": [],
+      "decision": "retain only stated evidence class",
+      "next_step": "Audit evidence quality"
+    },
+    {
+      "sequence": 5,
+      "date": null,
+      "objective": "Audit evidence quality",
+      "starting_state": "Reported 78/78 published; visible GitHub readbacks for batches 6–10, earlier batches only compressed history",
+      "question": "Audit evidence quality",
+      "action": "Inspect workflow requirements and representative resulting methodological contracts",
+      "tool": "dialogue or GitHub; exact historical parameter availability varies",
+      "rationale": "Audit evidence quality",
+      "expected_outcome": "traceable applicable experience",
+      "actual_outcome": "Added human guide, numbered algorithm, synthetic case, input/output contract, failure, acceptance and English summary; specialized source search and independent execution not performed",
+      "evidence_refs": [
+        "S1",
+        "S2",
+        "S9"
+      ],
+      "errors": [],
+      "lessons": [],
+      "decision": "retain only stated evidence class",
+      "next_step": "MR-T1"
+    }
+  ],
+  "environment": {
+    "model": null,
+    "hardware": null,
+    "software": "ChatGPT conversation and GitHub connector, no local runtime benchmark in this audit",
+    "seed": null
+  },
+  "observations": [
+    "Tool write success and exact readback support persistence of the checked batches, not method effectiveness.",
+    "A fixed shared template produced broad procedural coverage quickly but repeated generic source placeholders and did not verify subject-specific literature.",
+    "SDMR 2.1 explicitly required primary-source review before claiming evidence-grounded refinement; the actual batches largely added provisional executable descriptions without that review.",
+    "User asked repeatedly to continue batches; next stage was independent evaluation rather than further generic rewriting.",
+    "Numeric 78/78 denotes preliminary drafting coverage, not scientific validation or implemented projects."
+  ],
+  "results": [
+    {
+      "result": "The available trace reports 78 of 78 catalog entries received SDMR 2.1 sections; final visible batches have exact-file readbacks.",
+      "status": "observed",
+      "evidence_refs": [
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S9"
+      ],
+      "limitations": "Historical first batches depend on compressed context; complete 78-content audit not repeated in this pass."
+    },
+    {
+      "result": "The revisions improve novice comprehension, decision quality or compute efficiency.",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S1",
+        "S9"
+      ],
+      "limitations": "No paired human comprehension or model benchmark performed."
+    },
+    {
+      "result": "The 15 project descriptions were implemented and tested.",
+      "status": "refuted",
+      "evidence_refs": [
+        "S2"
+      ],
+      "limitations": "Specification drafts, not implementations; 'refuted' only as characterization of deliverables."
+    }
+  ],
+  "metrics": [],
+  "claims": [
+    {
+      "statement": "The available trace reports 78 of 78 catalog entries received SDMR 2.1 sections; final visible batches have exact-file readbacks.",
+      "status": "observed",
+      "evidence_refs": [
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S9"
+      ],
+      "limitations": "Historical first batches depend on compressed context; complete 78-content audit not repeated in this pass."
+    },
+    {
+      "statement": "The revisions improve novice comprehension, decision quality or compute efficiency.",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S1",
+        "S9"
+      ],
+      "limitations": "No paired human comprehension or model benchmark performed."
+    },
+    {
+      "statement": "The 15 project descriptions were implemented and tested.",
+      "status": "refuted",
+      "evidence_refs": [
+        "S2"
+      ],
+      "limitations": "Specification drafts, not implementations; 'refuted' only as characterization of deliverables."
+    }
+  ],
+  "breakthroughs": [
+    "Tool write success and exact readback support persistence of the checked batches, not method effectiveness.",
+    "A fixed shared template produced broad procedural coverage quickly but repeated generic source placeholders and did not verify subject-specific literature.",
+    "SDMR 2.1 explicitly required primary-source review before claiming evidence-grounded refinement; the actual batches largely added provisional executable descriptions without that review."
+  ],
+  "heuristics": [
+    "SDMR+ALG-0070+ALG-0077: Reconcile manifest and existing artifacts",
+    "SDMR+ALG-0034: Compare contract completeness and failure branches"
+  ],
+  "extracted_algorithms": [
+    {
+      "id": "SDMR+ALG-0070+ALG-0077",
+      "inputs": [
+        "manifest of 78 targets",
+        "repository revision",
+        "quality stages",
+        "budget"
+      ],
+      "preconditions": [
+        "authorized GitHub access",
+        "frozen target set"
+      ],
+      "steps": [
+        "Reconcile manifest and existing artifacts",
+        "only modify missing semantic delta in bounded batches",
+        "write and read back exact content and index",
+        "mark each file drafting/source-verified/tested/implemented separately",
+        "checkpoint unresolved gates and continue"
+      ],
+      "outputs": [
+        "version-scoped evidence receipt",
+        "unvalidated-evidence queue"
+      ],
+      "failure_modes": [
+        "incorrect completion claim",
+        "stale index",
+        "duplicate batch",
+        "wrong content at correct path"
+      ]
+    },
+    {
+      "id": "SDMR+ALG-0034",
+      "inputs": [
+        "old/new methods",
+        "novice tasks",
+        "fixed agent tools"
+      ],
+      "preconditions": [
+        "frozen acceptance and budget"
+      ],
+      "steps": [
+        "Compare contract completeness and failure branches",
+        "test actual task execution with novices and models",
+        "measure correctness and total tokens/latency",
+        "accept improvement only if quality not degraded"
+      ],
+      "outputs": [
+        "comparable reports",
+        "counterexamples"
+      ],
+      "failure_modes": [
+        "synthetic example mistaken for experiment",
+        "changing evaluator",
+        "sample contamination"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "Some revised methodology steps remained abstract and metaphors increased interpretation work",
+      "expected": "Novice can act without decoding metaphors",
+      "actual": "User requested SDMR clarification and refinement",
+      "cause": "Likely incomplete input/action/output/branch definitions in early drafts",
+      "cause_confidence": "moderate, qualitative feedback",
+      "fix": "SDMR 2.1 human/AI separation, stable fields, explicit failures, synthetic worked examples",
+      "verified_fix": "text published, comprehension improvement untested",
+      "prevention": "Independent novice and agent execution on unseen tasks",
+      "regression": "MR-T1",
+      "reproduction": null,
+      "attempted_fixes": [
+        "SDMR 2.1 human/AI separation, stable fields, explicit failures, synthetic worked examples"
+      ],
+      "regression_test": "MR-T1"
+    },
+    {
+      "symptom": "Completion count risks being treated as demonstrated effectiveness",
+      "expected": "Distinguish source-reviewed, authored, tested and implemented",
+      "actual": "78/78 counted provisional drafts; no source-specific systematic review",
+      "cause": "Throughput proxy conflated with validation",
+      "cause_confidence": "high from the visible process",
+      "fix": "Stage-aware status ledger and scientific-evidence followup",
+      "verified_fix": "proposed, untested",
+      "prevention": "Separate drafting/source/experiment/deployment gates",
+      "regression": "MR-T2",
+      "reproduction": null,
+      "attempted_fixes": [
+        "Stage-aware status ledger and scientific-evidence followup"
+      ],
+      "regression_test": "MR-T2"
+    }
+  ],
+  "alternatives": [
+    "Retain baseline and reject any proposal without independent evidence",
+    "Reuse known canonical algorithms instead of allocating duplicate IDs"
+  ],
+  "decisions": [
+    "Preserve distinct evidence types",
+    "Use canonical existing knowledge with links"
+  ],
+  "tradeoffs": [
+    "Compact procedures improve inspectability but may hide exceptional branches",
+    "More comprehensive evaluation requires more compute and original evidence"
+  ],
+  "counterexamples": [
+    "Some revised methodology steps remained abstract and metaphors increased interpretation work",
+    "Completion count risks being treated as demonstrated effectiveness"
+  ],
+  "transfer_candidates": [
+    {
+      "candidate": "Technical-documentation rewrite: distinguish published handbook from novice-tested instructions.",
+      "validation": "not performed"
+    },
+    {
+      "candidate": "Agent skills registry: draft skill does not imply runnable tool or held-out competence.",
+      "validation": "not performed"
+    },
+    {
+      "candidate": "Continuous integration: artifact completeness versus functional quality gates.",
+      "validation": "not performed"
+    }
+  ],
+  "approximation_candidates": [],
+  "improvement_candidates": [
+    {
+      "id": "MR-T1",
+      "priority": 1,
+      "action": "Select 8 stratified recommendations; create frozen novel tasks, test original versus SDMR 2.1 with same model, tools and total token budget.",
+      "acceptance": "Correctness and edge cases, clarification count, full token/time cost; logs and uncertainty.",
+      "dependencies": []
+    },
+    {
+      "id": "MR-T2",
+      "priority": 2,
+      "action": "Audit and label source review, runnable validity and implementation stage for 78 manifest entries.",
+      "acceptance": "Each entry has explicit evidence stage and provenance; no inference from presence of section.",
+      "dependencies": []
+    }
+  ],
+  "human_interventions": [
+    "User previously had to explicitly prompt batch continuation; this is a workflow cost, not a measured time delta"
+  ],
+  "automation_candidates": [
+    "Authorized GitHub content update + readback + manifest reconciliation without human copy/paste"
+  ],
+  "open_questions": [
+    "Which of the 78 entries have primary-source claim matrices?",
+    "Can human-first SDMR outperform generic rewrite on unseen task correctness at equal total compute?",
+    "Does separate human versus AI representation reduce unnecessary clarifications without losing edge cases?"
+  ],
+  "next_actions": [
+    {
+      "id": "MR-T1",
+      "priority": 1,
+      "action": "Select 8 stratified recommendations; create frozen novel tasks, test original versus SDMR 2.1 with same model, tools and total token budget.",
+      "acceptance": "Correctness and edge cases, clarification count, full token/time cost; logs and uncertainty.",
+      "dependencies": []
+    },
+    {
+      "id": "MR-T2",
+      "priority": 2,
+      "action": "Audit and label source review, runnable validity and implementation stage for 78 manifest entries.",
+      "acceptance": "Each entry has explicit evidence stage and provenance; no inference from presence of section.",
+      "dependencies": []
+    }
+  ],
+  "checkpoint": {
+    "phase": "design_and_evidence_capture",
+    "next": "MR-T1",
+    "pending": [
+      "MR-T1",
+      "MR-T2"
+    ],
+    "source_coverage": "public references and sanitized conversation, historical raw source partially unavailable"
+  },
+  "verification_status": {
+    "research_write": "pending",
+    "independent_execution": "not_run"
+  },
+  "journey": [
+    {
+      "sequence": 1,
+      "date": null,
+      "question": "Build systematic recommendation library",
+      "action": "Create 63 methodology suggestions + 15 projects, each own file",
+      "actual_outcome": "Previously reported 78 recommendation files",
+      "evidence_refs": [
+        "S2",
+        "S9"
+      ],
+      "confidence": "secondary_dialogue_summary"
+    },
+    {
+      "sequence": 2,
+      "date": null,
+      "question": "Make improvement evidence-grounded",
+      "action": "Publish SDMR; then extend SDMR to source/claim, independent evaluation and human-readable contracts",
+      "actual_outcome": "SDMR 2.1 file directly read",
+      "evidence_refs": [
+        "S1",
+        "S8"
+      ],
+      "confidence": "direct_readback_of_current_file"
+    },
+    {
+      "sequence": 3,
+      "date": null,
+      "question": "Check first eight",
+      "action": "Review first eight outputs and collect user correction about vague steps and metaphor-decoding cost",
+      "actual_outcome": "Decision to separate human-oriented teaching and structured AI execution; no resource savings measured",
+      "evidence_refs": [
+        "S1",
+        "S9"
+      ],
+      "confidence": "dialogue_observation"
+    },
+    {
+      "sequence": 4,
+      "date": null,
+      "question": "Refine all suggestions",
+      "action": "Publish bounded batches with 8/8/8/8/8/8/8/8/8/6 entries, commit and read back",
+      "actual_outcome": "Reported 78/78 published; visible GitHub readbacks for batches 6–10, earlier batches only compressed history",
+      "evidence_refs": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S9"
+      ],
+      "confidence": "mixed_direct_and_secondary"
+    },
+    {
+      "sequence": 5,
+      "date": null,
+      "question": "Audit evidence quality",
+      "action": "Inspect workflow requirements and representative resulting methodological contracts",
+      "actual_outcome": "Added human guide, numbered algorithm, synthetic case, input/output contract, failure, acceptance and English summary; specialized source search and independent execution not performed",
+      "evidence_refs": [
+        "S1",
+        "S2",
+        "S9"
+      ],
+      "confidence": "direct_structure_and_dialogue"
+    }
+  ],
+  "roadmaps": {
+    "actual": "journey.md",
+    "optimized": "journey.md (untested)",
+    "future": [
+      "MR-T1",
+      "MR-T2"
+    ]
+  }
+}

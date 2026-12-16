@@ -1,0 +1,402 @@
+{
+  "id": "constraint-driven-experience-learning",
+  "title": "Constraint-driven targeted algorithm-skill practice: ablation is not learning",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "hypothesis_design_only",
+  "tags": [
+    "constraint-learning",
+    "ablation",
+    "algorithm-generation",
+    "skill-transfer",
+    "controlled-trials"
+  ],
+  "related_ids": [
+    "ALG-0021",
+    "ALG-0034",
+    "CDEL"
+  ],
+  "objective": "Test whether limiting a shortcut during controlled practice improves subsequent algorithm synthesis on held-out tasks; isolate exposure, memory and weight-update effects.",
+  "success_criteria": [
+    "Matched baseline and intervention under equal training and evaluation budgets",
+    "Unseen task correctness and transfer, not just repetition",
+    "Explicit distinction among tool restriction, parameter ablation, external memory and weight training"
+  ],
+  "initial_state": "User suggests taking an already trained model, removing a helper/parameter, and forcing algorithm invention to build skill.",
+  "constraints": [
+    "Only sanitized non-personal technical summary may be published",
+    "Do not conflate documents or synthetic examples with physical experimental results",
+    "Earlier conversation sections may be compressed"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://github.com/denis-linux/methodology/blob/main/constraint-driven-experience-learning.md",
+      "provenance": "CDEL v0.2 read in current audit, includes EFAC same-concept alias and factorial design",
+      "access": "public",
+      "version": null,
+      "license": "public GitHub reference; license not independently checked"
+    },
+    {
+      "id": "S2",
+      "url": "https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0021.json",
+      "provenance": "counterfactual ablation algorithm read in current audit",
+      "access": "public",
+      "version": null,
+      "license": "public GitHub reference; license not independently checked"
+    },
+    {
+      "id": "S3",
+      "url": "https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0034.json",
+      "provenance": "before/after extraction algorithm read in current audit",
+      "access": "public",
+      "version": null,
+      "license": "public GitHub reference; license not independently checked"
+    },
+    {
+      "id": "S4",
+      "provenance": "sanitized current user idea about removal of helper mechanism",
+      "access": "private abstract",
+      "version": null,
+      "license": null
+    }
+  ],
+  "actions": [
+    {
+      "sequence": 1,
+      "date": null,
+      "objective": "Induce target algorithm-generation behavior",
+      "starting_state": "User suggests taking an already trained model, removing a helper/parameter, and forcing algorithm invention to build skill.",
+      "question": "Induce target algorithm-generation behavior",
+      "action": "Propose restricting a model's habitual shortcut and assign tasks forcing new algorithms",
+      "tool": "dialogue or GitHub; exact historical parameter availability varies",
+      "rationale": "Induce target algorithm-generation behavior",
+      "expected_outcome": "traceable applicable experience",
+      "actual_outcome": "Theory stated, no actual training run reported in accessible current dialogue",
+      "evidence_refs": [
+        "S4"
+      ],
+      "errors": [],
+      "lessons": [],
+      "decision": "retain only stated evidence class",
+      "next_step": "Separate restriction from capability loss"
+    },
+    {
+      "sequence": 2,
+      "date": null,
+      "objective": "Separate restriction from capability loss",
+      "starting_state": "Theory stated, no actual training run reported in accessible current dialogue",
+      "question": "Separate restriction from capability loss",
+      "action": "Document CDEL: remove tool availability instead of altering weights; keep verifier and safe primitives",
+      "tool": "dialogue or GitHub; exact historical parameter availability varies",
+      "rationale": "Separate restriction from capability loss",
+      "expected_outcome": "traceable applicable experience",
+      "actual_outcome": "CDEL v0.2 includes conditional curriculum and control design",
+      "evidence_refs": [
+        "S1"
+      ],
+      "errors": [],
+      "lessons": [],
+      "decision": "retain only stated evidence class",
+      "next_step": "Avoid duplicate concept"
+    },
+    {
+      "sequence": 3,
+      "date": null,
+      "objective": "Avoid duplicate concept",
+      "starting_state": "CDEL v0.2 includes conditional curriculum and control design",
+      "question": "Avoid duplicate concept",
+      "action": "Check EFAC extension is alias of CDEL",
+      "tool": "dialogue or GitHub; exact historical parameter availability varies",
+      "rationale": "Avoid duplicate concept",
+      "expected_outcome": "traceable applicable experience",
+      "actual_outcome": "Existing CDEL explicitly treats EFAC as same idea, no separate methodology needed",
+      "evidence_refs": [
+        "S1"
+      ],
+      "errors": [],
+      "lessons": [],
+      "decision": "retain only stated evidence class",
+      "next_step": "CDEL-T1"
+    }
+  ],
+  "environment": {
+    "model": null,
+    "hardware": null,
+    "software": "ChatGPT conversation and GitHub connector, no local runtime benchmark in this audit",
+    "seed": null
+  },
+  "observations": [
+    "Task forcing can increase observed use of a behavior without changing underlying model weights.",
+    "If a familiar library is removed, more generated code does not imply better algorithmic skill; correctness can fall.",
+    "Independent success on fresh families after restoring ordinary tools is a stronger transfer indicator than output length in restricted tasks.",
+    "Ablating a physical model component can damage unrelated skills; tool permission restriction is a reversible first intervention."
+  ],
+  "results": [
+    {
+      "result": "CDEL specification and EFAC same-concept extension are saved in methodology.",
+      "status": "observed",
+      "evidence_refs": [
+        "S1"
+      ],
+      "limitations": "No experimental learning effect shown."
+    },
+    {
+      "result": "Artificial restrictions cause persistent improved novel algorithm synthesis.",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S1",
+        "S4"
+      ],
+      "limitations": "No controlled training run, heldout outcomes or novelty review."
+    },
+    {
+      "result": "Restricting tools updates neural network weights by itself.",
+      "status": "refuted",
+      "evidence_refs": [
+        "S1"
+      ],
+      "limitations": "Weight updates require a separate training procedure."
+    }
+  ],
+  "metrics": [],
+  "claims": [
+    {
+      "statement": "CDEL specification and EFAC same-concept extension are saved in methodology.",
+      "status": "observed",
+      "evidence_refs": [
+        "S1"
+      ],
+      "limitations": "No experimental learning effect shown."
+    },
+    {
+      "statement": "Artificial restrictions cause persistent improved novel algorithm synthesis.",
+      "status": "hypothesis",
+      "evidence_refs": [
+        "S1",
+        "S4"
+      ],
+      "limitations": "No controlled training run, heldout outcomes or novelty review."
+    },
+    {
+      "statement": "Restricting tools updates neural network weights by itself.",
+      "status": "refuted",
+      "evidence_refs": [
+        "S1"
+      ],
+      "limitations": "Weight updates require a separate training procedure."
+    }
+  ],
+  "breakthroughs": [
+    "Task forcing can increase observed use of a behavior without changing underlying model weights.",
+    "If a familiar library is removed, more generated code does not imply better algorithmic skill; correctness can fall.",
+    "Independent success on fresh families after restoring ordinary tools is a stronger transfer indicator than output length in restricted tasks."
+  ],
+  "heuristics": [
+    "CDEL+ALG-0021+0034: Measure pre-intervention skill"
+  ],
+  "extracted_algorithms": [
+    {
+      "id": "CDEL+ALG-0021+0034",
+      "inputs": [
+        "fixed model",
+        "target skill",
+        "shortcut catalog",
+        "matched tasks",
+        "independent evaluator",
+        "budget"
+      ],
+      "preconditions": [
+        "safe reversible tool controls",
+        "access to test runner"
+      ],
+      "steps": [
+        "Measure pre-intervention skill",
+        "randomize practice with and without shortcut restriction",
+        "keep feedback/experience budget matched",
+        "separately manipulate external memory and training",
+        "remove restrictions for equal-condition held-out transfer tests",
+        "record errors, regressions, cost and uncertainty"
+      ],
+      "outputs": [
+        "per-arm raw logs",
+        "skill comparison",
+        "transfer or null result"
+      ],
+      "failure_modes": [
+        "distribution shift",
+        "shortcut leakage",
+        "evaluation leakage",
+        "confusing retrieval with learning"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "Risk of mistaking forced algorithm output for trained intelligence",
+      "expected": "Demonstrated transfer after intervention",
+      "actual": "Only design and illustrated sorting example; no measured improvement",
+      "cause": "Behavioral elicitation and learning are different mechanisms",
+      "cause_confidence": "high conceptual distinction",
+      "fix": "Matched controlled trials and post-intervention held-out evaluation",
+      "verified_fix": "proposed only",
+      "prevention": "Gate claim on observed held-out transfer; frozen evaluator",
+      "regression": "CDEL-T1",
+      "reproduction": null,
+      "attempted_fixes": [
+        "Matched controlled trials and post-intervention held-out evaluation"
+      ],
+      "regression_test": "CDEL-T1"
+    },
+    {
+      "symptom": "Potential shortcut bypass or contamination",
+      "expected": "Valid isolated restriction",
+      "actual": "Not executed",
+      "cause": "Uncontrolled access to memorized and external algorithms possible",
+      "cause_confidence": "test risk",
+      "fix": "Tool policy and task generation with independent hidden tests",
+      "verified_fix": null,
+      "prevention": "Capture tool calls and compare with unrestricted arm",
+      "regression": "CDEL-T1",
+      "reproduction": null,
+      "attempted_fixes": [
+        "Tool policy and task generation with independent hidden tests"
+      ],
+      "regression_test": "CDEL-T1"
+    }
+  ],
+  "alternatives": [
+    "Retain baseline and reject any proposal without independent evidence",
+    "Reuse known canonical algorithms instead of allocating duplicate IDs"
+  ],
+  "decisions": [
+    "Preserve distinct evidence types",
+    "Use canonical existing knowledge with links"
+  ],
+  "tradeoffs": [
+    "Compact procedures improve inspectability but may hide exceptional branches",
+    "More comprehensive evaluation requires more compute and original evidence"
+  ],
+  "counterexamples": [
+    "Risk of mistaking forced algorithm output for trained intelligence",
+    "Potential shortcut bypass or contamination"
+  ],
+  "transfer_candidates": [
+    {
+      "candidate": "Systems optimization training: restrict a profiler as a controlled study only, then restore it for production.",
+      "validation": "not performed"
+    },
+    {
+      "candidate": "Architecture design practice: require design under component availability constraints and test new domains.",
+      "validation": "not performed"
+    },
+    {
+      "candidate": "Agent selection skills: hide rote answers for practice, restore normal resources during final assessment.",
+      "validation": "not performed"
+    }
+  ],
+  "approximation_candidates": [],
+  "improvement_candidates": [
+    {
+      "id": "CDEL-T1",
+      "priority": 1,
+      "action": "Create a synthetic safe task suite with train/heldout families and frozen evaluator. Test unrestricted versus restricted tool use, with and without verified external memory.",
+      "acceptance": "Per-arm correctness, cost, failures and post-restriction transfer; hold all other conditions constant.",
+      "dependencies": []
+    },
+    {
+      "id": "CDEL-T2",
+      "priority": 2,
+      "action": "If a real training loop is available, add matched weight-update condition with learning curves and unrelated-skill regression.",
+      "acceptance": "Independent heldout gains and rollback, no novelty claim without literature search.",
+      "dependencies": [
+        "CDEL-T1"
+      ]
+    }
+  ],
+  "human_interventions": [
+    "User previously had to explicitly prompt batch continuation; this is a workflow cost, not a measured time delta"
+  ],
+  "automation_candidates": [
+    "Authorized GitHub content update + readback + manifest reconciliation without human copy/paste"
+  ],
+  "open_questions": [
+    "Can restrictions improve correctness of algorithm design rather than merely increase effort?",
+    "Does external verified memory outperform restricting it?",
+    "Which restrictions preserve unrelated abilities and reduce total learning cost?"
+  ],
+  "next_actions": [
+    {
+      "id": "CDEL-T1",
+      "priority": 1,
+      "action": "Create a synthetic safe task suite with train/heldout families and frozen evaluator. Test unrestricted versus restricted tool use, with and without verified external memory.",
+      "acceptance": "Per-arm correctness, cost, failures and post-restriction transfer; hold all other conditions constant.",
+      "dependencies": []
+    },
+    {
+      "id": "CDEL-T2",
+      "priority": 2,
+      "action": "If a real training loop is available, add matched weight-update condition with learning curves and unrelated-skill regression.",
+      "acceptance": "Independent heldout gains and rollback, no novelty claim without literature search.",
+      "dependencies": [
+        "CDEL-T1"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "phase": "design_and_evidence_capture",
+    "next": "CDEL-T1",
+    "pending": [
+      "CDEL-T1",
+      "CDEL-T2"
+    ],
+    "source_coverage": "public references and sanitized conversation, historical raw source partially unavailable"
+  },
+  "verification_status": {
+    "research_write": "pending",
+    "independent_execution": "not_run"
+  },
+  "journey": [
+    {
+      "sequence": 1,
+      "date": null,
+      "question": "Induce target algorithm-generation behavior",
+      "action": "Propose restricting a model's habitual shortcut and assign tasks forcing new algorithms",
+      "actual_outcome": "Theory stated, no actual training run reported in accessible current dialogue",
+      "evidence_refs": [
+        "S4"
+      ],
+      "confidence": "direct_dialogue"
+    },
+    {
+      "sequence": 2,
+      "date": null,
+      "question": "Separate restriction from capability loss",
+      "action": "Document CDEL: remove tool availability instead of altering weights; keep verifier and safe primitives",
+      "actual_outcome": "CDEL v0.2 includes conditional curriculum and control design",
+      "evidence_refs": [
+        "S1"
+      ],
+      "confidence": "direct_document"
+    },
+    {
+      "sequence": 3,
+      "date": null,
+      "question": "Avoid duplicate concept",
+      "action": "Check EFAC extension is alias of CDEL",
+      "actual_outcome": "Existing CDEL explicitly treats EFAC as same idea, no separate methodology needed",
+      "evidence_refs": [
+        "S1"
+      ],
+      "confidence": "direct_document"
+    }
+  ],
+  "roadmaps": {
+    "actual": "journey.md",
+    "optimized": "journey.md (untested)",
+    "future": [
+      "CDEL-T1",
+      "CDEL-T2"
+    ]
+  }
+}
