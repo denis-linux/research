@@ -415,5 +415,257 @@
     ],
     "resume": "start with fault-injection fixtures; do not repeat already recorded architecture design"
   },
-  "verification_status": "Historical commits observed; current study readback to be performed; no independent runtime validation"
+  "verification_status": "Historical commits observed; current study readback to be performed; no independent runtime validation",
+  "deep_audit": {
+    "status": "candidate mechanisms; synthetic checks only",
+    "scope": "semantic extension of existing visible-history audit; no raw messages, personal details or private references",
+    "candidates": [
+      {
+        "n": "Ambiguity-aware inverse recovery",
+        "obs": "A recipe can point to multiple tools; tool existence alone does not determine the original recipe.",
+        "mechanism": "Inverse mapping is generally one-to-many; redundant representations help only if failure domains and reconstruction constraints are adequate.",
+        "principle": "Recover a missing representation only when trusted evidence discriminates a compatible candidate; otherwise abstain or request missing constraints.",
+        "steps": [
+          "identify missing representation and intended contract",
+          "retrieve independent verified metadata",
+          "filter by version, permissions, inputs and postconditions",
+          "if multiple plausible compositions remain, compare safe discriminating tests or abstain",
+          "publish minimal repair and verify"
+        ],
+        "examples": [
+          "recover a missing build recipe from artifacts",
+          "reconstruct a laboratory procedure from instrument records"
+        ],
+        "limits": "shared corruption can destroy both representations; unique match is necessary in the toy fixture but not sufficient in real systems",
+        "counterexample": "two approved scripts measure different notions of available memory",
+        "test": "inject ambiguous and untrusted candidates, shared failure and wrong version; compare naive existence-only recovery"
+      },
+      {
+        "n": "Deficit-localized learning",
+        "obs": "A teacher is needed only after both instruction and tool lookup fail; a missing recipe can coexist with a working executable.",
+        "mechanism": "Information gap differs from capability gap, execution gap and validation gap.",
+        "principle": "Buy or learn only the missing causal dependency, not the entire solution.",
+        "steps": [
+          "define postcondition",
+          "inspect existing resources and dependencies",
+          "classify earliest missing transition",
+          "retrieve or synthesize only missing component",
+          "test integration"
+        ],
+        "examples": [
+          "learn only missing prerequisite in a course",
+          "repair a CI pipeline rather than rewrite it"
+        ],
+        "limits": "interactions may require redesign; local repair not always globally optimal",
+        "counterexample": "all components pass individually but incompatible interfaces fail together",
+        "test": "compare partial repair vs full regeneration with matched success and lifecycle cost"
+      },
+      {
+        "n": "Replay with side-effect reconciliation",
+        "obs": "New skill is saved and then executed through ordinary route; verification of publication is a distinct action.",
+        "mechanism": "Common entrypoint reduces train/serve divergence, but replay after an uncertain side effect can duplicate actions.",
+        "principle": "Use a single validated path, with explicit effect state and stable operation identity.",
+        "steps": [
+          "classify pure/read-only versus effectful steps",
+          "assign stable operation ID",
+          "test in isolation without real side effects",
+          "on uncertain execution reconcile receipt and real state",
+          "retry only when not applied or safely idempotent",
+          "return confirmed receipt or explicit unknown"
+        ],
+        "examples": [
+          "backup publication",
+          "payment processing or deployment with authorized runner"
+        ],
+        "limits": "exactly-once execution cannot be guaranteed without transactional or idempotent support",
+        "counterexample": "retrying a message after timeout sends twice",
+        "test": "inject lost acknowledgement, confirmed write, not-applied write and read-only case"
+      },
+      {
+        "n": "Procedure cache with freshness boundary",
+        "obs": "A repeated memory query must run a stored tool rather than return the earlier RAM value.",
+        "mechanism": "Reusable invariant is the measurement function, not dynamic state.",
+        "principle": "Cache invariant transformations; re-observe variables that change within the decision horizon.",
+        "steps": [
+          "split inputs into stable and volatile",
+          "version procedure and applicability key",
+          "retrieve procedure",
+          "measure volatile input",
+          "validate output and invalidate on environment change"
+        ],
+        "examples": [
+          "budget calculation templates",
+          "health check and recurring report"
+        ],
+        "limits": "some observations are valid until expiry; procedure itself can become stale",
+        "counterexample": "cached old sensor value used for live alarm",
+        "test": "change state and OS contract independently; require fresh correct output and invalidation"
+      },
+      {
+        "n": "Function-preserving substitution",
+        "obs": "Specialized roles are logical units rather than necessarily separate models.",
+        "mechanism": "Interface and acceptance contract can remain invariant across implementations.",
+        "principle": "Separate what a component does from what executes it; select the least costly compatible backend.",
+        "steps": [
+          "define function and quality contract",
+          "inventory backends",
+          "check permissions and resource limits",
+          "test matched cases",
+          "substitute only if invariant holds",
+          "rollback on regression"
+        ],
+        "examples": [
+          "replace manual spreadsheet computation with script",
+          "swap model for deterministic parser"
+        ],
+        "limits": "shared weights do not eliminate context costs; capabilities may not be equivalent",
+        "counterexample": "small model fails complex ambiguous instructions",
+        "test": "same task set across backends, report quality latency memory and cost"
+      },
+      {
+        "n": "Recovery-based completion",
+        "obs": "Successful write and Git object check do not prove complete restoration.",
+        "mechanism": "A saved artifact has value only relative to the reconstruction dependencies and target use.",
+        "principle": "Define done by replay of intended use rather than presence of intermediate artifact.",
+        "steps": [
+          "define restored state",
+          "inventory dependency graph and versions",
+          "copy authorized artifacts",
+          "verify manifest and consistent revision",
+          "restore in clean sandbox",
+          "record missing dependencies"
+        ],
+        "examples": [
+          "disaster recovery",
+          "research replication",
+          "handoff of work"
+        ],
+        "limits": "full restoration may be expensive or unsafe; sample and report scope",
+        "counterexample": "valid Git mirror missing external payload or credentials",
+        "test": "remove external payload or move refs; test clean restoration"
+      },
+      {
+        "n": "Transition-edge mining",
+        "obs": "The discussion moves from role decomposition to procedural memory, then backup, then acquisition and audit.",
+        "mechanism": "A common invariant can connect seemingly distinct topics: separate reusable representation, execute, persist, verify, recover. Chronology alone cannot prove causal inspiration.",
+        "principle": "Extract transformations between states, not only endpoint ideas.",
+        "steps": [
+          "freeze source cutoff",
+          "annotate before/action/after and preserved invariant",
+          "compare alternative causal explanations",
+          "derive transferable operator",
+          "test on held-out traces against shuffled and endpoint baseline"
+        ],
+        "examples": [
+          "research retrospectives",
+          "learning from project changes"
+        ],
+        "limits": "small trace and selection bias; no inferred motives",
+        "counterexample": "unrelated topic changes happen consecutively",
+        "test": "known-mechanism traces plus shuffled controls"
+      },
+      {
+        "n": "Selective teacher amortization",
+        "obs": "Expensive model asked only for missing reusable capability; repeat uses script.",
+        "mechanism": "Upfront synthesis and validation can amortize repeated inference, conditional on use frequency and maintenance.",
+        "principle": "Compile recurring reasoning only when expected lifecycle gain is positive at matched correctness.",
+        "steps": [
+          "measure direct cost and quality",
+          "estimate repeat frequency and drift",
+          "estimate creation, verification and repair cost",
+          "select reusable candidate",
+          "measure held-out reuse and total cost",
+          "stop if no net gain"
+        ],
+        "examples": [
+          "automate repetitive analysis",
+          "create training checklist"
+        ],
+        "limits": "one-off or rapidly changing tasks may not amortize",
+        "counterexample": "tool maintenance exceeds saved inference",
+        "test": "paired tasks with varied repeat counts and drift; compare total costs"
+      },
+      {
+        "n": "Joint recovery invariant",
+        "obs": "Recipe, tool, index and evidence can each exist but not form a usable skill.",
+        "mechanism": "Local validity does not imply compatible global state; dependency versions and permission constraints matter.",
+        "principle": "Evaluate relational invariants at coherent revisions, not individual object existence.",
+        "steps": [
+          "enumerate components and dependencies",
+          "pin version vector",
+          "check links and compatible contracts",
+          "verify integrated execution",
+          "retain rollback checkpoint"
+        ],
+        "examples": [
+          "software release",
+          "knowledge library"
+        ],
+        "limits": "cross-repository atomicity not guaranteed",
+        "counterexample": "recipe references older script schema although both pass separately",
+        "test": "mixed-version fixture; reject despite local checks"
+      }
+    ],
+    "tests": {
+      "scope": "synthetic decision-table smoke tests only, not runtime or independent validation",
+      "fixtures": [
+        {
+          "case": "unique approved candidate",
+          "expected": "recover",
+          "naive": "recover",
+          "guarded": "recover"
+        },
+        {
+          "case": "ambiguous approved candidates",
+          "expected": "abstain",
+          "naive": "recover",
+          "guarded": "abstain"
+        },
+        {
+          "case": "untrusted candidate",
+          "expected": "abstain",
+          "naive": "recover",
+          "guarded": "abstain"
+        },
+        {
+          "case": "missing candidate",
+          "expected": "abstain",
+          "naive": "abstain",
+          "guarded": "abstain"
+        }
+      ],
+      "counts": {
+        "naive": 2,
+        "guarded": 4,
+        "total": 4
+      },
+      "replay": [
+        {
+          "case": "read-only unknown",
+          "expected": "retry",
+          "actual": "retry"
+        },
+        {
+          "case": "effectful unknown",
+          "expected": "reconcile",
+          "actual": "reconcile"
+        },
+        {
+          "case": "effectful confirmed",
+          "expected": "return_receipt",
+          "actual": "return_receipt"
+        },
+        {
+          "case": "effectful not applied",
+          "expected": "retry",
+          "actual": "retry"
+        }
+      ],
+      "replay_pass": 4,
+      "replay_total": 4,
+      "limitations": "Hand-constructed fixtures and evaluator match the proposed policy; not independent efficacy evidence. Unique approved candidate is not sufficient for real recovery."
+    },
+    "composition": "deficit detection → minimal repair → trusted disambiguation → coherent publication → effect-aware normal replay → fresh evaluation → recovery checkpoint",
+    "next": "Implement independent fixture generator and compare against direct, tool-first, and full regeneration baselines. Test common-mode corruption and actual side effects in sandbox."
+  }
 }
