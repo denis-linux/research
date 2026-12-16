@@ -1,0 +1,112 @@
+{
+  "id": "agi-engineering-progress-map",
+  "title": "Engineering Progress Map",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "partial_evidence_design_only",
+  "tags": [
+    "AGI",
+    "multi-criteria",
+    "decision-interface"
+  ],
+  "objective": "Extract hidden mechanisms",
+  "success_criteria": [
+    "grounded candidates",
+    "deduplication",
+    "publication"
+  ],
+  "initial_state": "Conceptual RHIA",
+  "constraints": [
+    "No empirical measurements"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/denis-linux/AGI",
+      "version": "52daeb0a656cebca6571fc9880282514746f2e05"
+    }
+  ],
+  "actions": [
+    "request",
+    "retrieve",
+    "illustrate",
+    "recommend",
+    "retrospective"
+  ],
+  "environment": null,
+  "observations": [
+    "vector comparison requested",
+    "10 files retrieved; output truncated",
+    "A+D recommended but not selected"
+  ],
+  "results": "Eight candidate mechanisms in README.md",
+  "metrics": [],
+  "claims": [
+    {
+      "statement": "Decision interface may reduce human effort",
+      "status": "hypothesis"
+    }
+  ],
+  "extracted_algorithms": [
+    "meta-control",
+    "decision compression",
+    "vector comparison",
+    "time horizons",
+    "forecast calibration",
+    "information gate",
+    "factorial interaction",
+    "coverage tracking"
+  ],
+  "failures": [
+    "truncated output"
+  ],
+  "alternatives": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "A+D",
+    "no change"
+  ],
+  "decisions": [
+    "recommendation only"
+  ],
+  "tradeoffs": [
+    "first-run vs repeat"
+  ],
+  "counterexamples": [
+    "one-off task",
+    "urgent action",
+    "hidden risks"
+  ],
+  "transfer_candidates": [
+    "learning",
+    "engineering",
+    "planning"
+  ],
+  "approximation_candidates": [],
+  "improvement_candidates": [
+    "extend MCIM and selection"
+  ],
+  "human_interventions": [
+    "specified format"
+  ],
+  "automation_candidates": [
+    "decision packet"
+  ],
+  "open_questions": [
+    "actual decision quality"
+  ],
+  "next_actions": [
+    "controlled pilot"
+  ],
+  "checkpoint": "design only",
+  "verification_status": "README read back; empirical validation pending",
+  "journey": [
+    "request",
+    "retrieval",
+    "dashboard",
+    "recommendation",
+    "limitations"
+  ]
+}
