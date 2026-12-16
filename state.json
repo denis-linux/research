@@ -41,6 +41,17 @@
         "benchmark"
       ],
       "scope": "visible current chat only; no private raw transcript"
+    },
+    "algorithm-library-evolution": {
+      "phase": "handoff",
+      "next": "T1",
+      "pending": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "record": "studies/algorithm-library-evolution/record.json"
     }
   }
 }
