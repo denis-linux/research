@@ -1,0 +1,1036 @@
+{
+  "id": "agi-methodology-evolution-2026-12-17",
+  "title": "AGI methodology evolution",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "partial_evidence_audit",
+  "tags": [
+    "AGI",
+    "experience",
+    "skills",
+    "frontier",
+    "roles"
+  ],
+  "related_ids": [
+    "agent-experience-learning",
+    "agi-functional-context-switching",
+    "agi-autonomous-scaling"
+  ],
+  "objective": "Extract all accessible current-chat research experience and transfer mechanisms",
+  "success_criteria": [
+    "episode coverage",
+    "evidence distinction",
+    "canonical reuse",
+    "verified persistence",
+    "resume"
+  ],
+  "initial_state": "Early conversation summarized; later messages and some tool receipts visible",
+  "constraints": [
+    "No private raw chat, employer data or personal details",
+    "No fabricated results",
+    "Unavailable early originals explicitly excluded"
+  ],
+  "sources": [
+    {
+      "id": "E01",
+      "url": "https://github.com/denis-linux/methodology/blob/main/recursive-elimination-methodology.md",
+      "version": null,
+      "provenance": "Early summary only; no original screenshots or measurements.",
+      "access": "repository pointer; not all historical documents reopened",
+      "license": null
+    },
+    {
+      "id": "E02",
+      "url": "https://github.com/denis-linux/methodology/blob/main/architecture-first-reuse.md",
+      "version": null,
+      "provenance": "Historical publication reported; no performance measurement.",
+      "access": "repository pointer; not all historical documents reopened",
+      "license": null
+    },
+    {
+      "id": "E03",
+      "url": "https://github.com/denis-linux/methodology/blob/main/recursive-elimination-methodology.md",
+      "version": null,
+      "provenance": "Method specification, not proven optimization.",
+      "access": "repository pointer; not all historical documents reopened",
+      "license": null
+    },
+    {
+      "id": "E04",
+      "url": "https://github.com/denis-linux/methodology/blob/main/README.md",
+      "version": null,
+      "provenance": "User correction in early summary; rule present in live methodology README.",
+      "access": "repository pointer; not all historical documents reopened",
+      "license": null
+    },
+    {
+      "id": "E05",
+      "url": "https://github.com/denis-linux/methodology/blob/main/bidirectional-goal-planning.md",
+      "version": null,
+      "provenance": "Historical publication reported.",
+      "access": "repository pointer; not all historical documents reopened",
+      "license": null
+    },
+    {
+      "id": "E06",
+      "url": "https://github.com/denis-linux/methodology/blob/main/life-driven-learning-methodology.md",
+      "version": null,
+      "provenance": "Qualitative narrative; private details excluded.",
+      "access": "repository pointer; not all historical documents reopened",
+      "license": null
+    },
+    {
+      "id": "E07",
+      "url": "https://github.com/denis-linux/methodology/blob/main/self-developing-intelligence-architecture/README.md",
+      "version": null,
+      "provenance": "Visible discussion; specifications, not general intelligence.",
+      "access": "repository pointer; not all historical documents reopened",
+      "license": null
+    },
+    {
+      "id": "E08",
+      "url": "https://github.com/denis-linux/methodology/blob/main/self-developing-intelligence-architecture/prototype/README.md",
+      "version": null,
+      "provenance": "Prior assistant report; raw run log absent. Code visible in historical tool call.",
+      "access": "repository pointer; not all historical documents reopened",
+      "license": null
+    },
+    {
+      "id": "E09",
+      "url": "https://github.com/denis-linux/methodology/blob/main/autonomous-self-developing-intelligence/README.md",
+      "version": null,
+      "provenance": "Published concept reported. Voyager, ExpeL, DGM, ReAct, Skills, LangGraph, Letta, OpenHands are prior-art leads; compatibility untested.",
+      "access": "repository pointer; not all historical documents reopened",
+      "license": null
+    },
+    {
+      "id": "E10",
+      "url": "https://github.com/denis-linux/methodology/blob/main/human-workflow-learning-architecture/README.md",
+      "version": null,
+      "provenance": "Observed commits methodology 6b65470d8806fcf4e82f3a85c56e3f32beb0b7bf and AGI ecf684ab2d5e5b62e31a9ec5d0bab42cf17769b7; no DOCX experiment.",
+      "access": "repository pointer; not all historical documents reopened",
+      "license": null
+    },
+    {
+      "id": "E11",
+      "url": "https://github.com/denis-linux/methodology/blob/main/research-frontier-discovery.md",
+      "version": null,
+      "provenance": "KFM commit c5c773aff04b51d2ad9627f6bf3baf167978c1b7 observed. 2026 paper claims need original-source audit.",
+      "access": "repository pointer; not all historical documents reopened",
+      "license": null
+    },
+    {
+      "id": "E12",
+      "url": "https://github.com/denis-linux/methodology/blob/main/historical-experience-mining.md",
+      "version": null,
+      "provenance": "Publication observed; historical source not rechecked now.",
+      "access": "repository pointer; not all historical documents reopened",
+      "license": null
+    },
+    {
+      "id": "E13",
+      "url": "https://github.com/denis-linux/methodology/blob/main/strength-based-role-allocation.md",
+      "version": null,
+      "provenance": "Publication observed; hardware superiority unmeasured.",
+      "access": "repository pointer; not all historical documents reopened",
+      "license": null
+    },
+    {
+      "id": "E14",
+      "url": "https://github.com/denis-linux/methodology/blob/main/object-first-utilization-methodology.md",
+      "version": null,
+      "provenance": "Publication observed; no measurement.",
+      "access": "repository pointer; not all historical documents reopened",
+      "license": null
+    }
+  ],
+  "actions": [
+    {
+      "order": 1,
+      "tool": "dialogue retrospective",
+      "inputs": "Transformer/CPU",
+      "outputs": "Autoregressive tokens sequential; layer operations and known prompt parallelizable. Classical ternary weights distinct from qutrits. Attention-only hypothesis requires ablation.",
+      "evidence_refs": [
+        "E01"
+      ]
+    },
+    {
+      "order": 2,
+      "tool": "dialogue retrospective",
+      "inputs": "Architecture first",
+      "outputs": "Define functional architecture, search complete analogues, search components, revise, implement justified gaps.",
+      "evidence_refs": [
+        "E02"
+      ]
+    },
+    {
+      "order": 3,
+      "tool": "dialogue retrospective",
+      "inputs": "Recursive elimination",
+      "outputs": "Disable, split, substitute, merge or conditionally run components; preserve functional constraints and benchmark combinations.",
+      "evidence_refs": [
+        "E03"
+      ]
+    },
+    {
+      "order": 4,
+      "tool": "dialogue retrospective",
+      "inputs": "Publication discipline",
+      "outputs": "A described but unsaved methodology triggered a repeat request. Save, index, reread every changed file before completion.",
+      "evidence_refs": [
+        "E04"
+      ]
+    },
+    {
+      "order": 5,
+      "tool": "dialogue retrospective",
+      "inputs": "Bidirectional planning",
+      "outputs": "Join feasible forward steps from actual A with backward prerequisites from desired B.",
+      "evidence_refs": [
+        "E05"
+      ]
+    },
+    {
+      "order": 6,
+      "tool": "dialogue retrospective",
+      "inputs": "Learning by experience",
+      "outputs": "Compare abilities before/after a stage, extract principle, test transfer, choose next stage; no evidence of external direction.",
+      "evidence_refs": [
+        "E06"
+      ]
+    },
+    {
+      "order": 7,
+      "tool": "dialogue retrospective",
+      "inputs": "SDIA",
+      "outputs": "Goal→diagnostics→gaps→experience selection→plan→acquisition→concept→mastery test→storage→next goal. Added stage contracts and checkpoint.",
+      "evidence_refs": [
+        "E07"
+      ]
+    },
+    {
+      "order": 8,
+      "tool": "dialogue retrospective",
+      "inputs": "SDIA pilot",
+      "outputs": "Reported 5/5 unit tests and fixed synthetic routing 2/4→4/4; no LLM. Negation hardcoded, visible test set; per-call budget; failure blocks instead of full repair loop.",
+      "evidence_refs": [
+        "E08"
+      ]
+    },
+    {
+      "order": 9,
+      "tool": "dialogue retrospective",
+      "inputs": "ASDI",
+      "outputs": "Coordinator, method selector/compiler, router, tool factory, error recovery, context, verifier and controlled self-modification; SDIA is learning subsystem.",
+      "evidence_refs": [
+        "E09"
+      ]
+    },
+    {
+      "order": 10,
+      "tool": "dialogue retrospective",
+      "inputs": "HWLA",
+      "outputs": "Before/after files constrain candidate transformations; optional trace disambiguates; compile skill and test independent inputs. Prefer deterministic tools over training when adequate.",
+      "evidence_refs": [
+        "E10"
+      ]
+    },
+    {
+      "order": 11,
+      "tool": "dialogue retrospective",
+      "inputs": "Research frontier",
+      "outputs": "Separate finding last verified result from continuing it. Reviews, thesis abstracts, limitations, citation chains, independent synonyms, old barriers/new resources. No search proves novelty.",
+      "evidence_refs": [
+        "E11"
+      ]
+    },
+    {
+      "order": 12,
+      "tool": "dialogue retrospective",
+      "inputs": "Historical mining",
+      "outputs": "Diogenes cup anecdote suggests functional substitution; not proof of ancient formal algorithm. Transfer relations not surface similarity.",
+      "evidence_refs": [
+        "E12"
+      ]
+    },
+    {
+      "order": 13,
+      "tool": "dialogue retrospective",
+      "inputs": "Role allocation",
+      "outputs": "Map functions to comparative capabilities, contracts, fallbacks and targeted learning. Human choice and wellbeing mandatory.",
+      "evidence_refs": [
+        "E13"
+      ]
+    },
+    {
+      "order": 14,
+      "tool": "dialogue retrospective",
+      "inputs": "Object-first utilization",
+      "outputs": "Discover potential, expand, combine, match actual need, optimize, evolve; idle reserve may be best.",
+      "evidence_refs": [
+        "E14"
+      ]
+    }
+  ],
+  "environment": {
+    "hardware": null,
+    "software": "current JS recomputation; historical Python environment unknown",
+    "seed": null
+  },
+  "observations": [
+    {
+      "id": "E01",
+      "statement": "Autoregressive tokens sequential; layer operations and known prompt parallelizable. Classical ternary weights distinct from qutrits. Attention-only hypothesis requires ablation.",
+      "evidence": "Early summary only; no original screenshots or measurements."
+    },
+    {
+      "id": "E02",
+      "statement": "Define functional architecture, search complete analogues, search components, revise, implement justified gaps.",
+      "evidence": "Historical publication reported; no performance measurement."
+    },
+    {
+      "id": "E03",
+      "statement": "Disable, split, substitute, merge or conditionally run components; preserve functional constraints and benchmark combinations.",
+      "evidence": "Method specification, not proven optimization."
+    },
+    {
+      "id": "E04",
+      "statement": "A described but unsaved methodology triggered a repeat request. Save, index, reread every changed file before completion.",
+      "evidence": "User correction in early summary; rule present in live methodology README."
+    },
+    {
+      "id": "E05",
+      "statement": "Join feasible forward steps from actual A with backward prerequisites from desired B.",
+      "evidence": "Historical publication reported."
+    },
+    {
+      "id": "E06",
+      "statement": "Compare abilities before/after a stage, extract principle, test transfer, choose next stage; no evidence of external direction.",
+      "evidence": "Qualitative narrative; private details excluded."
+    },
+    {
+      "id": "E07",
+      "statement": "Goal→diagnostics→gaps→experience selection→plan→acquisition→concept→mastery test→storage→next goal. Added stage contracts and checkpoint.",
+      "evidence": "Visible discussion; specifications, not general intelligence."
+    },
+    {
+      "id": "E08",
+      "statement": "Reported 5/5 unit tests and fixed synthetic routing 2/4→4/4; no LLM. Negation hardcoded, visible test set; per-call budget; failure blocks instead of full repair loop.",
+      "evidence": "Prior assistant report; raw run log absent. Code visible in historical tool call."
+    },
+    {
+      "id": "E09",
+      "statement": "Coordinator, method selector/compiler, router, tool factory, error recovery, context, verifier and controlled self-modification; SDIA is learning subsystem.",
+      "evidence": "Published concept reported. Voyager, ExpeL, DGM, ReAct, Skills, LangGraph, Letta, OpenHands are prior-art leads; compatibility untested."
+    },
+    {
+      "id": "E10",
+      "statement": "Before/after files constrain candidate transformations; optional trace disambiguates; compile skill and test independent inputs. Prefer deterministic tools over training when adequate.",
+      "evidence": "Observed commits methodology 6b65470d8806fcf4e82f3a85c56e3f32beb0b7bf and AGI ecf684ab2d5e5b62e31a9ec5d0bab42cf17769b7; no DOCX experiment."
+    },
+    {
+      "id": "E11",
+      "statement": "Separate finding last verified result from continuing it. Reviews, thesis abstracts, limitations, citation chains, independent synonyms, old barriers/new resources. No search proves novelty.",
+      "evidence": "KFM commit c5c773aff04b51d2ad9627f6bf3baf167978c1b7 observed. 2026 paper claims need original-source audit."
+    },
+    {
+      "id": "E12",
+      "statement": "Diogenes cup anecdote suggests functional substitution; not proof of ancient formal algorithm. Transfer relations not surface similarity.",
+      "evidence": "Publication observed; historical source not rechecked now."
+    },
+    {
+      "id": "E13",
+      "statement": "Map functions to comparative capabilities, contracts, fallbacks and targeted learning. Human choice and wellbeing mandatory.",
+      "evidence": "Publication observed; hardware superiority unmeasured."
+    },
+    {
+      "id": "E14",
+      "statement": "Discover potential, expand, combine, match actual need, optimize, evolve; idle reserve may be best.",
+      "evidence": "Publication observed; no measurement."
+    }
+  ],
+  "results": [
+    {
+      "name": "historical pilot",
+      "status": "reported",
+      "raw_data_ref": "pilot-fixture.json"
+    },
+    {
+      "name": "current equivalent fixture recomputation",
+      "status": "observed",
+      "correct": [
+        2,
+        4
+      ],
+      "total": 4,
+      "raw_data_ref": "pilot-fixture.json"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "correct fixed cases",
+      "baseline": 2,
+      "candidate": 4,
+      "unit": "cases",
+      "sample_size": 4,
+      "uncertainty": "not representative; no population inference"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Autoregressive tokens sequential; layer operations and known prompt parallelizable. Classical ternary weights distinct from qutrits. Attention-only hypothesis requires ablation.",
+      "status": "observed",
+      "evidence_refs": [
+        "E01"
+      ],
+      "limitations": "Observed discussion/report, not empirical verification. Early summary only; no original screenshots or measurements."
+    },
+    {
+      "statement": "Define functional architecture, search complete analogues, search components, revise, implement justified gaps.",
+      "status": "observed",
+      "evidence_refs": [
+        "E02"
+      ],
+      "limitations": "Observed discussion/report, not empirical verification. Historical publication reported; no performance measurement."
+    },
+    {
+      "statement": "Disable, split, substitute, merge or conditionally run components; preserve functional constraints and benchmark combinations.",
+      "status": "observed",
+      "evidence_refs": [
+        "E03"
+      ],
+      "limitations": "Observed discussion/report, not empirical verification. Method specification, not proven optimization."
+    },
+    {
+      "statement": "A described but unsaved methodology triggered a repeat request. Save, index, reread every changed file before completion.",
+      "status": "observed",
+      "evidence_refs": [
+        "E04"
+      ],
+      "limitations": "Observed discussion/report, not empirical verification. User correction in early summary; rule present in live methodology README."
+    },
+    {
+      "statement": "Join feasible forward steps from actual A with backward prerequisites from desired B.",
+      "status": "observed",
+      "evidence_refs": [
+        "E05"
+      ],
+      "limitations": "Observed discussion/report, not empirical verification. Historical publication reported."
+    },
+    {
+      "statement": "Compare abilities before/after a stage, extract principle, test transfer, choose next stage; no evidence of external direction.",
+      "status": "observed",
+      "evidence_refs": [
+        "E06"
+      ],
+      "limitations": "Observed discussion/report, not empirical verification. Qualitative narrative; private details excluded."
+    },
+    {
+      "statement": "Goal→diagnostics→gaps→experience selection→plan→acquisition→concept→mastery test→storage→next goal. Added stage contracts and checkpoint.",
+      "status": "observed",
+      "evidence_refs": [
+        "E07"
+      ],
+      "limitations": "Observed discussion/report, not empirical verification. Visible discussion; specifications, not general intelligence."
+    },
+    {
+      "statement": "Reported 5/5 unit tests and fixed synthetic routing 2/4→4/4; no LLM. Negation hardcoded, visible test set; per-call budget; failure blocks instead of full repair loop.",
+      "status": "observed",
+      "evidence_refs": [
+        "E08"
+      ],
+      "limitations": "Observed discussion/report, not empirical verification. Prior assistant report; raw run log absent. Code visible in historical tool call."
+    },
+    {
+      "statement": "Coordinator, method selector/compiler, router, tool factory, error recovery, context, verifier and controlled self-modification; SDIA is learning subsystem.",
+      "status": "observed",
+      "evidence_refs": [
+        "E09"
+      ],
+      "limitations": "Observed discussion/report, not empirical verification. Published concept reported. Voyager, ExpeL, DGM, ReAct, Skills, LangGraph, Letta, OpenHands are prior-art leads; compatibility untested."
+    },
+    {
+      "statement": "Before/after files constrain candidate transformations; optional trace disambiguates; compile skill and test independent inputs. Prefer deterministic tools over training when adequate.",
+      "status": "observed",
+      "evidence_refs": [
+        "E10"
+      ],
+      "limitations": "Observed discussion/report, not empirical verification. Observed commits methodology 6b65470d8806fcf4e82f3a85c56e3f32beb0b7bf and AGI ecf684ab2d5e5b62e31a9ec5d0bab42cf17769b7; no DOCX experiment."
+    },
+    {
+      "statement": "Separate finding last verified result from continuing it. Reviews, thesis abstracts, limitations, citation chains, independent synonyms, old barriers/new resources. No search proves novelty.",
+      "status": "observed",
+      "evidence_refs": [
+        "E11"
+      ],
+      "limitations": "Observed discussion/report, not empirical verification. KFM commit c5c773aff04b51d2ad9627f6bf3baf167978c1b7 observed. 2026 paper claims need original-source audit."
+    },
+    {
+      "statement": "Diogenes cup anecdote suggests functional substitution; not proof of ancient formal algorithm. Transfer relations not surface similarity.",
+      "status": "observed",
+      "evidence_refs": [
+        "E12"
+      ],
+      "limitations": "Observed discussion/report, not empirical verification. Publication observed; historical source not rechecked now."
+    },
+    {
+      "statement": "Map functions to comparative capabilities, contracts, fallbacks and targeted learning. Human choice and wellbeing mandatory.",
+      "status": "observed",
+      "evidence_refs": [
+        "E13"
+      ],
+      "limitations": "Observed discussion/report, not empirical verification. Publication observed; hardware superiority unmeasured."
+    },
+    {
+      "statement": "Discover potential, expand, combine, match actual need, optimize, evolve; idle reserve may be best.",
+      "status": "observed",
+      "evidence_refs": [
+        "E14"
+      ],
+      "limitations": "Observed discussion/report, not empirical verification. Publication observed; no measurement."
+    }
+  ],
+  "breakthroughs": [
+    {
+      "id": "I01",
+      "statement": "Two independent loops: frontier discovery and continuation",
+      "status": "hypothesis",
+      "evidence_refs": "E11"
+    },
+    {
+      "id": "I02",
+      "statement": "Three evidence levels: persistence, execution, transfer",
+      "status": "hypothesis",
+      "evidence_refs": "E04,E08,E10"
+    },
+    {
+      "id": "I03",
+      "statement": "Compile repeated reasoning into cheapest verified representation",
+      "status": "hypothesis",
+      "evidence_refs": "E03,E09,E10"
+    },
+    {
+      "id": "I04",
+      "statement": "Bidirectional inference needs discriminating evidence",
+      "status": "hypothesis",
+      "evidence_refs": "E05,E10,E12"
+    },
+    {
+      "id": "I05",
+      "statement": "Dual allocation: task→resource and resource→opportunity",
+      "status": "hypothesis",
+      "evidence_refs": "E13,E14"
+    },
+    {
+      "id": "I06",
+      "statement": "Improve role then retest whole system",
+      "status": "hypothesis",
+      "evidence_refs": "E07,E13,E14"
+    },
+    {
+      "id": "I07",
+      "statement": "User corrections are acceptance-test donors",
+      "status": "hypothesis",
+      "evidence_refs": "E04,E07"
+    },
+    {
+      "id": "I08",
+      "statement": "Narrative is a candidate mechanism donor, not causal proof",
+      "status": "hypothesis",
+      "evidence_refs": "E06,E12"
+    },
+    {
+      "id": "I09",
+      "statement": "Preserve negative path and knowledge boundary",
+      "status": "hypothesis",
+      "evidence_refs": "E03,E11"
+    },
+    {
+      "id": "I10",
+      "statement": "Adaptive skill granularity and representation",
+      "status": "hypothesis",
+      "evidence_refs": "E09,E11"
+    }
+  ],
+  "heuristics": [
+    "Two independent loops: frontier discovery and continuation",
+    "Three evidence levels: persistence, execution, transfer",
+    "Compile repeated reasoning into cheapest verified representation",
+    "Bidirectional inference needs discriminating evidence",
+    "Dual allocation: task→resource and resource→opportunity",
+    "Improve role then retest whole system",
+    "User corrections are acceptance-test donors",
+    "Narrative is a candidate mechanism donor, not causal proof",
+    "Preserve negative path and knowledge boundary",
+    "Adaptive skill granularity and representation"
+  ],
+  "extracted_algorithms": [
+    {
+      "id": "I01",
+      "inputs": "task and evidence",
+      "preconditions": "authorized data, explicit criteria",
+      "steps": [
+        "Two independent loops: frontier discovery and continuation",
+        "compare alternatives",
+        "verify and checkpoint"
+      ],
+      "outputs": "candidate procedure and evidence",
+      "failure_modes": "Known solution replaces rediscovery; search incomplete."
+    },
+    {
+      "id": "I02",
+      "inputs": "task and evidence",
+      "preconditions": "authorized data, explicit criteria",
+      "steps": [
+        "Three evidence levels: persistence, execution, transfer",
+        "compare alternatives",
+        "verify and checkpoint"
+      ],
+      "outputs": "candidate procedure and evidence",
+      "failure_modes": "Readback does not establish performance."
+    },
+    {
+      "id": "I03",
+      "inputs": "task and evidence",
+      "preconditions": "authorized data, explicit criteria",
+      "steps": [
+        "Compile repeated reasoning into cheapest verified representation",
+        "compare alternatives",
+        "verify and checkpoint"
+      ],
+      "outputs": "candidate procedure and evidence",
+      "failure_modes": "Semantic ambiguity may still need model; count full maintenance cost."
+    },
+    {
+      "id": "I04",
+      "inputs": "task and evidence",
+      "preconditions": "authorized data, explicit criteria",
+      "steps": [
+        "Bidirectional inference needs discriminating evidence",
+        "compare alternatives",
+        "verify and checkpoint"
+      ],
+      "outputs": "candidate procedure and evidence",
+      "failure_modes": "Multiple equivalent paths; do not claim historical sequence."
+    },
+    {
+      "id": "I05",
+      "inputs": "task and evidence",
+      "preconditions": "authorized data, explicit criteria",
+      "steps": [
+        "Dual allocation: task→resource and resource→opportunity",
+        "compare alternatives",
+        "verify and checkpoint"
+      ],
+      "outputs": "candidate procedure and evidence",
+      "failure_modes": "Consent, demand, opportunity cost, idle option."
+    },
+    {
+      "id": "I06",
+      "inputs": "task and evidence",
+      "preconditions": "authorized data, explicit criteria",
+      "steps": [
+        "Improve role then retest whole system",
+        "compare alternatives",
+        "verify and checkpoint"
+      ],
+      "outputs": "candidate procedure and evidence",
+      "failure_modes": "Local throughput can hurt critical path."
+    },
+    {
+      "id": "I07",
+      "inputs": "task and evidence",
+      "preconditions": "authorized data, explicit criteria",
+      "steps": [
+        "User corrections are acceptance-test donors",
+        "compare alternatives",
+        "verify and checkpoint"
+      ],
+      "outputs": "candidate procedure and evidence",
+      "failure_modes": "Generalize narrowly; test counterexamples."
+    },
+    {
+      "id": "I08",
+      "inputs": "task and evidence",
+      "preconditions": "authorized data, explicit criteria",
+      "steps": [
+        "Narrative is a candidate mechanism donor, not causal proof",
+        "compare alternatives",
+        "verify and checkpoint"
+      ],
+      "outputs": "candidate procedure and evidence",
+      "failure_modes": "Alternative explanations and independent transfer."
+    },
+    {
+      "id": "I09",
+      "inputs": "task and evidence",
+      "preconditions": "authorized data, explicit criteria",
+      "steps": [
+        "Preserve negative path and knowledge boundary",
+        "compare alternatives",
+        "verify and checkpoint"
+      ],
+      "outputs": "candidate procedure and evidence",
+      "failure_modes": "Unknown not refuted."
+    },
+    {
+      "id": "I10",
+      "inputs": "task and evidence",
+      "preconditions": "authorized data, explicit criteria",
+      "steps": [
+        "Adaptive skill granularity and representation",
+        "compare alternatives",
+        "verify and checkpoint"
+      ],
+      "outputs": "candidate procedure and evidence",
+      "failure_modes": "Novelty and efficacy pending; compare whole task/subtask/tool/adaptive at fixed model and budget."
+    }
+  ],
+  "failures": [
+    {
+      "id": "F01",
+      "symptom": "Unsaved described methodology",
+      "reproduction": "Mandatory save/index/readback; test missing file or index.",
+      "expected": "verified outcome",
+      "actual": "Unsaved described methodology",
+      "cause": "Completion criterion omitted artifact (inferred)",
+      "cause_confidence": "observed or inferred as labeled",
+      "attempted_fixes": [
+        "Mandatory save/index/readback; test missing file or index."
+      ],
+      "verified_fix": null,
+      "prevention": "Mandatory save/index/readback; test missing file or index.",
+      "regression_test": "Mandatory save/index/readback; test missing file or index."
+    },
+    {
+      "id": "F02",
+      "symptom": "Wrong update_ref parameter in earlier history",
+      "reproduction": "Use branch_name and expected_sha, verify; test stale SHA.",
+      "expected": "verified outcome",
+      "actual": "Wrong update_ref parameter in earlier history",
+      "cause": "Schema mismatch",
+      "cause_confidence": "observed or inferred as labeled",
+      "attempted_fixes": [
+        "Use branch_name and expected_sha, verify; test stale SHA."
+      ],
+      "verified_fix": null,
+      "prevention": "Use branch_name and expected_sha, verify; test stale SHA.",
+      "regression_test": "Use branch_name and expected_sha, verify; test stale SHA."
+    },
+    {
+      "id": "F03",
+      "symptom": "Historical execution report without raw log",
+      "reproduction": "Retain report as such; reproduce and store stdout.",
+      "expected": "verified outcome",
+      "actual": "Historical execution report without raw log",
+      "cause": "Provenance missing, actual run not independently established",
+      "cause_confidence": "observed or inferred as labeled",
+      "attempted_fixes": [
+        "Retain report as such; reproduce and store stdout."
+      ],
+      "verified_fix": null,
+      "prevention": "Retain report as such; reproduce and store stdout.",
+      "regression_test": "Retain report as such; reproduce and store stdout."
+    },
+    {
+      "id": "F04",
+      "symptom": "Tiny fixed fixture and hardcoded negation",
+      "reproduction": "Separate held-out evaluator; test paraphrases and negation scope.",
+      "expected": "verified outcome",
+      "actual": "Tiny fixed fixture and hardcoded negation",
+      "cause": "Code inspection: evaluator visible and behavior preprogrammed",
+      "cause_confidence": "observed or inferred as labeled",
+      "attempted_fixes": [
+        "Separate held-out evaluator; test paraphrases and negation scope."
+      ],
+      "verified_fix": null,
+      "prevention": "Separate held-out evaluator; test paraphrases and negation scope.",
+      "regression_test": "Separate held-out evaluator; test paraphrases and negation scope."
+    },
+    {
+      "id": "F05",
+      "symptom": "Pilot budget resets per invocation; no corrective loop",
+      "reproduction": "Persist global budget and explicit transition table; inject failure.",
+      "expected": "verified outcome",
+      "actual": "Pilot budget resets per invocation; no corrective loop",
+      "cause": "Code design differs from full protocol",
+      "cause_confidence": "observed or inferred as labeled",
+      "attempted_fixes": [
+        "Persist global budget and explicit transition table; inject failure."
+      ],
+      "verified_fix": null,
+      "prevention": "Persist global budget and explicit transition table; inject failure.",
+      "regression_test": "Persist global budget and explicit transition table; inject failure."
+    },
+    {
+      "id": "F06",
+      "symptom": "Rediscovery of known ideas",
+      "reproduction": "Search frontier before hypothesis; historical cutoff replay.",
+      "expected": "verified outcome",
+      "actual": "Rediscovery of known ideas",
+      "cause": "Broad question before literature frontier (inferred)",
+      "cause_confidence": "observed or inferred as labeled",
+      "attempted_fixes": [
+        "Search frontier before hypothesis; historical cutoff replay."
+      ],
+      "verified_fix": null,
+      "prevention": "Search frontier before hypothesis; historical cutoff replay.",
+      "regression_test": "Search frontier before hypothesis; historical cutoff replay."
+    },
+    {
+      "id": "F07",
+      "symptom": "One pair fits many procedures",
+      "reproduction": "Discriminating example; test changed row order and values.",
+      "expected": "verified outcome",
+      "actual": "One pair fits many procedures",
+      "cause": "Inverse problem underdetermined",
+      "cause_confidence": "observed or inferred as labeled",
+      "attempted_fixes": [
+        "Discriminating example; test changed row order and values."
+      ],
+      "verified_fix": null,
+      "prevention": "Discriminating example; test changed row order and values.",
+      "regression_test": "Discriminating example; test changed row order and values."
+    },
+    {
+      "id": "F08",
+      "symptom": "Architecture publication confused with working capability",
+      "reproduction": "Separate persistence, execution and transfer; audit each.",
+      "expected": "verified outcome",
+      "actual": "Architecture publication confused with working capability",
+      "cause": "Evidence-level conflation risk",
+      "cause_confidence": "observed or inferred as labeled",
+      "attempted_fixes": [
+        "Separate persistence, execution and transfer; audit each."
+      ],
+      "verified_fix": null,
+      "prevention": "Separate persistence, execution and transfer; audit each.",
+      "regression_test": "Separate persistence, execution and transfer; audit each."
+    },
+    {
+      "id": "F09",
+      "symptom": "Bibliographic claims without accessible original evidence",
+      "reproduction": "Verify title/date/results and applicability before promotion.",
+      "expected": "verified outcome",
+      "actual": "Bibliographic claims without accessible original evidence",
+      "cause": "Missing source retrieval in this audit",
+      "cause_confidence": "observed or inferred as labeled",
+      "attempted_fixes": [
+        "Verify title/date/results and applicability before promotion."
+      ],
+      "verified_fix": null,
+      "prevention": "Verify title/date/results and applicability before promotion.",
+      "regression_test": "Verify title/date/results and applicability before promotion."
+    },
+    {
+      "id": "F10",
+      "symptom": "Audit output truncation and initial failed batch write",
+      "reproduction": "Bounded retrieval; refresh HEAD and reconcile before retry, never force.",
+      "expected": "verified outcome",
+      "actual": "Audit output truncation and initial failed batch write",
+      "cause": "Tool output cap observed; write failure cause unknown, concurrent repository updates observed",
+      "cause_confidence": "observed or inferred as labeled",
+      "attempted_fixes": [
+        "Bounded retrieval; refresh HEAD and reconcile before retry, never force."
+      ],
+      "verified_fix": null,
+      "prevention": "Bounded retrieval; refresh HEAD and reconcile before retry, never force.",
+      "regression_test": "Bounded retrieval; refresh HEAD and reconcile before retry, never force."
+    }
+  ],
+  "alternatives": [
+    "whole/subtask/executable skill",
+    "object-first/task-first",
+    "forward/bidirectional",
+    "tool/LLM"
+  ],
+  "decisions": [
+    "link canonical methods",
+    "sanitize source",
+    "do not assert historical execution"
+  ],
+  "tradeoffs": [
+    "quality vs compute",
+    "specialization vs flexibility",
+    "search cost vs coverage"
+  ],
+  "counterexamples": [
+    "Known solution replaces rediscovery; search incomplete.",
+    "Readback does not establish performance.",
+    "Semantic ambiguity may still need model; count full maintenance cost.",
+    "Multiple equivalent paths; do not claim historical sequence.",
+    "Consent, demand, opportunity cost, idle option.",
+    "Local throughput can hurt critical path.",
+    "Generalize narrowly; test counterexamples.",
+    "Alternative explanations and independent transfer.",
+    "Unknown not refuted.",
+    "Novelty and efficacy pending; compare whole task/subtask/tool/adaptive at fixed model and budget."
+  ],
+  "transfer_candidates": [
+    {
+      "id": "I01",
+      "domain": "Research, debugging, technology scouting",
+      "limits": "Known solution replaces rediscovery; search incomplete.",
+      "validation": "pending"
+    },
+    {
+      "id": "I02",
+      "domain": "CI, skill registry, reproducibility",
+      "limits": "Readback does not establish performance.",
+      "validation": "pending"
+    },
+    {
+      "id": "I03",
+      "domain": "Document processing, Linux tools",
+      "limits": "Semantic ambiguity may still need model; count full maintenance cost.",
+      "validation": "pending"
+    },
+    {
+      "id": "I04",
+      "domain": "Root cause, edits, historical reconstruction",
+      "limits": "Multiple equivalent paths; do not claim historical sequence.",
+      "validation": "pending"
+    },
+    {
+      "id": "I05",
+      "domain": "Scheduling, equipment, human roles",
+      "limits": "Consent, demand, opportunity cost, idle option.",
+      "validation": "pending"
+    },
+    {
+      "id": "I06",
+      "domain": "Heterogeneous compute",
+      "limits": "Local throughput can hurt critical path.",
+      "validation": "pending"
+    },
+    {
+      "id": "I07",
+      "domain": "Artifact workflows",
+      "limits": "Generalize narrowly; test counterexamples.",
+      "validation": "pending"
+    },
+    {
+      "id": "I08",
+      "domain": "Cross-domain invention",
+      "limits": "Alternative explanations and independent transfer.",
+      "validation": "pending"
+    },
+    {
+      "id": "I09",
+      "domain": "Research queues and debugging",
+      "limits": "Unknown not refuted.",
+      "validation": "pending"
+    },
+    {
+      "id": "I10",
+      "domain": "Procedural memory, routing",
+      "limits": "Novelty and efficacy pending; compare whole task/subtask/tool/adaptive at fixed model and budget.",
+      "validation": "pending"
+    }
+  ],
+  "approximation_candidates": [
+    {
+      "variables": [
+        "correct count",
+        "sample size"
+      ],
+      "domain": "fixed fixture",
+      "assumptions": "no extrapolation",
+      "validation": "equivalent route recomputation",
+      "uncertainty": "unknown generalization"
+    }
+  ],
+  "improvement_candidates": [
+    "Reproduce historical pilot and save stdout, pinned code, fixture",
+    "Audit original scientific citations including 2026 arXiv leads",
+    "Independent evaluator and full SDIA transitions",
+    "Adaptive skill representation benchmark",
+    "HWLA DOCX vertical slice",
+    "Vision/role benchmark",
+    "Frontier discovery evaluation",
+    "Audit workflow regression"
+  ],
+  "human_interventions": [
+    "historical repeated save and continuation requests",
+    "current audit no clarification"
+  ],
+  "automation_candidates": [
+    "coverage ledger",
+    "evidence gate",
+    "citation graph",
+    "independent evaluator"
+  ],
+  "open_questions": [
+    "Reproduce historical pilot and save stdout, pinned code, fixture",
+    "Audit original scientific citations including 2026 arXiv leads",
+    "Independent evaluator and full SDIA transitions",
+    "Adaptive skill representation benchmark",
+    "HWLA DOCX vertical slice",
+    "Vision/role benchmark",
+    "Frontier discovery evaluation",
+    "Audit workflow regression"
+  ],
+  "next_actions": [
+    {
+      "priority": "P0",
+      "task": "Reproduce historical pilot and save stdout, pinned code, fixture",
+      "dependencies": "Python",
+      "acceptance": "Reconcile 2/4→4/4, 5/5 or discrepancy",
+      "status": "pending"
+    },
+    {
+      "priority": "P0",
+      "task": "Audit original scientific citations including 2026 arXiv leads",
+      "dependencies": "Original papers",
+      "acceptance": "Exact title, date, method, results, limitations",
+      "status": "pending"
+    },
+    {
+      "priority": "P1",
+      "task": "Independent evaluator and full SDIA transitions",
+      "dependencies": "Synthetic fixtures",
+      "acceptance": "Reject failed candidates, resume, enforce global budget",
+      "status": "pending"
+    },
+    {
+      "priority": "P1",
+      "task": "Adaptive skill representation benchmark",
+      "dependencies": "Authorized local LLM",
+      "acceptance": "Held-out transfer, negative transfer, tokens, latency, RAM, total cost",
+      "status": "pending"
+    },
+    {
+      "priority": "P1",
+      "task": "HWLA DOCX vertical slice",
+      "dependencies": "Synthetic documents",
+      "acceptance": "Discriminate competing rules; preserve format and invariants",
+      "status": "pending"
+    },
+    {
+      "priority": "P2",
+      "task": "Vision/role benchmark",
+      "dependencies": "Authorized hardware",
+      "acceptance": "Compare DOM/OCR/VLM/hybrid matched tasks; privacy",
+      "status": "pending"
+    },
+    {
+      "priority": "P2",
+      "task": "Frontier discovery evaluation",
+      "dependencies": "Citation index",
+      "acceptance": "Recall later solutions, false gap rate, cost",
+      "status": "pending"
+    },
+    {
+      "priority": "P2",
+      "task": "Audit workflow regression",
+      "dependencies": "Sanitized independent fixtures",
+      "acceptance": "Compare omitted claims, false validation and human interventions",
+      "status": "pending"
+    }
+  ],
+  "checkpoint": {
+    "next": "reproduce pinned Python and audit citations",
+    "resume": "read record; do not repeat unchanged episodes"
+  },
+  "verification_status": "partial source coverage; publication readback separate"
+}
