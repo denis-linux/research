@@ -114,6 +114,62 @@
       "budget": "bounded pilot",
       "owner": "next authorized runner",
       "study": "activity-state-transition"
+    },
+    {
+      "id": "FNA-H1",
+      "priority": 1,
+      "action": "Synthetic obligation graph; compare removal-only and reassignment-aware, then analogy/ablation composition",
+      "dependencies": [],
+      "acceptance": "Detect all seeded lost obligations; report false positives, cost and transfer; distinguish synthetic guard from AGI runtime",
+      "budget": "one bounded pilot",
+      "study": "agi-functional-context-switching",
+      "owner": "next authorized agent"
+    },
+    {
+      "id": "FNA-H2",
+      "priority": 2,
+      "action": "Compare representations and missing-contract detection on held-out graphs",
+      "dependencies": [
+        "FNA-H1"
+      ],
+      "acceptance": "Predict next actor/action/source and detect seeded gaps; false-positive and time report",
+      "budget": "bounded matched comparison",
+      "study": "agi-functional-context-switching",
+      "owner": "next authorized agent"
+    },
+    {
+      "id": "FNA-H3",
+      "priority": 3,
+      "action": "Compare append-only, direct retrieval and managed working memory with fixed function and irrelevant-context control",
+      "dependencies": [
+        "FNA-H1"
+      ],
+      "acceptance": "Pinned evidence/ACL/budget, task accuracy, latency and all costs; no unsupported transfer claim",
+      "budget": "bounded local pilot",
+      "study": "agi-functional-context-switching",
+      "owner": "next authorized agent"
+    },
+    {
+      "id": "FNA-H4",
+      "priority": 4,
+      "action": "Resume existing P0–P4 context, OpenViking, A2A and skill transfer",
+      "dependencies": [
+        "FNA-H3"
+      ],
+      "acceptance": "Use existing study record acceptance criteria and versioned fixtures",
+      "budget": "one bounded stage at a time",
+      "study": "agi-functional-context-switching",
+      "owner": "next authorized agent"
+    },
+    {
+      "id": "FNA-H5",
+      "priority": 5,
+      "action": "Replay extraction and publication under truncated sources and interrupted writes",
+      "dependencies": [],
+      "acceptance": "Separate reconstructed and raw evidence; no duplicate writes; correct unresolved ledger",
+      "budget": "one bounded pilot",
+      "study": "agi-functional-context-switching",
+      "owner": "next authorized agent"
     }
   ],
   "additional_studies": {
