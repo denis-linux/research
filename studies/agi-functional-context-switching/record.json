@@ -565,9 +565,10 @@
     ],
     "deep_audit": {
       "status": "candidate_extraction_complete",
-      "next": "H02/H10 synthetic obligation graph ablation; H01/H11 comprehension; H12 held-out transfer",
+      "next": "FNA-H1",
       "artifact": "hidden-mechanisms.md",
-      "independent_validation": "pending"
+      "independent_validation": "pending",
+      "queue": "https://github.com/denis-linux/research/blob/main/queue.json"
     }
   },
   "verification_status": "historical GitHub evidence observed; current study readback pending at record creation; runtime not validated",
@@ -740,5 +741,146 @@
       },
       "status": "hypothesis"
     }
-  ]
+  ],
+  "journey": [
+    {
+      "sequence": 1,
+      "source": "README.md",
+      "episode": "E01",
+      "action": "E01 prior-art retrieval; OpenViking candidate",
+      "tool": null,
+      "output": "README episode E01",
+      "date": null,
+      "limitations": "partly reconstructed from summary"
+    },
+    {
+      "sequence": 2,
+      "source": "README.md",
+      "episode": "E02",
+      "action": "E02 MNP evidence contract",
+      "tool": null,
+      "output": "README episode E02",
+      "date": null,
+      "limitations": "partly reconstructed from summary"
+    },
+    {
+      "sequence": 3,
+      "source": "README.md",
+      "episode": "E03",
+      "action": "E03 cyclic switching after diagram rejection",
+      "tool": null,
+      "output": "README episode E03",
+      "date": null,
+      "limitations": "partly reconstructed from summary"
+    },
+    {
+      "sequence": 4,
+      "source": "README.md",
+      "episode": "E04",
+      "action": "E04 token budget and skill library",
+      "tool": null,
+      "output": "README episode E04",
+      "date": null,
+      "limitations": "partly reconstructed from summary"
+    },
+    {
+      "sequence": 5,
+      "source": "README.md",
+      "episode": "E05",
+      "action": "E05 A2A and bounded concurrency",
+      "tool": null,
+      "output": "README episode E05",
+      "date": null,
+      "limitations": "partly reconstructed from summary"
+    },
+    {
+      "sequence": 6,
+      "source": "README.md",
+      "episode": "E06",
+      "action": "E06 nested diagram correction",
+      "tool": null,
+      "output": "README episode E06",
+      "date": null,
+      "limitations": "partly reconstructed from summary"
+    },
+    {
+      "sequence": 7,
+      "source": "README.md",
+      "episode": "E07",
+      "action": "E07 evidence-only operator and professional profiles",
+      "tool": null,
+      "output": "README episode E07",
+      "date": null,
+      "limitations": "partly reconstructed from summary"
+    },
+    {
+      "sequence": 8,
+      "source": "README.md",
+      "episode": "E08",
+      "action": "E08 repository publication",
+      "tool": "GitHub connector",
+      "output": "README episode E08",
+      "date": null,
+      "limitations": "partly reconstructed from summary"
+    },
+    {
+      "sequence": 9,
+      "source": "README.md",
+      "episode": "E09",
+      "action": "E09 synthetic ADB trace",
+      "tool": null,
+      "output": "README episode E09",
+      "date": null,
+      "limitations": "available dialogue; no runtime validation"
+    },
+    {
+      "sequence": 10,
+      "source": "README.md",
+      "episode": "E10",
+      "action": "E10 HTML v0.1/v0.2 with chat and mixed feedback",
+      "tool": "HTML artifact creation reported",
+      "output": "README episode E10",
+      "date": null,
+      "limitations": "available dialogue; no runtime validation"
+    },
+    {
+      "sequence": 11,
+      "source": "README.md",
+      "episode": "E11",
+      "action": "E11 human analogy and KEEP/EVICT/LOAD",
+      "tool": null,
+      "output": "README episode E11",
+      "date": null,
+      "limitations": "available dialogue; no runtime validation"
+    },
+    {
+      "sequence": 12,
+      "source": "README.md",
+      "episode": "E12",
+      "action": "E12 cross-repo FNA propagation",
+      "tool": "GitHub connector",
+      "output": "README episode E12",
+      "date": null,
+      "limitations": "available dialogue; no runtime validation"
+    },
+    {
+      "sequence": 13,
+      "episode": "E13",
+      "action": "Prior audit, verified publication of 10 files",
+      "source": "README.md",
+      "limitations": "qualitative"
+    },
+    {
+      "sequence": 14,
+      "episode": "E14",
+      "action": "Deep structural audit, dedup and candidate refinements",
+      "source": "hidden-mechanisms.md",
+      "limitations": "no independent efficacy validation"
+    }
+  ],
+  "roadmaps": {
+    "actual": "journey.md#фактический-путь",
+    "optimized": "journey.md#оптимизированный-путь-гипотеза",
+    "future": "journey.md#будущий-путь"
+  }
 }
