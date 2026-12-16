@@ -126,6 +126,14 @@
       "scope": "available conversation only; early originals and runtime logs missing",
       "record": "studies/agi-methodology-evolution-2026-12-17/record.json",
       "roadmap": "studies/agi-methodology-evolution-2026-12-17/roadmap.md"
+    },
+    "hidden-value-research-coordination": {
+      "phase": "candidate_extraction",
+      "next": "HV-T1",
+      "pending": [
+        "HV-T1"
+      ],
+      "record": "studies/hidden-value-research-coordination/record.json"
     }
   },
   "reconciliation": {
