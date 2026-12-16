@@ -313,6 +313,9 @@
       "deliverables": [
         "studies/recursive-improvement-dialogue-mining/hidden-mechanisms.md",
         "studies/recursive-improvement-dialogue-mining/journey.md"
+      ],
+      "supplements": [
+        "studies/recursive-improvement-dialogue-mining/goal-operator-feedback.md"
       ]
     },
     {
