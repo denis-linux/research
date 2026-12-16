@@ -1,0 +1,364 @@
+{
+  "id": "numeric-decoding-and-goal-continuation",
+  "title": "Numeric decoding and goal continuation",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "qualitative_observations_unvalidated_candidates",
+  "tags": [
+    "decoding",
+    "grounding",
+    "goal-continuation"
+  ],
+  "related_ids": [
+    "ALG-0074",
+    "ALG-0077",
+    "ALG-0058",
+    "ALG-0060"
+  ],
+  "objective": "Extract transferable mechanisms without exposing source dialogue",
+  "success_criteria": [
+    "sanitized candidates",
+    "deduplication",
+    "verified persistence"
+  ],
+  "initial_state": "design and workflow audit",
+  "constraints": [
+    "no private data",
+    "no invented measurements"
+  ],
+  "sources": [
+    {
+      "type": "sanitized dialogue observations",
+      "coverage": "available turns; earlier summary partial"
+    },
+    {
+      "type": "repository receipts",
+      "coverage": "design writes and workflow update confirmed"
+    }
+  ],
+  "actions": [
+    "General decoder objective defined; existing research proposed.",
+    "Repository discovery initially failed for a guessed name; inventory resolved canonical repository.",
+    "Existing decoder and creation records retrieved; two specialized design records registered and index read back.",
+    "Illustrative examples supplied; executable translator and independent discovery remained incomplete.",
+    "Workflow audit identified premature termination; existing interaction-minimization record refined and exact readback confirmed."
+  ],
+  "environment": null,
+  "observations": [
+    "General decoder objective defined; existing research proposed.",
+    "Repository discovery initially failed for a guessed name; inventory resolved canonical repository.",
+    "Existing decoder and creation records retrieved; two specialized design records registered and index read back.",
+    "Illustrative examples supplied; executable translator and independent discovery remained incomplete.",
+    "Workflow audit identified premature termination; existing interaction-minimization record refined and exact readback confirmed."
+  ],
+  "results": "Qualitative candidates; no decoder benchmark",
+  "metrics": null,
+  "claims": [
+    {
+      "statement": "Recover candidate generators rather than merely label outputs.",
+      "status": "hypothesis",
+      "limitations": "Finite prefixes admit infinitely many continuations; fit is not causal proof."
+    },
+    {
+      "statement": "Separate syntactic fit from grounded semantics.",
+      "status": "hypothesis",
+      "limitations": "A perfect encoding round trip does not establish intended encoding."
+    },
+    {
+      "statement": "Universal interface, conditional specialist execution.",
+      "status": "hypothesis",
+      "limitations": "Routing overhead can exceed benefit on homogeneous workloads."
+    },
+    {
+      "statement": "Choose evidence by its ability to change the decision.",
+      "status": "hypothesis",
+      "limitations": "Some alternatives are observationally equivalent; expensive tests may not pay."
+    },
+    {
+      "statement": "The unmet acceptance predicate selects the next task.",
+      "status": "hypothesis",
+      "limitations": "Unbounded recursion wastes resources; missing permission is not a solvable subtask."
+    },
+    {
+      "statement": "Child completion must not imply parent completion.",
+      "status": "hypothesis",
+      "limitations": "If the requested deliverable is only a specification, saving can be terminal."
+    },
+    {
+      "statement": "Turn a failure symptom into an executable guard.",
+      "status": "hypothesis",
+      "limitations": "A single episode does not establish root cause or general efficacy."
+    },
+    {
+      "statement": "Typed intermediate representations preserve evidence and uncertainty.",
+      "status": "hypothesis",
+      "limitations": "Natural-language fluency can hide uncertainty; no referent may exist."
+    },
+    {
+      "statement": "Persistence and empirical success are independent predicates.",
+      "status": "hypothesis",
+      "limitations": "Readback alone cannot validate behavior."
+    },
+    {
+      "statement": "Apply inverse inference to the solver itself.",
+      "status": "hypothesis",
+      "limitations": "Historical reconstruction is underdetermined; avoid self-evaluation leakage."
+    }
+  ],
+  "extracted_algorithms": [
+    {
+      "name": "Inverse generator",
+      "observation": "A numeric prefix admits a compact recurrence.",
+      "mechanism": "Recover candidate generators rather than merely label outputs.",
+      "principle": "Recover candidate generators rather than merely label outputs.",
+      "steps": [
+        "Specify output",
+        "enumerate models",
+        "fit prefix",
+        "predict holdout",
+        "retain alternatives."
+      ],
+      "applications": "Debugging, learning by reconstructing worked examples.",
+      "limits_and_counterexample": "Finite prefixes admit infinitely many continuations; fit is not causal proof.",
+      "test": "Compare held-out prediction against frequency and persistence baselines.",
+      "existing": "ALG-0060; PRL",
+      "status": "hypothesis"
+    },
+    {
+      "name": "Structure versus meaning",
+      "observation": "Identical digits admit integer and character interpretations.",
+      "mechanism": "Separate syntactic fit from grounded semantics.",
+      "principle": "Separate syntactic fit from grounded semantics.",
+      "steps": [
+        "Preserve representation",
+        "infer structure",
+        "list referents",
+        "obtain independent anchors",
+        "abstain if unresolved."
+      ],
+      "applications": "Sensor analysis, reading ambiguous instructions.",
+      "limits_and_counterexample": "A perfect encoding round trip does not establish intended encoding.",
+      "test": "Use identical payloads with different source labels and missing labels.",
+      "existing": "ALG-0058/0074; EDM",
+      "status": "hypothesis"
+    },
+    {
+      "name": "Specialized universal routing",
+      "observation": "Different numeric families require different tools.",
+      "mechanism": "Universal interface, conditional specialist execution.",
+      "principle": "Universal interface, conditional specialist execution.",
+      "steps": [
+        "Classify hypotheses",
+        "retrieve compatible tools",
+        "run bounded candidates",
+        "compare evidence",
+        "fall back."
+      ],
+      "applications": "IT diagnosis, education, workflow selection.",
+      "limits_and_counterexample": "Routing overhead can exceed benefit on homogeneous workloads.",
+      "test": "Compare router with single specialist at matched cost and accuracy.",
+      "existing": "ALG-0073; GEM",
+      "status": "hypothesis"
+    },
+    {
+      "name": "Discriminating observation",
+      "observation": "A value can support competing interpretations.",
+      "mechanism": "Choose evidence by its ability to change the decision.",
+      "principle": "Choose evidence by its ability to change the decision.",
+      "steps": [
+        "Enumerate alternatives",
+        "predict observations",
+        "estimate decision loss and cost",
+        "acquire best authorized observation",
+        "update."
+      ],
+      "applications": "Troubleshooting, everyday decisions.",
+      "limits_and_counterexample": "Some alternatives are observationally equivalent; expensive tests may not pay.",
+      "test": "Compare information-guided selection with random selection on hidden codebooks.",
+      "existing": "ALG-0024/0058",
+      "status": "hypothesis"
+    },
+    {
+      "name": "Deficit-driven recursion",
+      "observation": "A design leaves an implementation gap.",
+      "mechanism": "The unmet acceptance predicate selects the next task.",
+      "principle": "The unmet acceptance predicate selects the next task.",
+      "steps": [
+        "Freeze goal",
+        "verify state",
+        "rank gaps",
+        "execute next ready step",
+        "checkpoint",
+        "stop at verified goal or blocker."
+      ],
+      "applications": "Research, studying, project delivery.",
+      "limits_and_counterexample": "Unbounded recursion wastes resources; missing permission is not a solvable subtask.",
+      "test": "Compare completed goals and continuation prompts at equal budget.",
+      "existing": "ALG-0028/0038/0077; GEM",
+      "status": "hypothesis"
+    },
+    {
+      "name": "Goal inheritance",
+      "observation": "A saved specification was not a working translator.",
+      "mechanism": "Child completion must not imply parent completion.",
+      "principle": "Child completion must not imply parent completion.",
+      "steps": [
+        "Create parent predicates",
+        "map child effects",
+        "verify each",
+        "recompute parent",
+        "continue ready nodes."
+      ],
+      "applications": "Delegation, software delivery.",
+      "limits_and_counterexample": "If the requested deliverable is only a specification, saving can be terminal.",
+      "test": "Inject successful child writes with missing parent experiment; require nonterminal state.",
+      "existing": "ALG-0038/0077",
+      "status": "hypothesis"
+    },
+    {
+      "name": "Failure-to-regression conversion",
+      "observation": "Premature stopping motivated a procedural refinement.",
+      "mechanism": "Turn a failure symptom into an executable guard.",
+      "principle": "Turn a failure symptom into an executable guard.",
+      "steps": [
+        "Record expected/actual",
+        "propose cause",
+        "construct counterexample",
+        "add narrow regression",
+        "test transfer."
+      ],
+      "applications": "Learning from mistakes, process quality.",
+      "limits_and_counterexample": "A single episode does not establish root cause or general efficacy.",
+      "test": "Compare old/new workflow on held-out tasks and approval boundaries.",
+      "existing": "ALG-0034/0077; EDM",
+      "status": "hypothesis"
+    },
+    {
+      "name": "Layered translation",
+      "observation": "Numeric data, rule and referent are different objects.",
+      "mechanism": "Typed intermediate representations preserve evidence and uncertainty.",
+      "principle": "Typed intermediate representations preserve evidence and uncertainty.",
+      "steps": [
+        "Keep raw input",
+        "derive structure",
+        "infer generator",
+        "ground referent",
+        "render claims with evidence."
+      ],
+      "applications": "Explainability, scientific communication.",
+      "limits_and_counterexample": "Natural-language fluency can hide uncertainty; no referent may exist.",
+      "test": "Score each layer independently and check unsupported semantic claims.",
+      "existing": "ALG-0055/0058/0074",
+      "status": "hypothesis"
+    },
+    {
+      "name": "Evidence-gated completion",
+      "observation": "Repository writes were confirmed but experiments absent.",
+      "mechanism": "Persistence and empirical success are independent predicates.",
+      "principle": "Persistence and empirical success are independent predicates.",
+      "steps": [
+        "Identify claim type",
+        "require matching evidence",
+        "read back artifact",
+        "run tests if required",
+        "report exact state."
+      ],
+      "applications": "Backup, deployment, scientific reporting.",
+      "limits_and_counterexample": "Readback alone cannot validate behavior.",
+      "test": "Inject valid files with failing or absent tests; compare false completion rates.",
+      "existing": "ALG-0070/0077; EDM",
+      "status": "hypothesis"
+    },
+    {
+      "name": "Dual inverse loop",
+      "observation": "Decoding reconstructs a generator; retrospective reconstructs a workflow.",
+      "mechanism": "Apply inverse inference to the solver itself.",
+      "principle": "Apply inverse inference to the solver itself.",
+      "steps": [
+        "Infer object mechanism",
+        "audit solver trace",
+        "identify deficit",
+        "synthesize correction",
+        "test on separate tasks",
+        "archive."
+      ],
+      "applications": "Adaptive tutoring, scientific automation.",
+      "limits_and_counterexample": "Historical reconstruction is underdetermined; avoid self-evaluation leakage.",
+      "test": "Compare fixed solver with bounded meta-loop on independent tasks.",
+      "existing": "ALG-0017/0060/0073; REDI",
+      "status": "hypothesis"
+    }
+  ],
+  "breakthroughs": [
+    "typed inverse loop"
+  ],
+  "heuristics": [
+    "verify parent goal",
+    "seek independent anchors"
+  ],
+  "failures": [
+    {
+      "symptom": "intermediate milestone treated as terminal",
+      "cause": "candidate missing completion gate",
+      "prevention": "ALG-0077"
+    }
+  ],
+  "alternatives": [
+    "single specialist",
+    "flat translation"
+  ],
+  "decisions": [
+    "reuse existing records"
+  ],
+  "tradeoffs": [
+    "routing cost versus coverage"
+  ],
+  "counterexamples": [
+    "Finite prefixes admit infinitely many continuations; fit is not causal proof.",
+    "A perfect encoding round trip does not establish intended encoding.",
+    "Routing overhead can exceed benefit on homogeneous workloads.",
+    "Some alternatives are observationally equivalent; expensive tests may not pay.",
+    "Unbounded recursion wastes resources; missing permission is not a solvable subtask.",
+    "If the requested deliverable is only a specification, saving can be terminal.",
+    "A single episode does not establish root cause or general efficacy.",
+    "Natural-language fluency can hide uncertainty; no referent may exist.",
+    "Readback alone cannot validate behavior.",
+    "Historical reconstruction is underdetermined; avoid self-evaluation leakage."
+  ],
+  "transfer_candidates": [
+    "Debugging, learning by reconstructing worked examples.",
+    "Sensor analysis, reading ambiguous instructions.",
+    "IT diagnosis, education, workflow selection.",
+    "Troubleshooting, everyday decisions.",
+    "Research, studying, project delivery.",
+    "Delegation, software delivery.",
+    "Learning from mistakes, process quality.",
+    "Explainability, scientific communication.",
+    "Backup, deployment, scientific reporting.",
+    "Adaptive tutoring, scientific automation."
+  ],
+  "approximation_candidates": [],
+  "improvement_candidates": [
+    "typed evidence output in ALG-0074"
+  ],
+  "human_interventions": [
+    "continuation and audit requests"
+  ],
+  "automation_candidates": [
+    "bounded dependency runner"
+  ],
+  "open_questions": [
+    "semantic identifiability",
+    "router benefit"
+  ],
+  "next_actions": [
+    "Build small CPU decoder baseline and freeze independent test corpus.",
+    "Test ambiguity and missing anchors separately from rule prediction.",
+    "Compare typed output with flat translation baseline; report false confident claims.",
+    "Replay milestone continuation with bounded budget and missing-runner controls."
+  ],
+  "checkpoint": {
+    "next": "Build small CPU decoder baseline and freeze independent test corpus."
+  },
+  "verification_status": "publication readback required"
+}
