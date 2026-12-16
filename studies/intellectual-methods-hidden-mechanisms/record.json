@@ -1,0 +1,181 @@
+{
+  "id": "intellectual-methods-hidden-mechanisms",
+  "title": "Hidden mechanisms of intellectual methods",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "qualitative_observations_unvalidated_candidates",
+  "tags": [
+    "experience-mining",
+    "tool-creation",
+    "attention",
+    "verification",
+    "composition"
+  ],
+  "related_ids": [
+    "agent-experience-learning",
+    "algorithm-library-evolution"
+  ],
+  "objective": "Extract transferable mechanisms from available dialogue",
+  "success_criteria": [
+    "Trace observations separately from hypotheses",
+    "Specify counterexamples and tests",
+    "Reuse canonical methods"
+  ],
+  "initial_state": "Existing intellectual-methods library",
+  "constraints": [
+    "No private raw dialogue or workplace details",
+    "No empirical claims without measurements"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/denis-linux/intellectual-methods",
+      "provenance": "Published method files and available dialogue; earlier history may be summarized"
+    }
+  ],
+  "actions": [
+    "Reconstruct chronology",
+    "Compare relevant repository methods and algorithm index",
+    "Extract eight candidates",
+    "Map to existing records"
+  ],
+  "environment": null,
+  "observations": [
+    "Ten methods imported; research catalog added; later audit found automation methodology absent and repaired it; assistant creation method published",
+    "Reported practical success lacks independent measurements"
+  ],
+  "results": "Eight candidate mechanisms; no controlled experiment",
+  "metrics": null,
+  "claims": [
+    {
+      "statement": "Сохраняй повторяемую способность",
+      "status": "hypothesis",
+      "evidence": "Решение задачи с помощником стало методологией",
+      "limitations": "Разовая задача; автоматизация дороже результата"
+    },
+    {
+      "statement": "Расширяй доступные способности, не только модель",
+      "status": "hypothesis",
+      "evidence": "Пользователь сообщил об успехе с ИИ и программой",
+      "limitations": "Ненадежный помощник увеличивает контроль"
+    },
+    {
+      "statement": "Ищи функцию, не название",
+      "status": "hypothesis",
+      "evidence": "Аналогии CPU и кухни",
+      "limitations": "Поверхностное сходство не переносит инварианты"
+    },
+    {
+      "statement": "Превращай повторную проверку в постусловие",
+      "status": "hypothesis",
+      "evidence": "Повторный запрос проверки обнаружил отсутствующий файл",
+      "limitations": "Обязательное согласование нельзя устранять"
+    },
+    {
+      "statement": "Оптимизируй генератор действий при плато",
+      "status": "hypothesis",
+      "evidence": "Тарелка → инструмент → машина → создатель инструментов",
+      "limitations": "Архитектурная переделка дороже локальной"
+    },
+    {
+      "statement": "Изучай успехи и ошибки",
+      "status": "hypothesis",
+      "evidence": "Метод помощников сформулирован после сообщения об успехе",
+      "limitations": "Случайный успех, скрытые факторы"
+    },
+    {
+      "statement": "Комбинируй совместимые алгоритмы",
+      "status": "hypothesis",
+      "evidence": "Поиск, автоматизация, помощники, улучшение соединены в цикл",
+      "limitations": "Конфликт требований, накладные расходы"
+    },
+    {
+      "statement": "Оптимизируй вмешательства при сохранении контроля",
+      "status": "hypothesis",
+      "evidence": "Пользователь неоднократно просил публикацию вместо описания",
+      "limitations": "Бесконтрольная ошибка хуже вмешательства"
+    }
+  ],
+  "extracted_algorithms": [
+    {
+      "title": "Интеллектуальный актив",
+      "observation": "Решение задачи с помощником стало методологией",
+      "mechanism": "Амортизация повторной работы",
+      "principle": "Сохраняй повторяемую способность",
+      "steps": "Реши; выдели операции; обобщи; реализуй; проверь перенос; сохрани",
+      "applications": "Код, обучение, быт",
+      "limitations_counterexample": "Разовая задача; автоматизация дороже результата",
+      "test": "10 сопоставимых задач, суммарное время и корректность"
+    },
+    {
+      "title": "Расширение окружением",
+      "observation": "Пользователь сообщил об успехе с ИИ и программой",
+      "mechanism": "Композиция внешних способностей",
+      "principle": "Расширяй доступные способности, не только модель",
+      "steps": "Цель; дефицит; поиск; совместимость; делегирование; проверка",
+      "applications": "AGI, команды",
+      "limitations_counterexample": "Ненадежный помощник увеличивает контроль",
+      "test": "Одна модель с инструментами и без, равный бюджет"
+    },
+    {
+      "title": "Функциональный поиск",
+      "observation": "Аналогии CPU и кухни",
+      "mechanism": "Перенос функциональных отношений",
+      "principle": "Ищи функцию, не название",
+      "steps": "Функция; абстракция; аналоги; перенос; тест",
+      "applications": "Биомиметика, архитектура",
+      "limitations_counterexample": "Поверхностное сходство не переносит инварианты",
+      "test": "Поиск по названию против функционального поиска"
+    },
+    {
+      "title": "Контроль из повторного вопроса",
+      "observation": "Повторный запрос проверки обнаружил отсутствующий файл",
+      "mechanism": "Незамкнутый контур выполнения",
+      "principle": "Превращай повторную проверку в постусловие",
+      "steps": "Обнаружь повтор; выдели гарантию; формализуй; автоматизируй; проверь",
+      "applications": "Git, DevOps",
+      "limitations_counterexample": "Обязательное согласование нельзя устранять",
+      "test": "Инъекция отсутствующего файла, подсчет повторных запросов"
+    },
+    {
+      "title": "Смена уровня оптимизации",
+      "observation": "Тарелка → инструмент → машина → создатель инструментов",
+      "mechanism": "Смена пространства поиска",
+      "principle": "Оптимизируй генератор действий при плато",
+      "steps": "Измерь; обнаружь плато; выбери уровень; создай вариант; сравни",
+      "applications": "Код, производство",
+      "limitations_counterexample": "Архитектурная переделка дороже локальной",
+      "test": "Равный бюджет локальной и архитектурной оптимизации"
+    },
+    {
+      "title": "Реконструкция успеха",
+      "observation": "Метод помощников сформулирован после сообщения об успехе",
+      "mechanism": "Ретроспективная причинная гипотеза",
+      "principle": "Изучай успехи и ошибки",
+      "steps": "Результат; трасса; альтернативы; гипотеза; независимый тест",
+      "applications": "Обучение, исследования",
+      "limitations_counterexample": "Случайный успех, скрытые факторы",
+      "test": "Абляция предполагаемого механизма на новых задачах"
+    },
+    {
+      "title": "Композиция методов",
+      "observation": "Поиск, автоматизация, помощники, улучшение соединены в цикл",
+      "mechanism": "Согласование контрактов",
+      "principle": "Комбинируй совместимые алгоритмы",
+      "steps": "Цель; методы; входы/выходы; композиция; дедупликация; тест",
+      "applications": "AGI, архитектура",
+      "limitations_counterexample": "Конфликт требований, накладные расходы",
+      "test": "Сравнение композиции с отдельными методами"
+    },
+    {
+      "title": "Минимизация внимания",
+      "observation": "Пользователь неоднократно просил публикацию вместо описания",
+      "mechanism": "Человеческое внимание как ограниченный ресурс",
+      "principle": "Оптимизируй вмешательства при сохранении контроля",
+      "steps": "Измерь; классифицируй; устрани; автоматизируй; проверь",
+      "applications": "DevOps, быт",
+      "limitations_counterexample": "Бесконтрольная ошибка хуже вмешательства",
+      "test": "Ручные минуты, сообщения, корректность, завершенность"
+    }
+  ],
+  "next_step": "Run paired task fixtures with and without tool reuse and injected missing publication; measure attention and correctness."
+}
