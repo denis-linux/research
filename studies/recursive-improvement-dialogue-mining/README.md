@@ -13,3 +13,7 @@ Screened the full inventories of research, methodology and 78 indexed algorithms
 
 ## Continuation
 [Chronology](journey.md) · [Machine-readable record](record.json). Run bounded independent experiments before promoting seeds. Preserve baseline, fixed evaluator, negative results and authorization.
+
+
+## Supplement: abstraction boundary and projection collisions
+[Anonymized mechanisms and executed synthetic counterexamples](abstraction-boundary-tests.md): H13 and H14; retain decision predicates during abstraction and distinguish semantic equivalence from coarse projection collisions. Exact toy enumeration only, independent validation pending. No new algorithm ID.
