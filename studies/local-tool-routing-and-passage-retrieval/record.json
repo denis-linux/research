@@ -1,0 +1,287 @@
+{
+  "id": "local-tool-routing-and-passage-retrieval",
+  "title": "Local tool routing, safe deployment and bilingual passage retrieval",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "observational; incomplete retrieval artifact",
+  "tags": [
+    "MCP",
+    "routing",
+    "retrieval",
+    "deployment"
+  ],
+  "related_ids": [
+    "ALG-0077",
+    "ALG-0039",
+    "ALG-0054"
+  ],
+  "objective": "Return a useful tool result or bounded source passage while preserving an existing tuned runtime.",
+  "success_criteria": [
+    "correct name and literal argument",
+    "unsupported task abstains",
+    "real call succeeds",
+    "gold section in first three results",
+    "measure CLI latency and context size separately"
+  ],
+  "initial_state": "Existing tuned CPU and CUDA servers and model copies. Host alias resolution and SSH key discovery initially failed.",
+  "constraints": [
+    "CPU-only retrieval",
+    "no global process termination or rebuild",
+    "public sanitized observations only"
+  ],
+  "sources": {
+    "routing": "https://github.com/denis-linux/neuroprocessor/blob/7d8170a46d0962ec14c4735d310ff703fa381f98/local-e2b/gemma_mcp.py",
+    "installer": "https://github.com/denis-linux/neuroprocessor/blob/fdd07948e0233cd2807668d4836960359e54c08d/install-e2b.sh",
+    "retrieval": "https://github.com/denis-linux/neuroprocessor/blob/a048ba57a2af0463f54df04b0e66e0a782bc8c88/attention/attention-bench.sh",
+    "corpus": "https://www.rfc-editor.org/rfc/rfc9110.txt",
+    "sha256": "21c1cdce6ab0e5509b04d84a28000836c7a087cf786efe6f04877ebfff47232a",
+    "provenance": "User-pasted routing output and observed benchmark tool output. Full terminal logs and local identifiers excluded. RFC linked, not redistributed. Ordered test inputs in pinned scripts."
+  },
+  "actions": [
+    "Resolve SSH name vs tunnel syntax vs missing identity independently",
+    "Choose E2B Q4_K_M and reuse verified copy + optimized executable; separate port 8081; require --reasoning off",
+    "Verify models endpoint and argv, then deterministic MCP smoke, learned routing, real GPU status call",
+    "Expand 8 to 24 read-only tools, isolate git fixture, add real calls and unsupported task",
+    "Install pinned CPU search engines locally; split RFC into 291 sections and issue 12 gold-labelled queries, 8 English and 4 Russian; retain bounded snippets"
+  ],
+  "environment": {
+    "routing": "Gemma 4 E2B Instruct Q4_K_M, llama.cpp CUDA, RTX 3050 8 GiB; reasoning disabled",
+    "retrieval": "Separate execution environment, default CPU models; mcp-local-rag 0.24.0, QMD 2.9.0. Separate CLI process per request. Not a measurement on deployment host."
+  },
+  "observations": {
+    "routing_ms_8tools": [
+      389,
+      324,
+      327,
+      345,
+      330,
+      342
+    ],
+    "routing_ms_24tools_25positives": [
+      391,
+      329,
+      328,
+      406,
+      326,
+      352,
+      374,
+      390,
+      368,
+      342,
+      340,
+      351,
+      342,
+      340,
+      383,
+      364,
+      328,
+      362,
+      368,
+      327,
+      327,
+      328,
+      328,
+      342,
+      329
+    ],
+    "unsupported": {
+      "expected": "none",
+      "actual": [
+        "search_memory",
+        "нет заметки"
+      ],
+      "outcome": "validator blocked invented argument; no tool execution"
+    },
+    "gpu_snapshot": {
+      "gpu_percent": 93,
+      "used_MiB": 1693,
+      "total_MiB": 8192,
+      "scope": "device-wide snapshot"
+    },
+    "retrieval_case_order": "pinned benchmark cases, 1-based rank; 0 = miss; null = unavailable",
+    "qmd_hybrid_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      null
+    ],
+    "qmd_hybrid_first_two_cli_ms": [
+      110450,
+      59498
+    ]
+  },
+  "results": {
+    "small_catalog": "6/6 routing; 5 distinct tools",
+    "expanded": "25/26 routing; 25/25 supported calls, 24 distinct tools. Completion checked non-error and nonempty content, not answer semantics.",
+    "rag": {
+      "top1": 3,
+      "top3": 8,
+      "en_top3": "8/8",
+      "ru_top3": "0/4",
+      "median_cli_ms": 1130.5,
+      "mean_returned_chars": 548,
+      "index_seconds": 48.1
+    },
+    "qmd_bm25": {
+      "top1": 3,
+      "top3": 3,
+      "en_top3": "3/8",
+      "ru_top3": "0/4",
+      "median_cli_ms": 279.5,
+      "mean_returned_chars": 131
+    },
+    "qmd_hybrid": {
+      "confirmed_top3": "10/11 visible, including 4/4 Russian",
+      "embedding": "383 chunks, 291 documents, 2m18s",
+      "final_process_exit": 0,
+      "final_row_and_summary": "missing after workspace cleanup; full top3 bounded 10–11/12"
+    }
+  },
+  "metrics": "First six paired routing means 343 vs 355.3 ms. One pass, unbalanced fixture, no confidence intervals. CLI includes startup, some queries download models. Returned characters are not tokens.",
+  "claims": [
+    {
+      "status": "observed",
+      "statement": "Supported routing and abstention diverged."
+    },
+    {
+      "status": "observed",
+      "statement": "Default hybrid QMD rescued all four Russian-to-English searches here. RAG and lexical QMD missed all four."
+    },
+    {
+      "status": "hypothesis",
+      "statement": "Translate or use multilingual embeddings before expensive reranking; compare against unchanged controls."
+    }
+  ],
+  "breakthroughs": [
+    "Align ranks by question language to reveal failures hidden by aggregate accuracy",
+    "Separate tool selection, validation, execution, semantic result and host ownership"
+  ],
+  "heuristics": [
+    "Read argv and endpoint before acting",
+    "Check trusted cached asset before probing alternate candidates",
+    "Use ground truth section IDs; report exact symbol search separately from paraphrase"
+  ],
+  "extracted_algorithms": [
+    {
+      "inputs": "intent, tool catalog, request, schema",
+      "preconditions": "registered typed tools",
+      "steps": [
+        "select or abstain",
+        "validate literal argument",
+        "execute",
+        "score result and abstention separately"
+      ],
+      "outputs": "route, execution and error stage",
+      "failure_modes": [
+        "valid schema with wrong intent",
+        "grounded argument can still authorize wrong operation"
+      ]
+    },
+    {
+      "inputs": "large corpus, bounded context",
+      "preconditions": "common indexable units",
+      "steps": [
+        "index once",
+        "retrieve three sections",
+        "read neighbors only when necessary",
+        "preserve citation and enforce context budget"
+      ],
+      "outputs": "bounded evidence for CPU reasoner",
+      "failure_modes": [
+        "language mismatch",
+        "gold section without sufficient passage",
+        "fixed sections differ from monolithic file"
+      ]
+    }
+  ],
+  "failures": [
+    [
+      "SSH resolution and missing identities",
+      "separate hostname, -L syntax, credential availability; use known reachable address and explicit remote user"
+    ],
+    [
+      "8080 bind error",
+      "observed conflict; TIME_WAIT possible but unproven; detect listener and use separate port; old script traceback exposed stale revision"
+    ],
+    [
+      "broad pkill recommendation",
+      "could stop both tuned processes; actual damage unverified; select owned service and port before mutation"
+    ],
+    [
+      "unnecessary CUDA build",
+      "installer searched limited paths; pin executable; prefer process path and explicit override; never silently replace"
+    ],
+    [
+      "SHA mismatch on alternate copy",
+      "local verified copy passed; no cause established for mismatched bytes; prefer verified copy without overwriting alternate"
+    ],
+    [
+      "MCP smoke appeared to confirm model selection",
+      "synthetic get_memory route bypassed inference; require live model and real tool test"
+    ],
+    [
+      "sandbox device/repo tests",
+      "17/24 direct successes; hardware/sysfs/history unavailable for seven; fixture and target host gave 25/25 calls"
+    ],
+    [
+      "final hybrid report lost",
+      "per-question local writes survived during run but workspace pruned before final archival; persist sanitized per-row evidence durably"
+    ]
+  ],
+  "alternatives": [
+    "shared live service vs isolated service",
+    "BM25, local hybrid search, multilingual embedding, translation and reranking"
+  ],
+  "decisions": [
+    "use existing binaries and validated weights",
+    "benchmark retrieval before integrating CPU reasoner"
+  ],
+  "tradeoffs": [
+    "CLI cold-start and reranking cost vs multilingual recall",
+    "narrow evidence vs missing neighbors"
+  ],
+  "counterexamples": [
+    "One unsupported creative request broke otherwise perfect routing",
+    "Correct section ID does not guarantee answer present in snippet"
+  ],
+  "transfer_candidates": [
+    "apply ledger to OCR matching and command selection; require independent fixtures"
+  ],
+  "approximation_candidates": [
+    "paired first six only; do not infer linear runtime growth with catalog size",
+    "device-wide VRAM cannot estimate model allocation"
+  ],
+  "improvement_candidates": [
+    "held-out refusal tests",
+    "live MCP latency vs CLI",
+    "archive sanitized ranks before summary"
+  ],
+  "human_interventions": [
+    "manual repeated reruns, binary choice, host confirmation"
+  ],
+  "automation_candidates": [
+    "one pinned script and isolated fixtures",
+    "discover existing executable and scope changes to owned service",
+    "machine-check paired case IDs and archive rows before announcing winner"
+  ],
+  "open_questions": [
+    "exact twelfth hybrid rank and full latency distribution",
+    "target Xeon hot MCP performance",
+    "new corpus and unsupported queries"
+  ],
+  "next_actions": [
+    "P0 Recover or reproduce final hybrid row; label rerun as new run",
+    "P1 Repeat on target CPU, warm persistent servers, unseen bilingual queries; measure file hit, passage sufficiency, p50/p95, RSS and tokenizer counts",
+    "P2 Validate refusal on held-out unsupported tasks and answer content on deterministic fixtures; test translate-first fallback under equal budget"
+  ],
+  "checkpoint": "Pinned scripts and test order in sources. Preserve previous row array. Run a fresh run ID. No server reconfiguration required for retrieval.",
+  "verification_status": "User logs, executed local retrieval output and versioned scripts; no independent replication or evidence of parameter damage."
+}
