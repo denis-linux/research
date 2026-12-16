@@ -58,7 +58,9 @@
       "next": "MR-T1",
       "pending": [
         "MR-T1",
-        "MR-T2"
+        "MR-T2",
+        "HM-T1",
+        "HM-T2"
       ],
       "scope": "sanitized available conversation; historical raw originals partly unavailable",
       "status": "independent_tests_pending",
