@@ -180,3 +180,6 @@ Actual journey is separate from proposed optimization. Evidence and empirical li
 - [AGI distributed pipeline and plasticity retrospective](studies/agi-distributed-pipeline-plasticity/README.md) — eight reconstructed mechanisms, counterexamples and deferred tests; [record](studies/agi-distributed-pipeline-plasticity/record.json), [journey](studies/agi-distributed-pipeline-plasticity/journey.md).
 
 - [Activity state transitions and passive outcomes](studies/activity-state-transition/README.md) — 12 candidate mechanisms, POM and ALG-0046 refinement; empirical validation pending. [Record](studies/activity-state-transition/record.json), [roadmap](studies/activity-state-transition/roadmap.md).
+
+## Distributed context and minimal state change retrospective
+[Study](studies/distributed-context-and-minimal-state-change/README.md) · [Record](studies/distributed-context-and-minimal-state-change/record.json) · [Journey](studies/distributed-context-and-minimal-state-change/journey.md). Eleven grounded candidate mechanisms; qualitative evidence, no runtime benchmark.
