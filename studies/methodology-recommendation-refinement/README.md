@@ -55,3 +55,6 @@ No absent experiment is treated as an observed negative result.
 - S9: Private source excluded — sanitized current conversation and earlier compressed conversation summary; private contextual evidence; not published verbatim.
 
 [Machine record](record.json) · [Journey and 3 roadmaps](journey.md). No private dialogue, raw local logs or confidential implementation details are published.
+
+## Follow-up: hidden mechanisms
+[12 candidates, algorithms, counterexamples and transfer tests](hidden-mechanisms.md). HM-T1/HM-T2 remain unexecuted.
