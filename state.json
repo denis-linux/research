@@ -28,19 +28,25 @@
   },
   "additional_checkpoints": {
     "universe-research-evidence-and-workflow": {
-      "phase": "evidence_capture",
+      "phase": "four_artifact_handoff",
       "next": "UR-T1",
       "completed": [
         "available dialogue audit",
         "source artifact readbacks",
-        "canonical donor mapping"
+        "canonical donor mapping",
+        "previous canonical algorithm/methodology update",
+        "deep mechanism extraction"
       ],
       "pending": [
         "primary source validation",
         "independent experiments",
-        "benchmark"
+        "benchmark",
+        "independent publication gate evaluation",
+        "mechanism transfer tests"
       ],
-      "scope": "visible current chat only; no private raw transcript"
+      "scope": "visible current chat only; no private raw transcript",
+      "record": "studies/universe-research-evidence-and-workflow/record.json",
+      "roadmap": "studies/universe-research-evidence-and-workflow/roadmap.md"
     },
     "algorithm-library-evolution": {
       "phase": "handoff",
