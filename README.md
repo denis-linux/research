@@ -155,3 +155,12 @@ Reconcile index against actual study directories; preserve pending tasks and che
 
 ## Shared research state reconciliation (candidate)
 Compare actual study directory inventory with index; classify unindexed records without deleting them. Keep per-study continuation when shared queue/state belongs to another study. Re-read current SHA before mutation, merge unrelated entries, retry conflicts within budget. Test stale SHA, occupied ID, orphan study and unchanged replay. [Motivation and test plan](studies/algorithm-library-evolution/record.json). No measured efficacy yet.
+
+
+## Current-chat extraction: methodology evolution, UAE and CDEL (2026-12-17)
+- [78 provisional recommendation refinements](studies/methodology-recommendation-refinement/README.md) — publication versus scientific validation; [record](studies/methodology-recommendation-refinement/record.json) and [journey](studies/methodology-recommendation-refinement/journey.md).
+- [Universal Architecture Explanation (UAE)](studies/architecture-explanation/README.md) — typed causal diagrams, novice glossary; real-document pilot pending.
+- [Constraint-Driven Experience Learning (CDEL)](studies/constraint-driven-experience-learning/README.md) — controlled restrictions, external memory vs weight updates, transfer tests pending.
+- [Complete study index](index.json), [research task queue](queue.json), [resumable checkpoints](state.json).
+
+Observed process defect: the research directory contained 11 studies, while the initial index in this audit listed only 2 (then 5 after other updates). Reconciled index now contains the 14 extant study directories. GitHub source presence, exact-content readback, algorithm execution and independent scientific validation are separate states. This is a source-coverage audit, not a model benchmark. Source dialogue was not republished.
