@@ -1,0 +1,149 @@
+{
+  "id": "declarative-goals-and-adaptive-opportunity",
+  "title": "Declarative goals and adaptive opportunity",
+  "status": "hypotheses_unvalidated",
+  "coverage": "Available dialogue and transcript; earlier summary only; no independent outcome evidence",
+  "objective": "Extract transferable mechanisms without personal information",
+  "candidates": [
+    {
+      "id": "C1",
+      "name": "Declarative goal",
+      "observation": "A project outcome was specified before the implementation route was known; success was self-reported.",
+      "mechanism": "Separate acceptance predicate from route; flexible planning under uncertainty.",
+      "procedure": "Freeze goal and hard constraints; choose feasible action; observe; replan; verify.",
+      "transfer": "Engineering, learning, career planning.",
+      "counterexample": "Mandatory routes, rights and dependencies cannot be removed.",
+      "test": "Compare fixed and adaptive plans on matched tasks.",
+      "reuse": "GFM/GEM; ALG-0038"
+    },
+    {
+      "id": "C2",
+      "name": "Resource activation",
+      "observation": "An available assistant reportedly enabled a project beyond unaided capability.",
+      "mechanism": "Tools expand feasible action space.",
+      "procedure": "Inventory resources; identify gap; test tool; compare cost and quality; update feasibility.",
+      "transfer": "Research and automation.",
+      "counterexample": "Access does not imply capability or permission.",
+      "test": "Matched with/without-tool trials.",
+      "reuse": "OFU/OD; ALG-0063"
+    },
+    {
+      "id": "C3",
+      "name": "State-dependent productivity",
+      "observation": "High idea generation was followed by a low-output interval.",
+      "mechanism": "Executor state is a potential confounder and planning variable.",
+      "procedure": "Log safe conditions; separate load, autonomy, rest and task; vary safe factors; measure verified ideas.",
+      "transfer": "Learning and research scheduling.",
+      "counterexample": "Do not induce illness or sleep deprivation; temporal association is not causal.",
+      "test": "Repeated within-person comparisons with normal rest.",
+      "reuse": "IDR/POM; ALG-0046"
+    },
+    {
+      "id": "C4",
+      "name": "Demand inheritance",
+      "observation": "A compatible extension of a popular ecosystem reportedly attracted attention.",
+      "mechanism": "Existing distribution and unmet needs may reduce discovery costs.",
+      "procedure": "Identify ecosystem; verify need and rights; prototype extension; measure adoption and retention; compare niche.",
+      "transfer": "Plugins, libraries, education.",
+      "counterexample": "Popularity may imply saturation; ranking is not adoption.",
+      "test": "Matched releases with reach, retention, cost and usefulness.",
+      "reuse": "OD; ALG-0046"
+    },
+    {
+      "id": "C5",
+      "name": "Goal-state independence",
+      "observation": "A desired role was clarified despite lack of a current implementation idea.",
+      "mechanism": "Goal memory and executor readiness are distinct state variables.",
+      "procedure": "Keep goal; assess readiness; choose rest or reversible probe; revisit at agreed checkpoint.",
+      "transfer": "Human and agent scheduling.",
+      "counterexample": "Urgent obligations may require action; rest is not a productivity debt.",
+      "test": "Compare forced planning vs readiness-aware scheduling at equal horizon.",
+      "reuse": "IDR/GFM; ALG-0046"
+    },
+    {
+      "id": "C6",
+      "name": "Emotion as candidate selector",
+      "observation": "A narrative and a forecast resonated with an existing research interest.",
+      "mechanism": "Salience can prioritize inquiry, not establish truth or external instruction.",
+      "procedure": "Record stimulus; identify interest; retrieve evidence; generate alternatives including no link; test.",
+      "transfer": "Research topic selection.",
+      "counterexample": "Fear or excitement may mislead; no external message inferred.",
+      "test": "Compare precision of useful leads against random or relevance-ranked leads.",
+      "reuse": "EGD; ALG-0032"
+    },
+    {
+      "id": "C7",
+      "name": "Success reconstruction",
+      "observation": "A surprising result prompted examination of tools and circumstances.",
+      "mechanism": "Reverse causal decomposition with competing explanations.",
+      "procedure": "Record outcome and timeline; list candidate causes; identify confounders; ablate safely; replicate.",
+      "transfer": "Debugging and project retrospectives.",
+      "counterexample": "Single successful case cannot establish necessity.",
+      "test": "Factorial or matched tests with misses.",
+      "reuse": "ALG-0033/0034/0021"
+    },
+    {
+      "id": "C8",
+      "name": "Specialized intelligence",
+      "observation": "Historical examples of AI-assisted engineering motivated narrow tools.",
+      "mechanism": "Task-specific capability may outperform generality per unit cost.",
+      "procedure": "Define task; choose minimal capable tool; test baseline; escalate only if needed.",
+      "transfer": "Chip design, code completion, agent routing.",
+      "counterexample": "Broad ambiguous tasks may need general models.",
+      "test": "Equal-quality latency and cost comparison.",
+      "reuse": "GEM; ALG-0006"
+    },
+    {
+      "id": "C9",
+      "name": "Prospective coincidence evaluation",
+      "observation": "Retrospective matches were discussed as possible intention effects.",
+      "mechanism": "Selection bias and flexible matching can inflate apparent success.",
+      "procedure": "Freeze dated criteria and horizon; log all trials; estimate base rates; blind scoring; compare.",
+      "transfer": "Forecasting and acceptance tests.",
+      "counterexample": "Rare events and dependence complicate inference; no metaphysical conclusion.",
+      "test": "Predefined matched controls and uncertainty.",
+      "reuse": "SM; ALG-0069/0072"
+    },
+    {
+      "id": "C10",
+      "name": "Goal–resource intersection",
+      "observation": "A newly available resource and a desired research role suggested possible projects.",
+      "mechanism": "Bidirectional search from needs and capabilities.",
+      "procedure": "List goals and verified capabilities; intersect with actual demand; score pilot; test; seek feedback.",
+      "transfer": "Career transitions and research.",
+      "counterexample": "Do not treat resource acquisition as obligation or promise of employment.",
+      "test": "Compare goal-only, resource-only and intersection search.",
+      "reuse": "OFU/OD/GEM; ALG-0046"
+    }
+  ],
+  "metrics": null,
+  "claims": [
+    {
+      "statement": "Candidate mechanisms reconstructed",
+      "status": "observed"
+    },
+    {
+      "statement": "Improved outcomes from composition",
+      "status": "hypothesis"
+    }
+  ],
+  "journey": [
+    "Goal specification",
+    "Reported outcome",
+    "Tool contribution",
+    "State change",
+    "Goal clarification",
+    "Forecast as inspiration",
+    "Specialization",
+    "Retrospective"
+  ],
+  "next_actions": [
+    "T1 matched planning fixture",
+    "T2 tool ablation",
+    "T3 adoption comparison",
+    "T4 prospective scoring",
+    "T5 readiness scheduling"
+  ],
+  "checkpoint": "T1 design",
+  "verification_status": "No empirical validation"
+}
