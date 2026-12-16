@@ -1,0 +1,79 @@
+{
+  "scope": "Synthetic exact enumeration and logic fixtures; no model, human, real privacy or production benchmark.",
+  "query": [
+    {
+      "features": [],
+      "error": 0.5,
+      "cost": 0,
+      "netValue": 0
+    },
+    {
+      "features": [
+        0
+      ],
+      "error": 0.5,
+      "cost": 0.1,
+      "netValue": -0.1
+    },
+    {
+      "features": [
+        1
+      ],
+      "error": 0.5,
+      "cost": 0.1,
+      "netValue": -0.1
+    },
+    {
+      "features": [
+        0,
+        1
+      ],
+      "error": 0,
+      "cost": 0.2,
+      "netValue": 0.3
+    }
+  ],
+  "privacy": {
+    "releaseA": 2,
+    "releaseB": 2,
+    "jointRelease": 1,
+    "assumedLinkage": "same synthetic subjects with a usable join; not a claim about a real dataset"
+  },
+  "snapshot": {
+    "mixedReadPass": true,
+    "validRevisions": 0,
+    "pinnedReadPass": false
+  },
+  "audit": [
+    {
+      "newEvidence": false,
+      "newRequirement": false,
+      "expected": "no-change",
+      "actual": "no-change"
+    },
+    {
+      "newEvidence": false,
+      "newRequirement": true,
+      "expected": "recheck-contract",
+      "actual": "recheck-contract"
+    },
+    {
+      "newEvidence": true,
+      "newRequirement": false,
+      "expected": "reextract-delta",
+      "actual": "reextract-delta"
+    },
+    {
+      "newEvidence": true,
+      "newRequirement": true,
+      "expected": "reextract-and-recheck",
+      "actual": "reextract-and-recheck"
+    }
+  ],
+  "checks": {
+    "complementarity": true,
+    "privacyComposition": true,
+    "snapshot": true,
+    "auditClassification": true
+  }
+}
