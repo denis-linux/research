@@ -472,6 +472,24 @@
       "acceptance": "Detect all seeded errors, no duplicate write on unchanged replay; report human actions and false positives.",
       "budget": "one bounded session",
       "owner": "next agent"
+    },
+    {
+      "id": "T5",
+      "priority": 5,
+      "action": "Compare relevance-only vs discriminating observation selection on synthetic cases with known hidden state, distractors, costs and mandatory safety checks.",
+      "dependencies": [],
+      "acceptance": "Measure accuracy, query count, total cost and mandatory-check omissions; no promotion without held-out gain.",
+      "owner": "next authorized agent",
+      "budget": "bounded synthetic pilot"
+    },
+    {
+      "id": "T6",
+      "priority": 6,
+      "action": "Replay unchanged audit twice then append independent event; compare source-cutoff method with ordinary repeated extraction.",
+      "dependencies": [],
+      "acceptance": "No duplicates, correct evidence counts, original chronology unchanged; no false no-change on independent event.",
+      "owner": "next authorized agent",
+      "budget": "bounded synthetic pilot"
     }
   ],
   "checkpoint": {
@@ -480,12 +498,16 @@
     "completed": [
       "dialogue retrospective",
       "existing-library lookup",
-      "prior publication evidence"
+      "prior publication evidence",
+      "deep mechanism extraction",
+      "journey reconstruction"
     ],
     "pending": [
       "empirical model trials",
       "primary-source revalidation",
-      "independent process replay"
+      "independent process replay",
+      "T5 discriminating-query evaluation",
+      "T6 recursive audit replay"
     ],
     "budget": "bounded per next action",
     "scope": "current visible conversation only"
@@ -493,5 +515,51 @@
   "verification_status": "Historical public files read back; current publication to be verified after writing.",
   "supplementary_retrospectives": [
     "studies/agent-experience-learning/dialogue-feedback-retrospective.md"
+  ],
+  "deep_analysis": {
+    "path": "studies/agent-experience-learning/hidden-mechanisms.md",
+    "status": "candidate_unvalidated",
+    "candidate_ids": [
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "H6",
+      "H7",
+      "H8"
+    ],
+    "canonical_updates": [
+      "ALG-0024",
+      "ALG-0075",
+      "SDLF v0.3"
+    ],
+    "scope": "current dialogue; separately scoped prior retrospective not used as primary evidence"
+  },
+  "journey": [
+    {
+      "sequence": 1,
+      "event": "qualitative observation and context question"
+    },
+    {
+      "sequence": 2,
+      "event": "external memory design and literature map"
+    },
+    {
+      "sequence": 3,
+      "event": "learning format request and Git publication"
+    },
+    {
+      "sequence": 4,
+      "event": "read-only verification"
+    },
+    {
+      "sequence": 5,
+      "event": "research audit and candidate improvements"
+    },
+    {
+      "sequence": 6,
+      "event": "deep extraction and canonical refinements"
+    }
   ]
 }
