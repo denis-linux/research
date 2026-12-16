@@ -1,0 +1,505 @@
+{
+  "id": "distributed-context-and-minimal-state-change",
+  "title": "Распределённый контекст, минимальная мутация и опыт",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "status": "qualitative_observations_and_unvalidated_candidates",
+  "tags": [
+    "distributed-context",
+    "abstraction",
+    "minimal-mutation",
+    "experience"
+  ],
+  "related_ids": [
+    "agi-functional-context-switching",
+    "algorithm-library-evolution",
+    "agi-methodology-evolution-2026-12-17"
+  ],
+  "objective": "Extract hidden transferable mechanisms from available technical dialogue without duplicating canonical algorithms.",
+  "success_criteria": [
+    "Evidence classes and limitations explicit",
+    "Each candidate has observation, mechanism, procedure, transfer, counterexample and test",
+    "Canonical updates only where semantic delta exists",
+    "Publication readback"
+  ],
+  "initial_state": "Source-grounded reverse reconstruction and design-only AI architecture; existing algorithm and methodology libraries.",
+  "constraints": [
+    "No private raw transcript or personal data",
+    "No empirical claims without actual runs",
+    "Finite review; index screened and relevant records read, not full library bodies"
+  ],
+  "sources": [
+    {
+      "type": "sanitized current visible dialogue",
+      "coverage": "E1–E8; earlier external research execution unavailable"
+    },
+    {
+      "url": "https://github.com/denis-linux/methodology/blob/main/distributed-context-methodology.md"
+    },
+    {
+      "url": "https://github.com/denis-linux/methodology/blob/main/abstraction-removal-methodology.md"
+    },
+    {
+      "url": "https://github.com/denis-linux/methodology/blob/main/experience-first-intelligence.md"
+    },
+    {
+      "url": "https://github.com/denis-linux/AGI/blob/main/DISTRIBUTED-CONTEXT.md"
+    },
+    {
+      "url": "https://github.com/denis-linux/algorithm-factory/blob/main/index.json"
+    }
+  ],
+  "actions": [
+    {
+      "id": "E1",
+      "action": "Requested reverse reconstruction and source-grounded algorithm.",
+      "result": "Two supplied text artifacts describe production and discovery routes; 12 sources listed; original external literature not rechecked."
+    },
+    {
+      "id": "E2",
+      "action": "Requested GitHub publication.",
+      "result": "Two text files written and exact readback reported; ZIP not uploaded."
+    },
+    {
+      "id": "E3",
+      "action": "Clarified archive already exists independently.",
+      "result": "No duplication needed; separate repository reference sufficient."
+    },
+    {
+      "id": "E4",
+      "action": "Proposed distributed AI contexts.",
+      "result": "DCM and DCN specifications plus indexes written and read back; no runtime."
+    },
+    {
+      "id": "E5",
+      "action": "Requested audit with ambiguous wording.",
+      "result": "Assistant interpreted as optimization; read four files and canonical tiers; no benchmark or edits."
+    },
+    {
+      "id": "E6",
+      "action": "Proposed abstraction removal and experience-first intelligence.",
+      "result": "ARM and EFI created; RASI and index updated; readback confirmed presence."
+    },
+    {
+      "id": "E7",
+      "action": "Clarified project purpose and requested rename command.",
+      "result": "First answer included optional local remote update; user narrowed scope; second answer one command. No rename execution observed in this dialogue."
+    },
+    {
+      "id": "E8",
+      "action": "Requested hidden mechanisms and repository integration.",
+      "result": "Current retrospective; catalog lookup and proposed refinements; independent experiments pending."
+    }
+  ],
+  "journey": [
+    {
+      "id": "E1",
+      "action": "Requested reverse reconstruction and source-grounded algorithm.",
+      "result": "Two supplied text artifacts describe production and discovery routes; 12 sources listed; original external literature not rechecked."
+    },
+    {
+      "id": "E2",
+      "action": "Requested GitHub publication.",
+      "result": "Two text files written and exact readback reported; ZIP not uploaded."
+    },
+    {
+      "id": "E3",
+      "action": "Clarified archive already exists independently.",
+      "result": "No duplication needed; separate repository reference sufficient."
+    },
+    {
+      "id": "E4",
+      "action": "Proposed distributed AI contexts.",
+      "result": "DCM and DCN specifications plus indexes written and read back; no runtime."
+    },
+    {
+      "id": "E5",
+      "action": "Requested audit with ambiguous wording.",
+      "result": "Assistant interpreted as optimization; read four files and canonical tiers; no benchmark or edits."
+    },
+    {
+      "id": "E6",
+      "action": "Proposed abstraction removal and experience-first intelligence.",
+      "result": "ARM and EFI created; RASI and index updated; readback confirmed presence."
+    },
+    {
+      "id": "E7",
+      "action": "Clarified project purpose and requested rename command.",
+      "result": "First answer included optional local remote update; user narrowed scope; second answer one command. No rename execution observed in this dialogue."
+    },
+    {
+      "id": "E8",
+      "action": "Requested hidden mechanisms and repository integration.",
+      "result": "Current retrospective; catalog lookup and proposed refinements; independent experiments pending."
+    }
+  ],
+  "environment": null,
+  "observations": [
+    "Two supplied text artifacts describe production and discovery routes; 12 sources listed; original external literature not rechecked.",
+    "Two text files written and exact readback reported; ZIP not uploaded.",
+    "No duplication needed; separate repository reference sufficient.",
+    "DCM and DCN specifications plus indexes written and read back; no runtime.",
+    "Assistant interpreted as optimization; read four files and canonical tiers; no benchmark or edits.",
+    "ARM and EFI created; RASI and index updated; readback confirmed presence.",
+    "First answer included optional local remote update; user narrowed scope; second answer one command. No rename execution observed in this dialogue.",
+    "Current retrospective; catalog lookup and proposed refinements; independent experiments pending."
+  ],
+  "results": {
+    "candidate_count": 11,
+    "empirical_runs": 0
+  },
+  "metrics": [],
+  "claims": [
+    {
+      "statement": "Two original textual payloads were written and exact readback reported in visible tool receipts.",
+      "status": "observed",
+      "evidence": [
+        "E2"
+      ]
+    },
+    {
+      "statement": "Distributed contexts may increase accessible corpus without increasing a single active window.",
+      "status": "hypothesis",
+      "limitations": "Quality and costs remain unmeasured."
+    }
+  ],
+  "breakthroughs": [
+    "Query-to-data plus dependency-driven evidence retrieval",
+    "Minimal state delta with invariant preservation"
+  ],
+  "heuristics": [
+    "Переноси вопрос к месту хранения, если ответ существенно меньше входа.",
+    "Меняй только те координаты состояния, которые необходимы для цели.",
+    "Не задавай общий вопрос повторно — выдели отсутствующее звено.",
+    "Углубляйся только пока это изменяет решение или проверку.",
+    "Подтверждай результат наблюдением, соответствующим виду цели.",
+    "Каждое отрицание должно содержать область поиска и степень покрытия.",
+    "Проверь, локален ли предел; масштабируй независимые части, сохранив интерфейс.",
+    "Преобразуй каждую коррекцию в проверяемое ограничение, не в глобальное предпочтение.",
+    "Проверяй назначение и фактическое содержимое до записи; rename не классифицирует все файлы автоматически.",
+    "Каждый исследовательский цикл может производить решение и переносимый оператор, но второй требует теста.",
+    "Не собирай всю память в одном месте; собирай достаточный доказательный путь."
+  ],
+  "extracted_algorithms": [
+    {
+      "id": "C1",
+      "title": "Вопрос вместо перемещения данных",
+      "observation": "Предложено опрашивать мини-ИИ с независимыми документами вместо объединения всех документов.",
+      "mechanism": "Перенос вычисления к данным; короткий запрос и выборочная выдача свидетельства.",
+      "principle": "Переноси вопрос к месту хранения, если ответ существенно меньше входа.",
+      "steps": [
+        "Определи нужный факт",
+        "Маршрутизируй запрос к владельцам данных",
+        "Получай YES/NO/UNKNOWN с охватом",
+        "Запрашивай доказательства и раскрывай недостающие зависимости",
+        "Проверяй исходники и останавливайся по бюджету"
+      ],
+      "examples": "Архивы, распределённые БД, эксперты, исследование литературы.",
+      "limitations": "Сеть, prefill, KV-cache и ложные отрицания; общий вопрос может требовать всех документов.",
+      "counterexample": "Глобальная сортировка или полный экспорт: малый ответ не заменяет весь вход.",
+      "test": "Сравнить RAG, broadcast и routed agents на одинаковых вопросах; recall, tokens, latency, peak memory.",
+      "donors": "ALG-0054; DCM",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C2",
+      "title": "Минимальная мутация состояния",
+      "observation": "Пользователь просил только переименовать репозиторий; лишняя команда изменения локального remote была отклонена. Архив уже имел отдельный репозиторий.",
+      "mechanism": "Отделение требуемого изменения от инвариантов; изменение указателя/метаданных вместо перемещения объекта.",
+      "principle": "Меняй только те координаты состояния, которые необходимы для цели.",
+      "steps": [
+        "Опиши текущее и целевое состояния",
+        "Зафиксируй неизменяемые свойства",
+        "Найди нативную операцию изменения",
+        "Не копируй и не пересоздавай без требования",
+        "Проверь целевое состояние и инварианты"
+      ],
+      "examples": "Переименование, права доступа, конфигурация, смена расписания.",
+      "limitations": "Ссылки, внешние зависимости, несовместимость и права; иногда миграция необходима.",
+      "counterexample": "Переименование не исправляет содержимое ошибочно выбранного проекта.",
+      "test": "Сравнить число действий и сохранение инвариантов на фикстурах rename, move, migrate.",
+      "donors": "ALG-0043/0077; AMM",
+      "status": "observed correction; generalized hypothesis"
+    },
+    {
+      "id": "C3",
+      "title": "Граница незнания как генератор задач",
+      "observation": "В реконструкции кремния каждый обязательный вход становился новым вопросом; отдельные исторические и материальные связи.",
+      "mechanism": "Неизвестная предпосылка превращается в локальный контракт поиска; AND/OR-граф.",
+      "principle": "Не задавай общий вопрос повторно — выдели отсутствующее звено.",
+      "steps": [
+        "Задай конечный результат и начало",
+        "Найди непосредственное действие и входы",
+        "Типизируй обязательные и альтернативные ветви",
+        "Добавь неизвестные входы в очередь",
+        "Проверяй прямой путь и циклы с начальным состоянием"
+      ],
+      "examples": "Диагностика, учебный план, история технологии, проектирование.",
+      "limitations": "Неполные источники, несколько причин, циклы, комбинаторный рост.",
+      "counterexample": "Совпадение дат не доказывает причинную связь.",
+      "test": "Скрыть звенья в размеченных графах; сравнить линейный поиск и очередь предпосылок.",
+      "donors": "ALG-0005/0060; BER",
+      "status": "documented design; untested"
+    },
+    {
+      "id": "C4",
+      "title": "Достаточная глубина и обратная упаковка",
+      "observation": "При изучении модуля ядра предложено раскрыть архитектуру до действий, а затем снова собрать абстракцию.",
+      "mechanism": "Локальная детализация по блокирующему вопросу вместо полной декомпозиции.",
+      "principle": "Углубляйся только пока это изменяет решение или проверку.",
+      "steps": [
+        "Выбери рабочий аналог",
+        "Определи контрольный тест",
+        "Раскрой блокирующую непрозрачную операцию",
+        "Проверь прогноз и воспроизведение",
+        "Сверни проверенный механизм в интерфейс с условиями"
+      ],
+      "examples": "Обучение, API, бытовой ремонт, принятие решений.",
+      "limitations": "Скрытые системные эффекты и неверный критерий достаточности.",
+      "counterexample": "Гонка потоков может требовать раскрытия нескольких внешне независимых блоков.",
+      "test": "Сравнить чтение всего проекта и целевое раскрытие по времени, дефектам, переносу.",
+      "donors": "ALG-0043/0025; ARM",
+      "status": "documented design; untested"
+    },
+    {
+      "id": "C5",
+      "title": "Проверка по независимому каналу и уровень доказательства",
+      "observation": "Два файла были загружены и прочитаны обратно; последующие документы проверены, но прототип не запущен.",
+      "mechanism": "Различение записи, наблюдения состояния, правильности поведения и переносимости.",
+      "principle": "Подтверждай результат наблюдением, соответствующим виду цели.",
+      "steps": [
+        "Определи проверяемое состояние",
+        "Выполни действие",
+        "Считай состояние через подходящий канал",
+        "Сверь содержимое и ссылки",
+        "Отдельно проверь исполнение и перенос, если требуются"
+      ],
+      "examples": "Резервные копии, обучение, договорённости, программы.",
+      "limitations": "Readback через тот же сервис не является независимым экспериментом; задержки репликации.",
+      "counterexample": "Существующий README не доказывает работающий runtime.",
+      "test": "Инъекции неверного содержимого, отсутствующей ссылки, неработающей программы; проверить обнаружение.",
+      "donors": "ALG-0070/0008; RASI",
+      "status": "observed persistence; efficacy untested"
+    },
+    {
+      "id": "C6",
+      "title": "Отрицание ограничено областью наблюдения",
+      "observation": "Мини-ИИ предложено отвечать NO; ассистент добавил UNKNOWN и охват.",
+      "mechanism": "Разделение отсутствия свидетельства и свидетельства отсутствия.",
+      "principle": "Каждое отрицание должно содержать область поиска и степень покрытия.",
+      "steps": [
+        "Определи область и версию",
+        "Проверь доступ и полноту",
+        "Различи найдено, не найдено, неизвестно",
+        "При высоком риске расширь проверку",
+        "Не превращай локальный NO в глобальный"
+      ],
+      "examples": "Научный обзор, диагностика, поиск вещей, проверка навыка.",
+      "limitations": "Даже полный просмотр моделью не гарантирует semantic recall.",
+      "counterexample": "Отсутствие результата в одном каталоге не означает отсутствие работы.",
+      "test": "Фикстуры с редкими синонимами, скрытыми и недоступными документами; измерить false negatives.",
+      "donors": "ALG-0054/0027; DCM",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C7",
+      "title": "Смена носителя ограничения",
+      "observation": "Ограничение контекста одной модели преобразовано в сеть контекстов; предложены общие веса.",
+      "mechanism": "Отделение ресурса на экземпляр от совокупной ёмкости системы.",
+      "principle": "Проверь, локален ли предел; масштабируй независимые части, сохранив интерфейс.",
+      "steps": [
+        "Измерь ограничение",
+        "Определи делимость задачи",
+        "Раздели состояние и общие ресурсы",
+        "Добавь протокол координации",
+        "Измерь новый bottleneck и сравни с монолитом"
+      ],
+      "examples": "Обучение в группе, вычисления, организация труда.",
+      "limitations": "Связность, коммуникация и последовательный критический путь могут уничтожить выигрыш.",
+      "counterexample": "Задача, требующая совместного внимания ко всем токенам, не эквивалентна независимым контекстам.",
+      "test": "Сравнить монолит, последовательные сессии и параллельные workers при одинаковом качестве.",
+      "donors": "ALG-0037/0054; DCM",
+      "status": "hypothesis"
+    },
+    {
+      "id": "C8",
+      "title": "Поправка пользователя как тест контракта",
+      "observation": "Уточнения: архив уже существует; только переименование; просьба перепроверить. Неоднозначное «отжим» было интерпретировано как оптимизация без подтверждения.",
+      "mechanism": "Дифференциальное извлечение из отклонённого дополнительного действия; неоднозначность остаётся отдельной.",
+      "principle": "Преобразуй каждую коррекцию в проверяемое ограничение, не в глобальное предпочтение.",
+      "steps": [
+        "Сопоставь исходную цель и ответ",
+        "Выдели минимальное изменение критерия",
+        "Отдели подтверждённое уточнение от догадки",
+        "Примени к следующей аналогичной задаче",
+        "Проверь на исключениях"
+      ],
+      "examples": "Рабочие инструкции, обучение, интерфейсы, делегирование.",
+      "limitations": "Контекстное правило нельзя распространять на все задачи; проверка может быть законным запросом.",
+      "counterexample": "Если пользователь просит миграцию локальной копии, remote действительно нужно менять.",
+      "test": "Сравнить ответы с памятью о поправке и без неё на задачах rename/migrate/ambiguous audit.",
+      "donors": "ALG-0034/0077; EFI",
+      "status": "observed feedback; causal effect untested"
+    },
+    {
+      "id": "C9",
+      "title": "Отделение назначения объекта от его названия",
+      "observation": "Позднее выяснилось, что algorithmic-ai предназначен для поиска новизны; первоначально туда поместили обратную реконструкцию.",
+      "mechanism": "Маршрутизация артефакта по функциональному контракту, а не только по имени.",
+      "principle": "Проверяй назначение и фактическое содержимое до записи; rename не классифицирует все файлы автоматически.",
+      "steps": [
+        "Прочитай актуальное назначение и индекс",
+        "Сопоставь цель артефакта с контрактом",
+        "Проверь альтернативные места и ссылки",
+        "Изменяй только авторизованные объекты",
+        "Проверяй доступность после записи"
+      ],
+      "examples": "Архивы, организация знаний, команды, архитектура.",
+      "limitations": "README может устареть; один артефакт может принадлежать нескольким областям.",
+      "counterexample": "Документ с подходящим названием, но неподходящим назначением.",
+      "test": "Размеченные репозитории с misleading names; сравнить name-only и contract routing.",
+      "donors": "ALG-0077/0070; ARM",
+      "status": "observed later clarification; initial placement not proven wrong at time"
+    },
+    {
+      "id": "C10",
+      "title": "Двойной выход исследования",
+      "observation": "Обратная реконструкция формирует предметную цепь и отдельное правило поиска; дальнейший чат оформил ARM и EFI.",
+      "mechanism": "Раздельные артефакты результата и процедуры получения результата.",
+      "principle": "Каждый исследовательский цикл может производить решение и переносимый оператор, но второй требует теста.",
+      "steps": [
+        "Зафиксируй исходную задачу",
+        "Сохрани наблюдаемый маршрут и ошибки",
+        "Выдели решение и метаправило отдельно",
+        "Сравни с библиотекой",
+        "Проверь метаправило на новой задаче и сохрани статус"
+      ],
+      "examples": "Наука, работа, образование, обслуживание.",
+      "limitations": "Накладные расходы; не каждый опыт обобщается; риск ложной причинности.",
+      "counterexample": "Однократная случайная удача не даёт универсального правила.",
+      "test": "Повторные задачи с одинаковым бюджетом: raw logs vs verified procedure; измерить качество и effort.",
+      "donors": "ALG-0062/0034; EFI/RASI",
+      "status": "documented design; untested"
+    },
+    {
+      "id": "C11",
+      "title": "Составной механизм: доказательная сеть опыта",
+      "observation": "Объединение реконструкции кремния, DCM, снятия абстракций и EFI.",
+      "mechanism": "Распределённая очередь вопросов по обязательным предпосылкам с локальной детализацией и повторно используемым графом свидетельств.",
+      "principle": "Не собирай всю память в одном месте; собирай достаточный доказательный путь.",
+      "steps": [
+        "Задай результат и критерий",
+        "Распредели источники и зарегистрируй версии",
+        "Запрашивай только блокирующий узел",
+        "Получай доказательства и новые зависимости",
+        "Разрешай противоречия и проверяй путь вперёд",
+        "Сохрани путь и проверяемые поисковые операторы"
+      ],
+      "examples": "Научная новизна, root-cause analysis, история, персональное обучение.",
+      "limitations": "Требует хорошей маршрутизации, источников, бюджета и оценки; не гарантирует истину.",
+      "counterexample": "Ложные согласованные ответы агентов или неполный корпус.",
+      "test": "Факторный тест: RAG, граф без агентов, агенты без графа, композиция; одинаковый бюджет и hidden gold.",
+      "donors": "ALG-0054/0005/0076; DCM+BER+ARM+EFI",
+      "status": "composition hypothesis"
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "ZIP treated as deliverable despite existing canonical repository",
+      "cause": "Existing-source check incomplete before selection; retrospective hypothesis",
+      "prevention": "Inventory existing canonical artifacts first"
+    },
+    {
+      "symptom": "Optional local clone-related instruction rejected",
+      "cause": "Unnecessary expansion of explicit deliverable",
+      "prevention": "State-delta gate"
+    },
+    {
+      "symptom": "Ambiguous audit term interpreted as optimization",
+      "cause": "Unverified interpretation",
+      "prevention": "Preserve uncertainty and distinguish alternate meanings"
+    }
+  ],
+  "alternatives": [
+    "Monolith vs distributed retrieval",
+    "Copy vs reference",
+    "Recreate vs mutate metadata"
+  ],
+  "decisions": [
+    "Refine existing records rather than allocate duplicate IDs"
+  ],
+  "tradeoffs": [
+    "Communication vs local memory",
+    "Verification cost vs errors",
+    "Reference integrity vs snapshot reproducibility"
+  ],
+  "counterexamples": [
+    "Глобальная сортировка или полный экспорт: малый ответ не заменяет весь вход.",
+    "Переименование не исправляет содержимое ошибочно выбранного проекта.",
+    "Совпадение дат не доказывает причинную связь.",
+    "Гонка потоков может требовать раскрытия нескольких внешне независимых блоков.",
+    "Существующий README не доказывает работающий runtime.",
+    "Отсутствие результата в одном каталоге не означает отсутствие работы.",
+    "Задача, требующая совместного внимания ко всем токенам, не эквивалентна независимым контекстам.",
+    "Если пользователь просит миграцию локальной копии, remote действительно нужно менять.",
+    "Документ с подходящим названием, но неподходящим назначением.",
+    "Однократная случайная удача не даёт универсального правила.",
+    "Ложные согласованные ответы агентов или неполный корпус."
+  ],
+  "transfer_candidates": [
+    "Архивы, распределённые БД, эксперты, исследование литературы.",
+    "Переименование, права доступа, конфигурация, смена расписания.",
+    "Диагностика, учебный план, история технологии, проектирование.",
+    "Обучение, API, бытовой ремонт, принятие решений.",
+    "Резервные копии, обучение, договорённости, программы.",
+    "Научный обзор, диагностика, поиск вещей, проверка навыка.",
+    "Обучение в группе, вычисления, организация труда.",
+    "Рабочие инструкции, обучение, интерфейсы, делегирование.",
+    "Архивы, организация знаний, команды, архитектура.",
+    "Наука, работа, образование, обслуживание.",
+    "Научная новизна, root-cause analysis, история, персональное обучение."
+  ],
+  "approximation_candidates": [
+    {
+      "formula": "N*D nominal shard corpus; D must fit actual formatted context minus reserves; overlap reduces unique capacity",
+      "status": "analytic illustration only"
+    }
+  ],
+  "improvement_candidates": [
+    "ALG-0054: dependency-driven query-to-data and coverage contract",
+    "ALG-0077: explicit state delta and preservation gate",
+    "DCM: two-stage probe versus one-shot evidence cost and dependency frontier"
+  ],
+  "human_interventions": [
+    "Archive clarification",
+    "Rename scope correction",
+    "Audit request"
+  ],
+  "automation_candidates": [
+    "Canonical artifact inventory",
+    "State-delta preflight",
+    "Evidence coverage and budget routing"
+  ],
+  "open_questions": [
+    "Does distributed evidence graph improve accuracy at matched total cost?",
+    "Does probe-then-fetch beat one-shot evidence retrieval?",
+    "Does state delta gate reduce redundant actions without missed requirements?"
+  ],
+  "next_actions": [
+    {
+      "id": "DCM-T1",
+      "action": "Create frozen synthetic multi-shard corpus with AND/OR dependencies, hidden negatives, conflicts and rare evidence. Compare four retrieval arms at matched total budget.",
+      "acceptance": "Report evidence recall, accuracy, tokens, latency, false negatives, memory; no preclaimed gain."
+    },
+    {
+      "id": "DCM-T2",
+      "action": "Replay rename, archive reuse and migration fixtures with and without state delta gate.",
+      "acceptance": "Preserve all requested changes and invariants; count excess actions and missed requirements."
+    }
+  ],
+  "checkpoint": {
+    "next": "DCM-T1",
+    "budget": "one bounded pilot per task"
+  },
+  "verification_status": "Design and qualitative evidence only; empirical validation pending"
+}
