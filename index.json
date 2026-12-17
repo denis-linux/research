@@ -426,6 +426,17 @@
         "workflow",
         "evidence"
       ]
+    },
+    {
+      "id": "binary-sequence-prediction",
+      "path": "studies/binary-sequence-prediction/README.md",
+      "record": "studies/binary-sequence-prediction/record.json",
+      "status": "exploratory_measured_no_confirmed_gain",
+      "tags": [
+        "binary-prediction",
+        "online-learning",
+        "benchmark"
+      ]
     }
   ]
 }
