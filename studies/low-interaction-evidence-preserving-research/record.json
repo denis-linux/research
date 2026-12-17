@@ -1,0 +1,17 @@
+{
+  "id": "low-interaction-evidence-preserving-research",
+  "status": "qualitative_observations_and_unvalidated_design",
+  "validation": "pending",
+  "mechanisms": [
+    "intent compilation",
+    "interaction compression",
+    "evidence compression",
+    "context-independent continuation",
+    "dual-output learning",
+    "read-after-write",
+    "pre-outcome commitment",
+    "explicit unknown",
+    "generator correction",
+    "capability accumulation"
+  ]
+}

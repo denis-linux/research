@@ -416,6 +416,16 @@
         "deep-analysis",
         "human-effort"
       ]
+    },
+    {
+      "id": "low-interaction-evidence-preserving-research",
+      "path": "studies/low-interaction-evidence-preserving-research/README.md",
+      "record": "studies/low-interaction-evidence-preserving-research/record.json",
+      "status": "qualitative_observations_and_unvalidated_design",
+      "tags": [
+        "workflow",
+        "evidence"
+      ]
     }
   ]
 }
