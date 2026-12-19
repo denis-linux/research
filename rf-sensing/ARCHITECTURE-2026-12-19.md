@@ -1,0 +1,7 @@
+# Result-first RF sensing architecture
+2026-12-19
+Status: planning only; no prototype or measurements.
+Goal: assess radio-based spatial sensing of objects in a controlled, consent-based laboratory. No covert observation.
+Sources: https://rfpose.csail.mit.edu/ ; https://github.com/espressif/esp-csi ; https://onlinelibrary.wiley.com/doi/10.1049/joe.2019.0790 ; https://standards.ieee.org/ieee/802.11bf/11574/ ; https://www.sciopen.com/article/10.1109/TST.2015.7040509?issn=1007-0214
+Architecture: replaceable radio abstraction, measurement interface, processing interface, model interface, visualization and evaluation. Use existing tools rather than rewrite firmware or algorithms. Ordinary Wi-Fi networking is not equivalent to spatial imaging; open firmware does not guarantee raw measurement support. Specialized research results cannot be assumed reproducible using arbitrary routers. For initial benign validation, use existing ESP-CSI motion demo in an openly observed lab and published research demonstrations or recorded datasets for reconstruction research. No hardware purchases or implementation yet.
+Next: compare published datasets, available code, licenses and evaluation metrics; verify existing hardware capabilities before selecting anything. Distinguish observed data from inferred geometry. Record accuracy, uncertainty and failures. Resume from this file on request.
