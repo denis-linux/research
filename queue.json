@@ -268,6 +268,40 @@
       "acceptance": "Detect seeded linkage and inconsistent-state errors; distinguish changed requirements from independent evidence; no claim of real anonymization from synthetic tests.",
       "budget": "bounded synthetic pilot",
       "owner": "next authorized runner"
+    },
+    {
+      "id": "TFC-T1",
+      "study": "ternary-forecasting",
+      "priority": 1,
+      "action": "Verify original labels, provenance, event order and market definitions; obtain separately labeled total and 1X2 data.",
+      "dependencies": [],
+      "acceptance": "Verified label mapping and data provenance; fresh events documented; mark missing data rather than infer.",
+      "budget": "bounded source pass",
+      "owner": "next authorized agent"
+    },
+    {
+      "id": "TFC-T2",
+      "study": "ternary-forecasting",
+      "priority": 2,
+      "action": "Freeze seeds and rules; run prospective matched-coverage comparison on newly resolved labels.",
+      "dependencies": [
+        "TFC-T1"
+      ],
+      "acceptance": "Publish accuracy, coverage, same-mask majority, uncertainty and preregistered protocol; no tuning on held-out data.",
+      "budget": "bounded pilot after data availability",
+      "owner": "next authorized agent"
+    },
+    {
+      "id": "TFC-T3",
+      "study": "ternary-forecasting",
+      "priority": 3,
+      "action": "Compare random abstention against score-based abstention at matched coverage.",
+      "dependencies": [
+        "TFC-T2"
+      ],
+      "acceptance": "Independent evaluation, preserve negative results.",
+      "budget": "bounded pilot",
+      "owner": "next authorized agent"
     }
   ],
   "additional_studies": {
