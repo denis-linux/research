@@ -188,6 +188,23 @@
       "scope": "sanitized accessible dialogue",
       "status": "independent_tests_pending",
       "record": "studies/recursive-improvement-dialogue-mining/record.json"
+    },
+    "ternary-forecasting": {
+      "phase": "historical_experiments_saved",
+      "next": "TFC-T1",
+      "completed": [
+        "PCG64 historical comparison",
+        "LCG historical comparison",
+        "Barušs source check",
+        "typed outcome design"
+      ],
+      "pending": [
+        "TFC-T1",
+        "TFC-T2",
+        "TFC-T3"
+      ],
+      "record": "studies/ternary-forecasting/record.json",
+      "status": "fresh_validation_pending"
     }
   },
   "reconciliation": {
