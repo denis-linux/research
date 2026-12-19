@@ -437,6 +437,23 @@
         "online-learning",
         "benchmark"
       ]
+    },
+    {
+      "id": "memory-consolidation-neuropharmacology",
+      "path": "studies/memory-consolidation-neuropharmacology/README.md",
+      "record": "studies/memory-consolidation-neuropharmacology/record.json",
+      "journey": "studies/memory-consolidation-neuropharmacology/journey.md",
+      "status": "qualitative_dialogue_review_primary_source_audit_pending",
+      "tags": [
+        "memory",
+        "neuropharmacology",
+        "LTP",
+        "IGF2R",
+        "Rac1",
+        "consolidation",
+        "genetics",
+        "TMR"
+      ]
     }
   ]
 }
