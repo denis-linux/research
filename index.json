@@ -454,6 +454,20 @@
         "genetics",
         "TMR"
       ]
+    },
+    {
+      "id": "ternary-forecasting",
+      "path": "studies/ternary-forecasting/README.md",
+      "record": "studies/ternary-forecasting/record.json",
+      "journey": "studies/ternary-forecasting/journey.md",
+      "status": "historical_experiments_measured_prospective_validation_pending",
+      "tags": [
+        "ternary",
+        "LCG",
+        "Barušs",
+        "binary-prediction",
+        "abstention"
+      ]
     }
   ]
 }
