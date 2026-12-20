@@ -49,6 +49,10 @@
       "path": "artifacts/hybrid_ternary_results_compact.json",
       "url": "https://github.com/denis-linux/ai-coprocessor/blob/main/prototypes/ternary-step/hybrid_ternary_results_compact.json",
       "provenance": "byte-identical Git blob copied from previous experiment archive"
+    },
+    {
+      "path": "related-work.md",
+      "provenance": "Literature review and source links; partial primary-source checks"
     }
   ],
   "actions": [
@@ -85,6 +89,13 @@
       "objective": "Preserve checkpoint",
       "action": "Copy original code and archived JSON, verify blobs/readback; add searchable research record",
       "outcome": "CPU evidence archived; CUDA and LLM measurements remain pending"
+    },
+    {
+      "step": 6,
+      "objective": "Reuse existing mixed-precision and heterogeneous scheduling research",
+      "action": "Review 12 research/project leads; partially verify primary abstracts and documentation",
+      "outcome": "Related-work catalog and joint selection proposal; no runtime validation",
+      "evidence": "related-work.md"
     }
   ],
   "journey": [
@@ -121,6 +132,13 @@
       "objective": "Preserve checkpoint",
       "action": "Copy original code and archived JSON, verify blobs/readback; add searchable research record",
       "outcome": "CPU evidence archived; CUDA and LLM measurements remain pending"
+    },
+    {
+      "step": 6,
+      "objective": "Reuse existing mixed-precision and heterogeneous scheduling research",
+      "action": "Review 12 research/project leads; partially verify primary abstracts and documentation",
+      "outcome": "Related-work catalog and joint selection proposal; no runtime validation",
+      "evidence": "related-work.md"
     }
   ],
   "environment": {
@@ -187,6 +205,12 @@
       "statement": "GPU and large LLM benefit",
       "status": "hypothesis",
       "limitations": "Untested"
+    },
+    {
+      "statement": "Joint device/format/kernel scheduling may improve end-to-end inference",
+      "status": "hypothesis",
+      "evidence": "related-work.md",
+      "limitations": "Existing separate approaches overlap; novelty and performance not established"
     }
   ],
   "breakthroughs": [
@@ -343,5 +367,91 @@
     }
   ],
   "checkpoint": "HTC-T1",
-  "verification_status": "Archived source files and compact results verified by readback and matching blobs; no execution during archive turn"
+  "verification_status": "Archived source files and compact results verified by readback and matching blobs; no execution during archive turn",
+  "related_work": [
+    {
+      "name": "MPWN",
+      "paper": "https://doi.org/10.1371/journal.pone.0251329",
+      "code": "https://github.com/ninfueng/mpwn",
+      "mechanism": "Bayesian search over binary ±1, ternary and FP32 weights; FPGA evaluation, not CPU/GPU speed proof",
+      "verification": "primary paper abstract checked; code URL from earlier review, not tested"
+    },
+    {
+      "name": "HAQ",
+      "paper": "https://arxiv.org/abs/1811.08886",
+      "code": "https://github.com/mit-han-lab/haq",
+      "mechanism": "Hardware-feedback reinforcement learning selects layer bitwidth. Reported 1.4–1.95x lower latency versus fixed 8-bit on tested accelerators.",
+      "verification": "primary abstract and project checked"
+    },
+    {
+      "name": "BitNet",
+      "paper": "https://aclanthology.org/2025.acl-long.457/",
+      "code": "https://github.com/microsoft/BitNet",
+      "mechanism": "Ready ternary LLM and optimized low-bit inference; reuse model and CPU baseline.",
+      "verification": "paper and repository checked; specific CUDA backend compatibility pending"
+    },
+    {
+      "name": "T-MAC",
+      "paper": "https://arxiv.org/abs/2407.00088",
+      "code": "https://github.com/microsoft/T-MAC",
+      "mechanism": "CPU lookup tables for low-bit matrix multiplication; authors report up to 4x throughput against llama.cpp.",
+      "verification": "primary abstract checked"
+    },
+    {
+      "name": "TernaInfer",
+      "paper": "https://63dac.conference-program.com/presentation/?id=RESEARCH200&sess=sess124",
+      "code": "https://github.com/Gu-J/TernaInfer",
+      "mechanism": "GPU ternary compression toward 1.58 bits/weight, reported 1.53x throughput over FP16 in authors' evaluation.",
+      "verification": "conference abstract and repository checked; RTX 3050 support pending"
+    },
+    {
+      "name": "TWLA",
+      "paper": null,
+      "code": "https://github.com/ModelCloud/GPTQModel/blob/main/docs/twla.md",
+      "mechanism": "Calibrated post-training ternary weights with scale/shift and low-bit activations; candidate for converting pretrained LLMs.",
+      "verification": "implementation documentation checked; original paper and earlier code URL https://github.com/Kishon-zzx/TWLA not independently checked"
+    },
+    {
+      "name": "AutoQuantize",
+      "paper": "https://nvidia.github.io/Model-Optimizer/announcements/autoquantize.html",
+      "code": "https://github.com/NVIDIA/Model-Optimizer",
+      "mechanism": "Layer sensitivity and constrained mixed-precision assignment; candidate for reducing search cost.",
+      "verification": "official documentation checked; no assumed ternary support"
+    },
+    {
+      "name": "PowerInfer",
+      "paper": "https://arxiv.org/abs/2312.12456",
+      "code": "https://github.com/SJTU-IPADS/PowerInfer",
+      "mechanism": "Hot neurons on GPU and cold neurons on CPU; exploit activation locality.",
+      "verification": "primary abstract checked; model sparsity requirements"
+    },
+    {
+      "name": "Q-Infer",
+      "paper": null,
+      "code": "https://github.com/PDS-Lab/Q-Infer",
+      "mechanism": "Sparsity-aware dynamic CPU/GPU scheduling; candidate for adapting placement.",
+      "verification": "repository checked; paper and reproduction pending"
+    },
+    {
+      "name": "ATSInfer",
+      "paper": "https://arxiv.org/abs/2607.10183",
+      "code": null,
+      "mechanism": "Static tensor placement plus load-aware dynamic transfers and asynchronous coordination.",
+      "verification": "indexed preprint abstract checked; repository availability not established"
+    },
+    {
+      "name": "APEX",
+      "paper": "https://arxiv.org/abs/2506.03296",
+      "code": null,
+      "mechanism": "Parallel CPU/GPU execution; reported up to 49% (T4) and 37% (A10) higher throughput than hybrid schedulers for long outputs.",
+      "verification": "preprint abstract checked; no local reproduction"
+    },
+    {
+      "name": "FlexGen",
+      "paper": "https://arxiv.org/abs/2303.06865",
+      "code": null,
+      "mechanism": "CPU/GPU/disk placement and offload; throughput-oriented baseline candidate.",
+      "verification": "prior review lead; not rechecked this turn"
+    }
+  ]
 }
