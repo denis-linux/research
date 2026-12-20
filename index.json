@@ -468,6 +468,22 @@
         "binary-prediction",
         "abstention"
       ]
+    },
+    {
+      "id": "hybrid-ternary-computation",
+      "path": "studies/hybrid-ternary-computation/README.md",
+      "record": "studies/hybrid-ternary-computation/record.json",
+      "journey": "studies/hybrid-ternary-computation/journey.md",
+      "roadmap": "studies/hybrid-ternary-computation/roadmap.md",
+      "status": "cpu_exploratory_measurements_gpu_llm_pending",
+      "tags": [
+        "ternary",
+        "mixed-precision",
+        "AVX2",
+        "CUDA",
+        "autotuning",
+        "structured-sparsity"
+      ]
     }
   ]
 }
