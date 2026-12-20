@@ -42,3 +42,11 @@ Observed outcome: CPU evidence archived; CUDA and LLM measurements remain pendin
 
 
 Exact intermediate timestamps and full runtime logs unavailable; chronology reconstructed from recorded experiments, not invented.
+
+## 6. Search existing implementations before further development
+
+Action: Review MPWN/HAQ/AutoQuantize, BitNet/T-MAC/TernaInfer/TWLA and CPU/GPU schedulers PowerInfer/Q-Infer/ATSInfer/APEX/FlexGen.
+
+Outcome: [Related work and integration plan](related-work.md). Primary abstracts and project documentation partly rechecked; no new local runtime measurements.
+
+Lesson: The separate mechanisms and mixed-precision search already exist. Reuse before implementing; benchmark joint selection, and establish novelty separately.
