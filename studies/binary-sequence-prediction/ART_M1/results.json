@@ -1,0 +1,91 @@
+{
+  "seed": 20261221,
+  "length_per_case": 5000,
+  "mask_probability": 0.15,
+  "boundary_exclusion": 128,
+  "min_votes": 10,
+  "threshold": "2/3",
+  "cases": {
+    "iid_fair": {
+      "hidden": 735,
+      "ART_M1": {
+        "correct": 243,
+        "answered": 471,
+        "accuracy": 0.5159235668789809,
+        "coverage": 0.6408163265306123
+      },
+      "majority_same_mask": {
+        "correct": 243,
+        "answered": 471,
+        "accuracy": 0.5159235668789809,
+        "coverage": 0.6408163265306123
+      },
+      "nearest_same_mask": {
+        "correct": 241,
+        "answered": 471,
+        "accuracy": 0.5116772823779193,
+        "coverage": 0.6408163265306123
+      },
+      "nearest_all": {
+        "correct": 365,
+        "answered": 735,
+        "accuracy": 0.4965986394557823,
+        "coverage": 1.0
+      }
+    },
+    "period_001": {
+      "hidden": 730,
+      "ART_M1": {
+        "correct": 437,
+        "answered": 660,
+        "accuracy": 0.6621212121212121,
+        "coverage": 0.9041095890410958
+      },
+      "majority_same_mask": {
+        "correct": 437,
+        "answered": 660,
+        "accuracy": 0.6621212121212121,
+        "coverage": 0.9041095890410958
+      },
+      "nearest_same_mask": {
+        "correct": 214,
+        "answered": 660,
+        "accuracy": 0.3242424242424242,
+        "coverage": 0.9041095890410958
+      },
+      "nearest_all": {
+        "correct": 245,
+        "answered": 730,
+        "accuracy": 0.3356164383561644,
+        "coverage": 1.0
+      }
+    },
+    "markov_p_stay_0.9": {
+      "hidden": 710,
+      "ART_M1": {
+        "correct": 307,
+        "answered": 435,
+        "accuracy": 0.7057471264367816,
+        "coverage": 0.6126760563380281
+      },
+      "majority_same_mask": {
+        "correct": 283,
+        "answered": 435,
+        "accuracy": 0.6505747126436782,
+        "coverage": 0.6126760563380281
+      },
+      "nearest_same_mask": {
+        "correct": 394,
+        "answered": 435,
+        "accuracy": 0.9057471264367816,
+        "coverage": 0.6126760563380281
+      },
+      "nearest_all": {
+        "correct": 642,
+        "answered": 710,
+        "accuracy": 0.9042253521126761,
+        "coverage": 1.0
+      }
+    }
+  }
+}
