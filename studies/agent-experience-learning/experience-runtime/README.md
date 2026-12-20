@@ -69,3 +69,6 @@ Model auto-detected from /v1/models; use --model if necessary. --self-test check
 
 ## Roadmaps and checkpoint
 Actual: inspected existing research, FNA, IGE and recursive improvement; composed architecture; authored synthetic pilot. Optimized: reuse model and deterministic evaluation first, no video ingestion or multi-model infrastructure. Future: run A/B/C → inspect failures → create fresh tasks → implement SQLite skill versioning and candidate extraction → independently evaluate promotion → add sandboxed execution → only then test authorized multimodal ingestion. Stop after the bounded pilot. No empirical model gain, novelty or autonomous execution asserted.
+
+## Hallucination versus memory deficit extension (2026-12-21)
+[Literature, candidate models and controlled experiment](hallucination-memory-hypothesis.md): separate generation, evidence retrieval and verification; compare no context, oracle evidence, RAG and verifier. Hypothesis only; no model trials yet.
