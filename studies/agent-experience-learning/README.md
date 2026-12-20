@@ -48,3 +48,7 @@ Canonical donors: [SDLF](https://github.com/denis-linux/methodology/blob/main/se
 
 ## Second-order audit
 [Six anonymized candidate mechanisms](second-order-learning-audit.md): evidence lineage, validation debt, rule interference, public abstraction and behavioral reliance. Existing ALG-0017, ALG-0054 and SDL refined; tests pending.
+
+
+## Experience-driven Intelligence Runtime (EIR/0.1, 2026-12-20)
+[Architecture and benchmark protocol](experience-runtime/README.md) · [Local runnable pilot](experience-runtime/run.py). Three-arm, 30 synthetic cases (90 planned requests): no memory, retrieved narrative, retrieved conditional rule. Fixed model, no real tools or private data. Decision selection only; independent real-model validation pending. Resume from this pilot before adding extractor, versioned registry or autonomous execution.
