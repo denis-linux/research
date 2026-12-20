@@ -613,6 +613,39 @@
         "action": "Paired replay of prose vs manifest validator",
         "acceptance": "Measure detection, false positives, effort and cost"
       }
+    ],
+    "hybrid-ternary-computation": [
+      {
+        "id": "HTC-T1",
+        "study": "hybrid-ternary-computation",
+        "priority": 1,
+        "action": "Run existing autotuner on target x86 AVX2 CPU and CUDA GPU; repeat and record actual device/version",
+        "acceptance": "Exact integer reference, median and spread, unsupported kernels logged; no claimed GPU gain without measurements",
+        "budget": "one bounded benchmark session",
+        "status": "pending"
+      },
+      {
+        "id": "HTC-T2",
+        "study": "hybrid-ternary-computation",
+        "priority": 2,
+        "action": "Compare custom packed2 CUDA kernel or ready BitNet engine and optimized CPU INT8; include activation quantization and transfers",
+        "acceptance": "End-to-end latency and memory, matched output quality, report regressions",
+        "dependencies": [
+          "HTC-T1"
+        ],
+        "status": "pending"
+      },
+      {
+        "id": "HTC-T3",
+        "study": "hybrid-ternary-computation",
+        "priority": 2,
+        "action": "Extend per-layer search to real LLM with bounded beam/coordinate search and independent evaluation",
+        "acceptance": "Compare whole-model FP/quantized baselines, held-out quality and tokens/s including placement costs",
+        "dependencies": [
+          "HTC-T2"
+        ],
+        "status": "pending"
+      }
     ]
   }
 }
