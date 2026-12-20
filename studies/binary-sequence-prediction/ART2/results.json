@@ -1,0 +1,115 @@
+{
+  "status": "retrospective; no independent prospective validation",
+  "dataset_events": 15351,
+  "test_period": [
+    "2017-02-07",
+    "2020-03-11"
+  ],
+  "validation_events": 3836,
+  "test_events": 3833,
+  "results": {
+    "single": {
+      "validation": {
+        "correct": 1950,
+        "answered": 3836,
+        "accuracy": 0.5083420229405631,
+        "coverage": 1.0
+      },
+      "test": {
+        "correct": 1889,
+        "answered": 3833,
+        "accuracy": 0.4928254630837464,
+        "coverage": 1.0
+      }
+    },
+    "single_inverse": {
+      "validation": {
+        "correct": 1886,
+        "answered": 3836,
+        "accuracy": 0.4916579770594369,
+        "coverage": 1.0
+      },
+      "test": {
+        "correct": 1944,
+        "answered": 3833,
+        "accuracy": 0.5071745369162536,
+        "coverage": 1.0
+      }
+    },
+    "ensemble": {
+      "validation": {
+        "correct": 1455,
+        "answered": 2873,
+        "accuracy": 0.5064392620953707,
+        "coverage": 0.7489572471324296
+      },
+      "test": {
+        "correct": 1321,
+        "answered": 2660,
+        "accuracy": 0.49661654135338346,
+        "coverage": 0.693973388990347
+      }
+    },
+    "ensemble_inverse": {
+      "validation": {
+        "correct": 1418,
+        "answered": 2873,
+        "accuracy": 0.4935607379046293,
+        "coverage": 0.7489572471324296
+      },
+      "test": {
+        "correct": 1339,
+        "answered": 2660,
+        "accuracy": 0.5033834586466165,
+        "coverage": 0.693973388990347
+      }
+    },
+    "binary_ensemble": {
+      "validation": {
+        "correct": 1950,
+        "answered": 3836,
+        "accuracy": 0.5083420229405631,
+        "coverage": 1.0
+      },
+      "test": {
+        "correct": 1929,
+        "answered": 3833,
+        "accuracy": 0.5032611531437516,
+        "coverage": 1.0
+      }
+    },
+    "binary_inverse": {
+      "validation": {
+        "correct": 1886,
+        "answered": 3836,
+        "accuracy": 0.4916579770594369,
+        "coverage": 1.0
+      },
+      "test": {
+        "correct": 1904,
+        "answered": 3833,
+        "accuracy": 0.49673884685624836,
+        "coverage": 1.0
+      }
+    },
+    "always_yes": {
+      "validation": {
+        "correct": 1892,
+        "answered": 3836,
+        "accuracy": 0.4932221063607925,
+        "coverage": 1.0
+      },
+      "test": {
+        "correct": 1926,
+        "answered": 3833,
+        "accuracy": 0.5024784763892512,
+        "coverage": 1.0
+      }
+    }
+  },
+  "same_mask_always_yes": {
+    "test_correct": 1341,
+    "answered": 2660
+  },
+  "art3": "proposed; not tested"
+}
