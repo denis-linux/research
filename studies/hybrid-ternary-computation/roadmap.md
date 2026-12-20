@@ -12,3 +12,7 @@ Start with matched integer kernel reference and shape/batch sweep; reject slow k
 - **HTC-T3** Extend per-layer search to real LLM with bounded beam/coordinate search and independent evaluation. Acceptance: Compare whole-model FP/quantized baselines, held-out quality and tokens/s including placement costs.
 
 Resume HTC-T1. No autonomous execution implied.
+
+## Reuse-first update
+
+Read [related work](related-work.md) before HTC-T1/T2/T3. Inspect compatibility and ready kernels, compare CPU-only/GPU-only/default offload/parallel hybrid, include transfer and synchronization in joint device/precision selection. Avoid assuming that the combined design is scientifically novel. HTC-T1 remains the checkpoint.
