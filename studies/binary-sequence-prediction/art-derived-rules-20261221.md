@@ -11,3 +11,7 @@ Next: if pursued scientifically, freeze full-image features (edge orientation, m
 ## ART/1 interactive ternary demonstration
 
 [Offline HTML generator](art11_randomizer.html). Recovered original rule lags [1,10,46,57], table 65024; selected first 15 distinct exact-fit rules by catalog order among 600 candidates matching the historical 11/11 block. All 15 voted NO for each of the next 11 events, yielding 7/11 for the new ensemble (original individual rule 4/11). This is an exploratory follow-up on an already inspected block, not independent validation. Threshold 10/15; output +1 yes, -1 no, 0 unknown. The standalone generator uses synthetic 128-bit history with independent random updates, not NBA data or a real-world question. Core JS tested in Node on 100000 synthetic iterations with fixed xorshift32 seed 20261221: NO 71678, UNKNOWN 27791, YES 531. Unequal frequencies reflect rule bias; all three outcomes reachable. Actual browser uses crypto random bits; browser UI not independently tested. No evidence of predictive power or access to future events.
+
+## Complete documentation package
+
+[ZIP with all original files](ART1/ART1_complete.zip) · [Scientific PDF](ART1/ART1_algorithm.pdf) · [LaTeX source](ART1/ART1_algorithm.tex) · [PowerPoint](ART1/ART1_presentation.pptx) · [Plain-language PDF](ART1/ART1_plain_explanation.pdf) · [HTML demo](ART1/art11_randomizer.html). Archive SHA-256: `c2b94520cf4b4c26a6314c7b7401e2e3ab758931f2995117abbd6658a2264a5b`. All six Git blob hashes checked against the local originals.
