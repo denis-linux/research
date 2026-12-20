@@ -51,3 +51,7 @@ CTW/CTS/PPM/LZ78/HMM упрощены; Skip-context и Context mixing — про
 ## ART/C3 — общие итоги трёх направлений
 
 [Итоговый README](ART_C3/README.md) · [Отдельный README.zip](ART_C3/ART_C3_README.zip) · [Полный архив всех трёх исследований](ART_C3/ART_C3_complete.zip). C3 — название сводки, не новый протестированный алгоритм. ART/3 остаётся проектом. Разделены подтверждённые результаты, ограничения и девять возможных направлений практического применения. SHA-256 полного ZIP: `d45cc2cd80cf8ca97b3a27b98decbca4881efd58096d2bf82ee457e14ddc4a71`.
+
+## ART/SELECT — автоматический выбор алгоритма
+
+[Документация](ART_SELECTOR/README.md) · [Python](ART_SELECTOR/auto_selector.py) · [ZIP](ART_SELECTOR/ART_SELECTOR.zip) · [Результаты](ART_SELECTOR/selector_report.json). 12022 кандидата, 24337 бит. ART/3 выбран на валидации (52,12%); тест 50,02%, baseline 50,64%. Следующий ответ: НЕ ЗНАЮ. Восстановление пропусков выделено в отдельный режим. Устойчивое преимущество не установлено.
