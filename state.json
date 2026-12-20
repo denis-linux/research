@@ -205,6 +205,21 @@
       ],
       "record": "studies/ternary-forecasting/record.json",
       "status": "fresh_validation_pending"
+    },
+    "hybrid-ternary-computation": {
+      "phase": "cpu_exploratory_measurements_gpu_llm_pending",
+      "next": "HTC-T1",
+      "completed": [
+        "CPU experiments 011/012 archived",
+        "source and result blobs verified"
+      ],
+      "pending": [
+        "HTC-T1",
+        "HTC-T2",
+        "HTC-T3"
+      ],
+      "record": "studies/hybrid-ternary-computation/record.json",
+      "roadmap": "studies/hybrid-ternary-computation/roadmap.md"
     }
   },
   "reconciliation": {
