@@ -1,0 +1,347 @@
+{
+  "id": "hybrid-ternary-computation",
+  "title": "Hybrid ternary computation and automatic kernel selection",
+  "created_at": "2026-12-20",
+  "updated_at": "2026-12-20",
+  "status": "cpu_exploratory_measurements_gpu_llm_pending",
+  "tags": [
+    "ternary",
+    "mixed-precision",
+    "AVX2",
+    "CUDA",
+    "autotuning",
+    "structured-sparsity"
+  ],
+  "related_ids": [
+    "cpu-native-intelligence",
+    "ternary-forecasting"
+  ],
+  "objective": "Minimize end-to-end inference latency under quality constraint by selecting ordinary and ternary representations per step",
+  "success_criteria": [
+    "Exact integer microbench outputs",
+    "Validation loss <=1 percentage point",
+    "Independent test evaluation",
+    "Measure end-to-end including transfers for future GPU placement"
+  ],
+  "initial_state": "Previous experiments 011 and 012 in ai-coprocessor",
+  "constraints": [
+    "AVX2/FMA for custom kernels",
+    "CPU-only observed",
+    "No claims for arbitrary LLM"
+  ],
+  "sources": [
+    {
+      "path": "artifacts/ternary_step_bench.py",
+      "url": "https://github.com/denis-linux/ai-coprocessor/blob/main/prototypes/ternary-step/ternary_step_bench.py",
+      "provenance": "byte-identical Git blob copied from previous experiment archive"
+    },
+    {
+      "path": "artifacts/ternary_step_results.json",
+      "url": "https://github.com/denis-linux/ai-coprocessor/blob/main/prototypes/ternary-step/ternary_step_results.json",
+      "provenance": "byte-identical Git blob copied from previous experiment archive"
+    },
+    {
+      "path": "artifacts/hybrid_ternary_autotuner.py",
+      "url": "https://github.com/denis-linux/ai-coprocessor/blob/main/prototypes/ternary-step/hybrid_ternary_autotuner.py",
+      "provenance": "byte-identical Git blob copied from previous experiment archive"
+    },
+    {
+      "path": "artifacts/hybrid_ternary_results_compact.json",
+      "url": "https://github.com/denis-linux/ai-coprocessor/blob/main/prototypes/ternary-step/hybrid_ternary_results_compact.json",
+      "provenance": "byte-identical Git blob copied from previous experiment archive"
+    }
+  ],
+  "actions": [
+    {
+      "step": 1,
+      "objective": "Represent each computational step with -1,0,+1",
+      "action": "Separate ternary weights from skip/wait/execute control; choose unambiguous fixed-width encoding",
+      "outcome": "Two distinct mechanisms; no new hardware required",
+      "lesson": "Ternary numerical representation and three-valued control are independent"
+    },
+    {
+      "step": 2,
+      "objective": "Test real network",
+      "action": "Train FP32 and ternary QAT MLP 64-256-128-10, C11/AVX2 inference, digits 1347/450",
+      "outcome": "1.58x, 98% vs 97.11%; skip slower because no entirely zero activation blocks",
+      "evidence": "reports/011-ternary-step-neural-network.md"
+    },
+    {
+      "step": 3,
+      "objective": "Isolate zero-block skipping",
+      "action": "Test 2048x2048 synthetic layer with 0/50/75% zero blocks",
+      "outcome": "Up to 9.89x vs FP32, 2.31x vs ternary dense at 75%; exact outputs",
+      "lesson": "Sparsity must pay for detection and dispatch; artificial sparsity is not natural network sparsity"
+    },
+    {
+      "step": 4,
+      "objective": "Let measured results choose format",
+      "action": "Compare six CPU kernels across 18 shape/batch/sparsity conditions; enumerate 125 MLP layer combinations with validation accuracy constraint",
+      "outcome": "FP32/ternary INT8 dense/FP32 selected; test 1.564x, 96.11% vs 96.67%; all 108 synthetic outputs exact",
+      "evidence": "reports/012-hybrid-ternary-autotuning.md"
+    },
+    {
+      "step": 5,
+      "objective": "Preserve checkpoint",
+      "action": "Copy original code and archived JSON, verify blobs/readback; add searchable research record",
+      "outcome": "CPU evidence archived; CUDA and LLM measurements remain pending"
+    }
+  ],
+  "journey": [
+    {
+      "step": 1,
+      "objective": "Represent each computational step with -1,0,+1",
+      "action": "Separate ternary weights from skip/wait/execute control; choose unambiguous fixed-width encoding",
+      "outcome": "Two distinct mechanisms; no new hardware required",
+      "lesson": "Ternary numerical representation and three-valued control are independent"
+    },
+    {
+      "step": 2,
+      "objective": "Test real network",
+      "action": "Train FP32 and ternary QAT MLP 64-256-128-10, C11/AVX2 inference, digits 1347/450",
+      "outcome": "1.58x, 98% vs 97.11%; skip slower because no entirely zero activation blocks",
+      "evidence": "reports/011-ternary-step-neural-network.md"
+    },
+    {
+      "step": 3,
+      "objective": "Isolate zero-block skipping",
+      "action": "Test 2048x2048 synthetic layer with 0/50/75% zero blocks",
+      "outcome": "Up to 9.89x vs FP32, 2.31x vs ternary dense at 75%; exact outputs",
+      "lesson": "Sparsity must pay for detection and dispatch; artificial sparsity is not natural network sparsity"
+    },
+    {
+      "step": 4,
+      "objective": "Let measured results choose format",
+      "action": "Compare six CPU kernels across 18 shape/batch/sparsity conditions; enumerate 125 MLP layer combinations with validation accuracy constraint",
+      "outcome": "FP32/ternary INT8 dense/FP32 selected; test 1.564x, 96.11% vs 96.67%; all 108 synthetic outputs exact",
+      "evidence": "reports/012-hybrid-ternary-autotuning.md"
+    },
+    {
+      "step": 5,
+      "objective": "Preserve checkpoint",
+      "action": "Copy original code and archived JSON, verify blobs/readback; add searchable research record",
+      "outcome": "CPU evidence archived; CUDA and LLM measurements remain pending"
+    }
+  ],
+  "environment": {
+    "cpu": "Xeon Platinum 8573C",
+    "threads": 1,
+    "compiler": "GCC -O3 -mavx2 -mfma",
+    "torch_second": "2.10.0+cpu",
+    "seed": 42,
+    "gpu": null
+  },
+  "observations": [
+    "Skip overhead slowed MLP without zero activation blocks",
+    "Batch and shape affect winner"
+  ],
+  "results": {
+    "qat": {
+      "accuracy_fp32": 0.98,
+      "accuracy_ternary": 0.9711111111,
+      "speedup": 1.58
+    },
+    "hybrid": {
+      "test_n": 360,
+      "correct_fp32": 348,
+      "correct_hybrid": 346,
+      "correct_ternary": 341,
+      "speedup": 1.56398456,
+      "config": [
+        "fp32",
+        "int8_dense",
+        "fp32"
+      ],
+      "candidates": 125
+    },
+    "microbench": {
+      "conditions": 18,
+      "kernels": 6,
+      "exact_matches": 108,
+      "peak_synthetic_speedup": 9.81
+    }
+  },
+  "metrics": {
+    "unit": "microseconds per image or per isolated batch; accuracy proportion",
+    "raw_data": [
+      {
+        "path": "artifacts/ternary_step_results.json",
+        "url": "https://github.com/denis-linux/ai-coprocessor/blob/main/prototypes/ternary-step/ternary_step_results.json",
+        "provenance": "byte-identical Git blob copied from previous experiment archive"
+      },
+      {
+        "path": "artifacts/hybrid_ternary_results_compact.json",
+        "url": "https://github.com/denis-linux/ai-coprocessor/blob/main/prototypes/ternary-step/hybrid_ternary_results_compact.json",
+        "provenance": "byte-identical Git blob copied from previous experiment archive"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Hybrid selection improved latency for the tested MLP",
+      "status": "observed",
+      "evidence": "reports/012-hybrid-ternary-autotuning.md",
+      "limitations": "Small digits model; one hardware environment; no independent repeat in this archive turn"
+    },
+    {
+      "statement": "GPU and large LLM benefit",
+      "status": "hypothesis",
+      "limitations": "Untested"
+    }
+  ],
+  "breakthroughs": [
+    "Select precision empirically rather than globally"
+  ],
+  "heuristics": [
+    "Skip only guaranteed-zero contribution",
+    "Packed representation trades bandwidth for decode cost"
+  ],
+  "extracted_algorithms": [
+    {
+      "name": "Quality-constrained representation autotuning",
+      "inputs": [
+        "candidate kernels",
+        "hardware",
+        "shape",
+        "batch",
+        "validation set",
+        "accuracy budget"
+      ],
+      "steps": [
+        "verify output",
+        "benchmark",
+        "filter by quality",
+        "select fastest",
+        "held-out test",
+        "cache configuration"
+      ],
+      "outputs": [
+        "kernel map",
+        "quality and latency report"
+      ],
+      "preconditions": [
+        "comparable baselines"
+      ],
+      "failure_modes": [
+        "measurement noise",
+        "validation overfitting",
+        "transfer overhead",
+        "unrepresentative inputs"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "symptom": "MLP skip slower",
+      "cause": "no wholly zero activation blocks observed",
+      "verified_fix": null,
+      "prevention": "measure net overhead before enabling"
+    }
+  ],
+  "alternatives": [
+    "dense INT8",
+    "packed2",
+    "FP32",
+    "CUDA FP16",
+    "optimized BitNet"
+  ],
+  "decisions": [
+    "Preserve separate numerical and control semantics",
+    "Use validation for selection and test for reporting"
+  ],
+  "tradeoffs": [
+    "speed/accuracy",
+    "memory/decode",
+    "GPU residency/transfer"
+  ],
+  "counterexamples": [
+    "75% artificial zero blocks do not establish natural sparsity"
+  ],
+  "transfer_candidates": [
+    "LLM FFN",
+    "MoE routing",
+    "other heterogeneous kernels"
+  ],
+  "approximation_candidates": [],
+  "improvement_candidates": [
+    {
+      "id": "HTC-T1",
+      "study": "hybrid-ternary-computation",
+      "priority": 1,
+      "action": "Run existing autotuner on target x86 AVX2 CPU and CUDA GPU; repeat and record actual device/version",
+      "acceptance": "Exact integer reference, median and spread, unsupported kernels logged; no claimed GPU gain without measurements",
+      "budget": "one bounded benchmark session",
+      "status": "pending"
+    },
+    {
+      "id": "HTC-T2",
+      "study": "hybrid-ternary-computation",
+      "priority": 2,
+      "action": "Compare custom packed2 CUDA kernel or ready BitNet engine and optimized CPU INT8; include activation quantization and transfers",
+      "acceptance": "End-to-end latency and memory, matched output quality, report regressions",
+      "dependencies": [
+        "HTC-T1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "HTC-T3",
+      "study": "hybrid-ternary-computation",
+      "priority": 2,
+      "action": "Extend per-layer search to real LLM with bounded beam/coordinate search and independent evaluation",
+      "acceptance": "Compare whole-model FP/quantized baselines, held-out quality and tokens/s including placement costs",
+      "dependencies": [
+        "HTC-T2"
+      ],
+      "status": "pending"
+    }
+  ],
+  "human_interventions": [
+    "User requested adaptive representation search"
+  ],
+  "automation_candidates": [
+    "Hardware detection",
+    "correctness verification",
+    "benchmark dispatch"
+  ],
+  "open_questions": [
+    "Real GPU speed",
+    "Real LLM quality and speed",
+    "structured sparsity training"
+  ],
+  "next_actions": [
+    {
+      "id": "HTC-T1",
+      "study": "hybrid-ternary-computation",
+      "priority": 1,
+      "action": "Run existing autotuner on target x86 AVX2 CPU and CUDA GPU; repeat and record actual device/version",
+      "acceptance": "Exact integer reference, median and spread, unsupported kernels logged; no claimed GPU gain without measurements",
+      "budget": "one bounded benchmark session",
+      "status": "pending"
+    },
+    {
+      "id": "HTC-T2",
+      "study": "hybrid-ternary-computation",
+      "priority": 2,
+      "action": "Compare custom packed2 CUDA kernel or ready BitNet engine and optimized CPU INT8; include activation quantization and transfers",
+      "acceptance": "End-to-end latency and memory, matched output quality, report regressions",
+      "dependencies": [
+        "HTC-T1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "HTC-T3",
+      "study": "hybrid-ternary-computation",
+      "priority": 2,
+      "action": "Extend per-layer search to real LLM with bounded beam/coordinate search and independent evaluation",
+      "acceptance": "Compare whole-model FP/quantized baselines, held-out quality and tokens/s including placement costs",
+      "dependencies": [
+        "HTC-T2"
+      ],
+      "status": "pending"
+    }
+  ],
+  "checkpoint": "HTC-T1",
+  "verification_status": "Archived source files and compact results verified by readback and matching blobs; no execution during archive turn"
+}
