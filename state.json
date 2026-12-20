@@ -220,6 +220,24 @@
       ],
       "record": "studies/hybrid-ternary-computation/record.json",
       "roadmap": "studies/hybrid-ternary-computation/roadmap.md"
+    },
+    "experience-runtime": {
+      "phase": "architecture_and_pilot_committed",
+      "next": "EIR-T1",
+      "completed": [
+        "existing architecture reuse",
+        "synthetic decision pilot authored",
+        "GitHub content readback"
+      ],
+      "pending": [
+        "fixture self-test in target environment",
+        "90 local inference requests",
+        "independent held-out evaluation",
+        "candidate extraction and versioned registry"
+      ],
+      "status": "not_executed",
+      "record": "studies/agent-experience-learning/experience-runtime/README.md",
+      "runner": "studies/agent-experience-learning/experience-runtime/run.py"
     }
   },
   "reconciliation": {
